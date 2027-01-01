@@ -27,7 +27,7 @@ SKILL_NAME = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*$")
 LINK = re.compile(r"\[[^\]]+\]\(([^)\s]+)\)")
 # Hand-written Markdown whose relative links must resolve. The source guide is
 # kept exactly as supplied and is not checked.
-DOCS = ["README.md", "GEMINI.md", "AGENTS.md"]
+DOCS = ["README.md", "AGENTS.md"]
 
 errors = []
 
@@ -136,12 +136,14 @@ def derived():
     # Every manifest an agent reads must name the same plugin and version.
     m = load("plugin.json")
     for rel in (".codex-plugin/plugin.json", ".claude-plugin/plugin.json",
-                "gemini-extension.json", ".kimi-plugin/plugin.json"):
+                "gemini-extension.json", ".antigravity-plugin/plugin.json",
+                ".kimi-plugin/plugin.json"):
         other = load(rel)
         check((other.get("name"), other.get("version")) == (m.get("name"), m.get("version")),
               "%s: name or version differs from plugin.json" % rel)
-    context = load("gemini-extension.json").get("contextFileName", "")
-    check((ROOT / context).is_file(), "gemini-extension.json: contextFileName does not exist")
+    # A context file is loaded into every session, which the skills make unnecessary.
+    check(not list(ROOT.glob("GEMINI.md")) and "contextFileName" not in load("gemini-extension.json"),
+          "Gemini context file found: keep guidance in the skills, which load on demand")
 
 
 def main():

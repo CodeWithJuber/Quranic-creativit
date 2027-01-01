@@ -2,7 +2,7 @@
 
 A plugin for AI agents based on the *Quranic Creativity, Imagination & Reasoning* diagram pack. Give it a question or a draft in your own words. Ask for a short answer, a guided conversation or a full review. No special syntax is required.
 
-It is one set of four skills, packaged so the same repository installs in Claude, ChatGPT and Codex, Gemini, Kimi, GitHub Copilot, Cursor and any other agent that reads Agent Skills.
+It is one set of four skills, packaged so the same repository installs in Claude, ChatGPT and Codex, Gemini and Antigravity, Kimi, GitHub Copilot, Grok Build and any other agent that reads Agent Skills.
 
 | Start with | Try saying |
 |---|---|
@@ -15,24 +15,33 @@ It is one set of four skills, packaged so the same repository installs in Claude
 
 | Agent | How |
 |---|---|
-| **Claude Code** | `/plugin marketplace add CodeWithJuber/Quranic-creativit` then `/plugin install quranic-creativity@codewithjuber` |
-| **Claude app** (claude.ai, desktop) | Run `python3 scripts/build.py`, then upload each ZIP in `dist/skills/` as a skill |
-| **Codex CLI** | `codex plugin marketplace add CodeWithJuber/Quranic-creativit` then `codex plugin add quranic-creativity@codewithjuber` |
-| **ChatGPT** | Run `python3 scripts/build.py`, then upload `dist/quranic-creativity-1.0.0.zip` under Plugins → Add |
+| **Claude Code** | `/plugin marketplace add CodeWithJuber/Quranic-creativit` then `/plugin install quranic-creativity@quranic-creativity` |
+| **Claude app** (claude.ai, desktop, Cowork) | Plugins → Add → Add marketplace, enter `CodeWithJuber/Quranic-creativit` and add the plugin. Or Add → Upload plugin with the plugin ZIP |
+| **ChatGPT** | Plugins → Add, then upload the plugin ZIP |
+| **Codex CLI** | `codex plugin marketplace add CodeWithJuber/Quranic-creativit` then `codex plugin add quranic-creativity@quranic-creativity` |
+| **Google Antigravity** (app and `agy` CLI) | `agy plugin install https://github.com/CodeWithJuber/Quranic-creativit` |
 | **Gemini CLI** | `gemini extensions install https://github.com/CodeWithJuber/Quranic-creativit` |
+| **Gemini app** | Customize → Skills, then upload each folder under `skills/` as a skill. Upload works on the web and in the Mac app |
 | **Kimi Code** | Inside Kimi run `/plugins install https://github.com/CodeWithJuber/Quranic-creativit` |
-| **GitHub Copilot CLI** | `copilot plugin marketplace add CodeWithJuber/Quranic-creativit` then `copilot plugin install quranic-creativity@codewithjuber` |
-| **Cursor** | Add this repository as a plugin. Cursor reads the root `plugin.json` |
+| **Kimi Work** (desktop app) | Give the built-in Plugin Builder this repository's link, then install from Plugins → Personal |
+| **GitHub Copilot CLI** | `copilot plugin marketplace add CodeWithJuber/Quranic-creativit` then `copilot plugin install quranic-creativity@quranic-creativity` |
+| **Grok Build / Cursor** | Import this repository as a team marketplace (Dashboard → Plugins & MCPs → New marketplace → Import from a repository), or copy it to `~/.cursor/plugins/local/quranic-creativity` |
 | **Any other agent** (OpenCode, Amp, Goose, Windsurf and more) | `npx skills add CodeWithJuber/Quranic-creativit` |
-| **Chat apps without plugins** (custom GPT, Gemini Gem, Claude Project, Kimi chat) | Paste [`universal/instructions.md`](universal/instructions.md) as the instructions and attach [`universal/knowledge.md`](universal/knowledge.md) as a file |
+| **Chat apps with no plugin or skill support** (custom GPT, Claude Project and similar) | Paste [`universal/instructions.md`](universal/instructions.md) as the instructions and attach [`universal/knowledge.md`](universal/knowledge.md) as a file |
+
+The plugin ZIP is `dist/quranic-creativity-1.0.0.zip`. `python3 scripts/build.py` writes it, along with one ZIP per skill in `dist/skills/`.
+
+Use one method per agent. Installing the plugin and also adding the skills separately shows every skill twice.
 
 After installing, just ask. To pick a skill yourself, name it, for example “use the furqan-review skill on this claim”.
 
 ### What was tested
 
-The install was run end to end on 1 January 2027 with Claude Code 2.1.358, Codex CLI 0.180.0, Gemini CLI 0.74.1 and GitHub Copilot CLI 1.0.129. Each one loaded all four skills. The skills also pass the Agent Skills reference validator and are found by the `skills` CLI.
+The install was run end to end on 1 January 2027 from a local copy of this repository with Claude Code 2.1.358, Codex CLI 0.180.0, GitHub Copilot CLI 1.0.129, Gemini CLI 0.74.1 and Antigravity CLI 1.6.7. Each one loaded all four skills. The skills also pass the Agent Skills reference validator and are found by the `skills` CLI.
 
-Kimi Code 2.9.1 needs a signed-in account to install a plugin, so its manifest was checked against the schema in the Kimi CLI source and not installed. The ChatGPT upload, the Claude app upload and Cursor were not tested.
+`agy plugin validate --strict` reports two warnings. Both are on files that Antigravity’s documentation lists as expected in a repository shared between agents: the root `plugin.json`, which `.antigravity-plugin/plugin.json` overrides there, and `AGENTS.md`, which holds contributor notes and is not meant to load as a rule.
+
+Kimi Code 2.9.1 needs a signed-in account to install a plugin, so its manifest was checked against the schema in the Kimi CLI source and not installed. The uploads to ChatGPT, the Claude app and the Gemini app, Kimi Work and Grok Build all need an account and were not run. Their steps follow each product’s documentation.
 
 ## Read the diagrams
 
@@ -63,11 +72,12 @@ python3 -B skills/furqan-review/scripts/test_check.py
 
 | File | Read by |
 |---|---|
-| `plugin.json` | Codex, ChatGPT, Copilot CLI, Cursor and other clients of the open [Agent Plugins](https://agent-plugins.org/specification) format |
+| `plugin.json` | Codex, ChatGPT, Copilot CLI, Grok Build and other clients of the open [Agent Plugins](https://agent-plugins.org/specification) format |
 | `.codex-plugin/plugin.json` | Older Codex versions |
-| `.claude-plugin/plugin.json` | Claude Code |
-| `.claude-plugin/marketplace.json` | Claude Code, Codex and Copilot CLI marketplace commands |
-| `gemini-extension.json`, `GEMINI.md` | Gemini CLI |
+| `.claude-plugin/plugin.json` | Claude Code and the Claude app |
+| `.claude-plugin/marketplace.json` | Marketplace commands in Claude Code, the Claude app, Codex and Copilot CLI |
+| `.antigravity-plugin/plugin.json` | Google Antigravity |
+| `gemini-extension.json` | Gemini CLI |
 | `.kimi-plugin/plugin.json` | Kimi Code |
 | `skills/` | Every agent. Each skill follows the [Agent Skills](https://agentskills.io) format |
 | `universal/` | Chat apps that take pasted instructions |

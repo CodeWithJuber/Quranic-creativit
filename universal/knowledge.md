@@ -217,11 +217,11 @@ The order is a plugin convention for simultaneous issues. The helper returns the
 
 ### Optional reproducible check
 
-From the plugin root run the sample and tests with Python 3.8 or newer.
+From this skill's folder run the sample and tests with Python 3.8 or newer.
 
 ```sh
-python3 -B skills/furqan-review/scripts/check.py < skills/furqan-review/examples/library.json
-python3 -B skills/furqan-review/scripts/test_check.py
+python3 -B scripts/check.py < examples/library.json
+python3 -B scripts/test_check.py
 ```
 
 The [sample](https://github.com/CodeWithJuber/Quranic-creativit/blob/main/skills/furqan-review/examples/library.json) keeps the return box as a draft, withholds “doubles returns” and proposes testing the weaker hypothesis. To adapt the example, supply a nonempty array of records up to 1 MiB with these fields.

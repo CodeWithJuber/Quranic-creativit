@@ -15,7 +15,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "skills"
-MARKETPLACE = "codewithjuber"
+# Marketplace names are global per agent, so the name follows the plugin, not the owner.
+MARKETPLACE = "quranic-creativity"
 STANDARD_HEADING = "## Standard for all four posters"
 INSTRUCTIONS_LIMIT = 8000  # custom GPT instruction field
 
@@ -28,8 +29,9 @@ APPENDICES = [
     ("creative-workshop/references/workshop.md", "Workshop examples"),
 ]
 # Files copied into the installable plugin zip.
-PLUGIN_FILES = ["plugin.json", "README.md", "GEMINI.md", "gemini-extension.json"]
-PLUGIN_DIRS = [".claude-plugin", ".codex-plugin", ".kimi-plugin", "assets", "skills"]
+PLUGIN_FILES = ["plugin.json", "README.md", "gemini-extension.json"]
+PLUGIN_DIRS = [".antigravity-plugin", ".claude-plugin", ".codex-plugin", ".kimi-plugin", "assets",
+               "skills"]
 
 
 def dumps(obj):
@@ -83,8 +85,17 @@ def derived_manifests():
         "plugins": [{"name": name, "source": "./", "description": desc, "version": version,
                      "category": interface.get("category", "Other"), "keywords": keywords}],
     }
-    gemini = {"name": name, "version": version, "description": desc,
-              "contextFileName": "GEMINI.md"}
+    # No context file: skills are discovered from skills/ and load on demand.
+    gemini = {"name": name, "version": version, "description": desc}
+    # Antigravity's own manifest takes precedence over the root one and adds the icon,
+    # display name and starter prompts that the portable 1.0.0 schema has no field for.
+    antigravity = {
+        "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+        "name": name, "displayName": interface["displayName"], "version": version,
+        "description": desc, "logo": interface["logo"][2:],
+        "suggestedPrompts": interface.get("defaultPrompt", [])[:3],
+        "author": author, **common, "keywords": keywords,
+    }
     kimi = {
         "name": name, "version": version, "description": desc, "keywords": keywords,
         "author": {k: author[k] for k in ("name", "email") if k in author},
@@ -103,6 +114,7 @@ def derived_manifests():
         ".claude-plugin/plugin.json": dumps(claude),
         ".claude-plugin/marketplace.json": dumps(marketplace),
         "gemini-extension.json": dumps(gemini),
+        ".antigravity-plugin/plugin.json": dumps(antigravity),
         ".kimi-plugin/plugin.json": dumps(kimi),
     }
 
