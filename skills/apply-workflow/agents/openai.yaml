@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apply the workflow"
+  short_description: "Turn a question into a project and a test"
+  default_prompt: "Design a way for a mosque library to recover overdue books without embarrassing readers. Give me a first draft and a small test."

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "quranic-creativity",
+  "displayName": "Quranic Creativity",
+  "version": "1.0.0",
+  "description": "Apply the Quranic Creativity poster pack to research, invention, storytelling and reflection. Check claims and creative work separately, then review both for integrity, meaning and benefit.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Design a way for a mosque library to recover overdue books without embarrassing readers. Give me a first draft and a small test.",
+    "Use the Furqan review to check the claim that the three-turn stopping rule comes directly from the Quran.",
+    "Write a short Hinglish parable about checking a rumour before sharing it. Keep fiction distinct from scripture."
+  ],
+  "author": {
+    "name": "Zubair Shaikh"
+  },
+  "homepage": "https://github.com/CodeWithJuber/Quranic-creativit",
+  "repository": "https://github.com/CodeWithJuber/Quranic-creativit",
+  "keywords": [
+    "quranic-creativity",
+    "furqan",
+    "tafakkur",
+    "creative-writing",
+    "evidence",
+    "design",
+    "reflection"
+  ]
+}

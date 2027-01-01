@@ -1,0 +1,37 @@
+{
+  "name": "quranic-creativity",
+  "version": "1.0.0",
+  "description": "Apply the Quranic Creativity poster pack to research, invention, storytelling and reflection. Check claims and creative work separately, then review both for integrity, meaning and benefit.",
+  "author": {
+    "name": "Zubair Shaikh"
+  },
+  "homepage": "https://github.com/CodeWithJuber/Quranic-creativit",
+  "repository": "https://github.com/CodeWithJuber/Quranic-creativit",
+  "keywords": [
+    "quranic-creativity",
+    "furqan",
+    "tafakkur",
+    "creative-writing",
+    "evidence",
+    "design",
+    "reflection"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Creativity",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "Design a way for a mosque library to recover overdue books without embarrassing readers. Give me a first draft and a small test.",
+      "Use the Furqan review to check the claim that the three-turn stopping rule comes directly from the Quran.",
+      "Write a short Hinglish parable about checking a rumour before sharing it. Keep fiction distinct from scripture."
+    ],
+    "developerName": "Zubair Shaikh",
+    "displayName": "Quranic Creativity",
+    "logo": "./assets/icon.png",
+    "longDescription": "Develop an idea, write an original story, check a claim or revisit a decision. The four poster workflows help you separate evidence from analogy, review likely harms and decide what to test next. Includes the stage guide and zoomable diagrams.",
+    "shortDescription": "Ideas through a Qur’anic lens"
+  }
+}

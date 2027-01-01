@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative workshop"
+  short_description: "Develop a story, analogy or design prototype"
+  default_prompt: "Write a short Hinglish parable about checking a rumour before sharing it. Keep fiction distinct from scripture."

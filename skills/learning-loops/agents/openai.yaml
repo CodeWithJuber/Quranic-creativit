@@ -1,0 +1,4 @@
+interface:
+  display_name: "Learning loops"
+  short_description: "Use new evidence to revise a plan or pause"
+  default_prompt: "Our trial gave mixed results. Help me decide what to change, what to keep and when to pause."

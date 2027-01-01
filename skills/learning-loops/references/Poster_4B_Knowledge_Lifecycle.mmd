@@ -1,0 +1,69 @@
+flowchart LR
+  %% Panel B - Knowledge Lifecycle Loop (From Question to Yaqin and Back)
+  subgraph SG_KB_Q["QUESTION & SEARCH"]
+    Q0["[CYCLE START] Mas'ala (Live Question)<br/>Arises from wonder, problem or gap; asks kayfa (how) & limadha (why)."]
+    Q_OBS["[INPUT TO MODEL] Directed Observation<br/>Collects fresh cases, not just familiar ones; records without premature verdict."]
+  end
+  subgraph SG_KB_H["HYPOTHESIS & PROOF"]
+    H1["[MODEL DRAFT] Hypothesis / Model (Tagged Zann)<br/>Built via Ta'lif & Mathal; honestly labeled provisional before proof."]
+    H2["[DEMONSTRATION] Burhan & Middle Term<br/>Constructs qiyas burhani with verified middle term (hadd awsat) linking parts."]
+    H3{{"[PROOF GATE] Gate: Mantiq & 4:82 Coherence<br/>Logic valid? Any ikhtilaf (contradiction) when deep-tested (tadabbur)?"}}
+  end
+  subgraph SG_KB_T["EMPIRICAL & WITNESS TEST"]
+    T1["[WORLD TEST] Tajriba (Experiment / Trial)<br/>Tests model against repeatable reality; observes khawas & manafi' in cases."]
+    T2["[REASON'S DEVELOPMENT] Ibn Tufayl Ladder (Reference)<br/>Observation to analogy to dissection/test to life principle to cause to Necessary Bei"]
+    T3{{"[TEST GATE] Gate: Outcome Matches?<br/>Does reality confirm model or refute it? Ego does not get a vote on data."}}
+  end
+  subgraph SG_KB_Y["CONSOLIDATION"]
+    Y_A(["[OUTPUT PATH A] Burhani Yaqin (O1 Knowledge)<br/>Proven by demonstration; carries discursive proof chain that can be taught."])
+    Y_B(["[OUTPUT PATH B] Sukun al-Itminan (O6 / O1)<br/>Ibrahim 2:260 path: moves beyond effortful argument to direct witnessed certainty."])
+  end
+  subgraph SG_KB_C["LOOP CONTROLLERS"]
+    LC1["[LOOP L4 CONTROLLER] L4 Evidence Loop Hub<br/>Triggered by failed premise or failed experiment to return for more data/test."]
+    LC2["[LOOP L12 CONTROLLER] L12 Shubha & Pedagogy Hub<br/>Two re-entry triggers: new doubt (shubha) OR need to teach others who lack your yaqin"]
+    LC3["[HALTING GUARD] Tawaqquf Circuit Breaker<br/>If L4 loops 3+ times with zero new evidence to switch to Tawaqquf (Poster 3)."]
+  end
+  class Q0 proc
+  class Q_OBS proc
+  class H1 cre
+  class H2 proc
+  class H3 gate
+  class T1 proc
+  class T2 proc
+  class T3 gate
+  class Y_A wit
+  class Y_B wit
+  class LC1 bus
+  class LC2 bus
+  class LC3 heal
+  subgraph SG_OUTER["GLOBAL OUTER FEEDBACK LOOPS (L9, L10A, L10B, L11)"]
+  end
+  C_L10B -.->|"Tawba escape to L10A"| C_L10A
+  Q0 --> Q_OBS
+  Q_OBS -->|"data to model"| H1
+  H1 -->|"model to justify"| H2
+  H2 -->|"proof draft"| H3
+  H3 -->|"PASS proof to test in world"| T1
+  H3 -->|"FAIL logic/coherence"| LC1
+  T1 --> T2
+  T1 --> T3
+  T3 -->|"PASS + burhan"| Y_A
+  T3 -->|"PASS + direct witness"| Y_B
+  T3 -->|"FAIL experiment"| LC1
+  Y_A -.->|"teach / new doubt"| LC2
+  Y_B -.->|"shubha or teach-back"| LC2
+  LC1 -.->|"L4: gather fresh evidence"| Q_OBS
+  LC1 -.->|"L6: revise hypothesis if model wrong"| H1
+  LC1 -->|"if no new data"| LC3
+  LC2 -.->|"L12: re-enter inquiry"| Q0
+  LC2 -.->|"L12: translate into burhan"| H1
+  classDef sacred fill:#F6ECD4,stroke:#8C6219,stroke-width:2px,color:#1F2421;
+  classDef input fill:#FDFBF7,stroke:#4A554E,stroke-width:2px,color:#1F2421;
+  classDef proc fill:#FDFBF7,stroke:#2E4963,stroke-width:1.8px,color:#1F2421;
+  classDef cre fill:#FBF4E2,stroke:#9C6E1E,stroke-width:1.8px,color:#1F2421;
+  classDef gate fill:#EEF3F8,stroke:#2E4963,stroke-width:2px,color:#1F2421;
+  classDef heal fill:#EAF2EC,stroke:#355F4B,stroke-width:1.8px,color:#1F2421;
+  classDef warn fill:#FAEAE5,stroke:#B5412B,stroke-width:2px,color:#1F2421;
+  classDef wit fill:#F5ECE4,stroke:#8A4B32,stroke-width:2px,color:#1F2421;
+  classDef state fill:#F2EFE8,stroke:#5A554A,stroke-width:1.5px,color:#1F2421;
+  classDef bus fill:#FDFBF7,stroke:#2A6274,stroke-width:2px,stroke-dasharray:5 3,color:#1F2421;
