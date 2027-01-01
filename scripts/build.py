@@ -1,17 +1,22 @@
 #!/usr/bin/env python3
-"""Regenerate everything derived from plugin.json and skills/.
+"""Regenerate everything derived from plugin.json, skills/ and posters/.
 
-    python3 scripts/build.py          write manifests, universal/ and dist/
+    python3 scripts/build.py          write manifests, universal/, poster pages and dist/
     python3 scripts/build.py --check  fail if a committed derived file is stale
 
-Root plugin.json (Agent Plugins format) and skills/ are the only sources.
+Root plugin.json (Agent Plugins format), skills/ and posters/ are the only sources.
 Standard library only.
 """
+import argparse
+import hashlib
 import json
 import re
 import sys
 import zipfile
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import posters  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "skills"
@@ -23,13 +28,14 @@ INSTRUCTIONS_LIMIT = 8000  # custom GPT instruction field
 # Reference notes small enough to inline into the single-file knowledge bundle.
 APPENDICES = [
     ("apply-workflow/references/map.md", "Find the relevant panel"),
+    ("apply-workflow/references/codes.md", "What the codes mean"),
     ("apply-workflow/references/anchors.md", "Reading the cited passages"),
     ("apply-workflow/references/loops.md", "Loop cards"),
     ("furqan-review/references/routes.md", "Review decisions"),
     ("creative-workshop/references/workshop.md", "Workshop examples"),
 ]
 # Files copied into the installable plugin zip.
-PLUGIN_FILES = ["plugin.json", "README.md", "gemini-extension.json"]
+PLUGIN_FILES = ["plugin.json", "README.md", "LICENSE", "CHANGELOG.md", "gemini-extension.json"]
 PLUGIN_DIRS = [".antigravity-plugin", ".claude-plugin", ".codex-plugin", ".kimi-plugin", "assets",
                "skills"]
 
@@ -119,6 +125,15 @@ def derived_manifests():
     }
 
 
+def routing_table():
+    """The route table in apply-workflow, which every mode list needs to agree with."""
+    _, body = split_skill(SKILLS / "apply-workflow" / "SKILL.md")
+    match = re.search(r"^## Route the request\n\n(.*?)(?=^## )", body, re.S | re.M)
+    if not match:
+        raise ValueError("apply-workflow/SKILL.md: the 'Route the request' section is missing")
+    return match.group(1).strip()
+
+
 def universal_files():
     """Single-file prompt bundle for chat apps that have no plugin or skill support."""
     m = manifest()
@@ -132,7 +147,7 @@ def universal_files():
     # Identical copies of a note live in several skills, so match inlined notes by content.
     inlined = {(SKILLS / path).read_bytes(): "#" + slug(title) for path, title in APPENDICES}
 
-    def relink(text, base):
+    def relink(text, base, inline=True):
         """Point relative links at the inlined copy, or at the file in the repository."""
         def swap(match):
             label, target = match.group(1), match.group(2)
@@ -141,7 +156,7 @@ def universal_files():
             path = (base / target).resolve()
             if not path.is_file():
                 raise ValueError("broken link %r in %s" % (target, base))
-            anchor = inlined.get(path.read_bytes())
+            anchor = inline and inlined.get(path.read_bytes())
             return "[%s](%s)" % (label, anchor or blob + path.relative_to(SKILLS).as_posix())
         return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", swap, text)
 
@@ -155,13 +170,16 @@ def universal_files():
         interface["longDescription"], "",
         "Generated from this repository's skills by `scripts/build.py`. Do not edit by hand.", "",
         "## Choose the mode", "",
-        "Pick the mode that matches the request. A mixed request can use more than one.", "",
         modes, "",
+        routing_table(), "",
         "If the knowledge file (`knowledge.md`) is attached, follow the matching section there "
         "for the full procedure. Without it, apply the standard below and say that the detailed "
         "stage guide is not loaded.", "",
-        standard, "",
+        relink(standard, SKILLS / skills[0][0], inline=False), "",
     ])
+    if len(instructions) > INSTRUCTIONS_LIMIT:
+        raise ValueError("universal/instructions.md is %d characters, over %d"
+                         % (len(instructions), INSTRUCTIONS_LIMIT))
 
     parts = [
         "# %s — knowledge" % interface["displayName"], "",
@@ -172,7 +190,7 @@ def universal_files():
     for name, _, body in skills:
         body = body[:body.index(STANDARD_HEADING)].strip()
         parts += [demote(relink(body, SKILLS / name)), ""]
-    parts += [standard, ""]
+    parts += [relink(standard, SKILLS / skills[0][0]), ""]
     for path, title in APPENDICES:
         text = (SKILLS / path).read_text(encoding="utf8").strip()
         if not text.startswith("# " + title):
@@ -183,7 +201,7 @@ def universal_files():
 
 
 def generated():
-    return {**derived_manifests(), **universal_files()}
+    return {**derived_manifests(), **universal_files(), **posters.generated()}
 
 
 def write_zip(target, entries):
@@ -208,40 +226,54 @@ def build_dist():
     entries = [(f, ROOT / f) for f in PLUGIN_FILES]
     for d in PLUGIN_DIRS:
         entries += tree(ROOT / d, d + "/")
-    plugin_zip = dist / ("%s-%s.zip" % (m["name"], m["version"]))
+    # No version in the file name, so links to the latest release never go stale.
+    plugin_zip = dist / (m["name"] + ".zip")
     write_zip(plugin_zip, entries)
     built = [plugin_zip]
     for skill in skill_dirs():
         target = dist / "skills" / (skill.name + ".zip")
-        write_zip(target, tree(skill, skill.name + "/"))
+        write_zip(target, tree(skill, skill.name + "/") + [(skill.name + "/LICENSE", ROOT / "LICENSE")])
         built.append(target)
-    return built
+    sums = dist / "SHA256SUMS"
+    sums.write_text("".join("%s  %s\n" % (hashlib.sha256(p.read_bytes()).hexdigest(), p.name)
+                            for p in built), encoding="utf8")
+    return built + [sums]
 
 
-def main(argv):
-    check = "--check" in argv
-    stale = []
-    for rel, content in generated().items():
-        path = ROOT / rel
-        current = path.read_text(encoding="utf8") if path.is_file() else None
-        if current == content:
-            continue
-        stale.append(rel)
-        if not check:
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(content, encoding="utf8")
-    size = len(universal_files()["universal/instructions.md"])
-    if size > INSTRUCTIONS_LIMIT:
-        print("universal/instructions.md is %d characters, over %d" % (size, INSTRUCTIONS_LIMIT),
+def main(argv=None):
+    parser = argparse.ArgumentParser(
+        description="Regenerate everything derived from plugin.json, skills/ and posters/.")
+    parser.add_argument("--check", action="store_true",
+                        help="write nothing, fail if a committed derived file is stale")
+    args = parser.parse_args(argv)
+    # Build every file in memory first, so a failure leaves the repository untouched.
+    try:
+        files = generated()
+        missing = [f for f in PLUGIN_FILES if f not in files and not (ROOT / f).is_file()]
+        if missing:
+            raise ValueError("missing: " + ", ".join(missing))
+    except (AttributeError, KeyError, OSError, TypeError, ValueError) as err:
+        print("Build failed, nothing was written: %s: %s" % (type(err).__name__, err),
               file=sys.stderr)
         return 1
-    if check:
+    stale = []
+    for rel, content in files.items():
+        path = ROOT / rel
+        if not path.is_file() or path.read_text(encoding="utf8") != content:
+            stale.append(rel)
+    if not posters.pdf_is_current():
+        print("posters.pdf is older than posters/, run node scripts/render_pdf.js", file=sys.stderr)
+        return 1
+    if args.check:
         if stale:
             print("Stale, run python3 scripts/build.py: " + ", ".join(stale), file=sys.stderr)
             return 1
         print("Derived files are up to date.")
         return 0
     for rel in stale:
+        path = ROOT / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(files[rel], encoding="utf8")
         print("wrote " + rel)
     for path in build_dist():
         print("built " + path.relative_to(ROOT).as_posix())
@@ -249,4 +281,4 @@ def main(argv):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
+    sys.exit(main())

@@ -7,9 +7,12 @@ from check import GATES, RULES, assess, check, unique
 
 
 def row(kind="claim", support="demonstrated", **changes):
-    return dict({"id": "test", "kind": kind, "support": support,
-                 "basis": "Synthetic assessment for routing only", "review": "clear",
-                 "gates": {g: "pass" for g in GATES}, "passes": []}, **changes)
+    r = {"id": "test", "kind": kind, "support": support,
+         "basis": "Synthetic assessment for routing only", "review": "clear",
+         "gates": {g: "pass" for g in GATES}, "passes": []}
+    if support == "demonstrated":
+        r["proof"] = "record"
+    return dict(r, **changes)
 
 
 def fail(gate, **extra):
@@ -80,15 +83,61 @@ class Routes(unittest.TestCase):
     def test_halt_never_overrules_harm(self):
         self.assertEqual(check(fail("F4", passes=["repeat"]*3))["output"], "O5")
 
-    def test_all_gate_combinations(self):
-        for kind in RULES:
-            for support in RULES[kind]:
-                for values in product(("pass", "fail", "open"), repeat=4):
-                    r = check(row(kind, support, gates=dict(zip(GATES, values))))
-                    if any(x != "pass" for x in values):
-                        self.assertIn(r["output"], (None, "O5"))
-                    if "fail" in (values[0], values[3]):
-                        self.assertEqual(r["output"], "O5")
+    def test_precedence_of_every_combination(self):
+        """Compare the router with references/routes.md, written again as an ordered table."""
+        def table(kind, support, gates, review, halted):
+            fails = {g for g in GATES if gates[g] == "fail"}
+            return next(result for applies, result in (
+                ("F1" in fails, ("reject", "F1", "O5", None)),
+                ("F4" in fails, ("quarantine", "F4", "O5", None)),
+                (support == "refuted", ("reject", "refuted", "O5", None)),
+                (halted, ("pause", "HALT", None, None)),
+                (support == "unverified", ("hold", "W1", None, "L4")),
+                ("F2" in fails, ("revise", "F2", None, "L7")),
+                ("F3" in fails, ("reinterpret", "F3", None, "L8")),
+                ("open" in gates.values(),
+                 ("hold", next((g for g in GATES if gates[g] == "open"), None), None, None)),
+                (review == "unknown", ("hold", "incomplete review", None, "L4")),
+                (review == "design", ("revise", "design", None, "L2")),
+                (review == "inference", ("revise", "inference", None, "L5")),
+                (review == "conflict", ("revise", "conflict", None, "L6")),
+                (support == "demonstrated", ("bounded result", "given record", "O1", None)),
+                (support == "hypothesis", ("test", "limited evidence", "O2", "L9")),
+                (kind == "practice", ("propose", "practice", "O4", "L9")),
+                (kind == "reflection", ("personal only", "self-report", "O6", None)),
+                (True, ("draft", kind, "O3", "L9")),
+            ) if applies)
+        count = 0
+        for kind, support in [(k, s) for k in RULES for s in RULES[k]]:
+            reviews = ["clear", "inference", "conflict", "unknown"]
+            reviews += ["design"] if kind in ("artifact", "parable", "practice") else []
+            for values in product(("pass", "fail", "open"), repeat=4):
+                for review, repeats in product(reviews, (0, 2, 3)):
+                    gates = dict(zip(GATES, values))
+                    r = check(row(kind, support, gates=gates, review=review,
+                                  passes=["repeat"] * repeats))
+                    with self.subTest(kind=kind, support=support, gates=gates, review=review,
+                                      repeats=repeats):
+                        self.assertEqual((r["decision"], r["reason"], r["output"], r["loop"]),
+                                         table(kind, support, gates, review, repeats >= 3))
+                    count += 1
+        self.assertEqual(count, 81 * 3 * (11 * 4 + 3))
+
+    def test_certainty_needs_a_named_proof(self):
+        for proof in ("inner certainty", "", None, 1):
+            with self.assertRaises(ValueError):
+                check(row(proof=proof))
+        unnamed = row()
+        del unnamed["proof"]
+        with self.assertRaises(ValueError):
+            check(unnamed)
+        with self.assertRaises(ValueError):
+            check(row(support="hypothesis", proof="record"))
+
+    def test_basis_must_say_something(self):
+        for basis in ("yes", "trust me", "it is verified", " "):
+            with self.assertRaises(ValueError):
+                check(row(basis=basis))
 
     def test_invalid_combinations(self):
         for r in (row("parable", "demonstrated"), row("report", "hypothesis"),

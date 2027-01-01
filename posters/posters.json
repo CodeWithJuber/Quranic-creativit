@@ -1,0 +1,26 @@
+[
+  {
+    "source": "poster-1.svg",
+    "output": "skills/apply-workflow/assets/poster-1.html",
+    "title": "Poster 1 — Master Workflow (I1–I5 → S0–S8 → O1–O6 + Global Loops)",
+    "description": "Flow diagram. Five inputs pass through preparation, intake, imaging, decoding and a creative workshop. Claims and creative work are then checked on separate tracks, meet four shared gates, receive a confidence label and leave as six kinds of output. Dashed lines show the loops back."
+  },
+  {
+    "source": "poster-2.svg",
+    "output": "skills/creative-workshop/assets/poster-2.html",
+    "title": "Poster 2 — Micro-Cognitive Engine (Internal Senses, Intellect Stages & Creative Workshop)",
+    "description": "Two panels. Panel A compares accounts of the inner senses and the stages of intellect. Panel B shows the creative workshop: composing and dividing images, analogy, naming, expression and the separate lane for dreams."
+  },
+  {
+    "source": "poster-3.svg",
+    "output": "skills/furqan-review/assets/poster-3.html",
+    "title": "Poster 3 — Furqan Firewall (Failure Modes, Pathologies & Halting Rules)",
+    "description": "Decision flow for one claim, design or image. It is sorted by source, checked for evidence, inference, motive and repetition, then given one of four outcomes: certain within its premises, probable, symbolic, or held or rejected."
+  },
+  {
+    "source": "poster-4.svg",
+    "output": "skills/learning-loops/assets/poster-4.html",
+    "title": "Poster 4 — The Great Loops (Soul Spiral, Knowledge Lifecycle & Civilization)",
+    "description": "Three panels of long loops. Panel A follows habits upward or downward and the way back through repentance. Panel B follows a question through evidence, settled knowledge and new doubt. Panel C follows what one generation hands to the next."
+  }
+]

@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "quranic-creativity",
   "displayName": "Quranic Creativity",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Apply the Quranic Creativity poster pack to research, invention, storytelling and reflection. Check claims and creative work separately, then review both for integrity, meaning and benefit.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [
@@ -11,10 +11,12 @@
     "Write a short Hinglish parable about checking a rumour before sharing it. Keep fiction distinct from scripture."
   ],
   "author": {
-    "name": "Zubair Shaikh"
+    "name": "Zubair Shaikh",
+    "url": "https://github.com/CodeWithJuber"
   },
   "homepage": "https://github.com/CodeWithJuber/Quranic-creativit",
   "repository": "https://github.com/CodeWithJuber/Quranic-creativit",
+  "license": "MIT",
   "keywords": [
     "quranic-creativity",
     "furqan",

@@ -10,27 +10,43 @@ Is pack mein chaar alag cheezein jaan-bujh kar alag rakhi gayi hain — unhe mix
 
 | Layer | Kya include hai | Kaise mark kiya gaya hai |
 |---|---|---|
-| **1. Qur'an Arabic & Philology** | Exact Uthmani Arabic text (retrieved from Quran.com open API), root-form distinctions (`tafakkur` Form V vs `fakkara` Form II in 74:18; `tadabbur` Form V 4 human occurrences vs `yudabbiru` divine; `fa-tabayyanu` Hafs reading in 49:6; `ba'da ma 'aqaluh` in 2:75). | Nodes with `Q ...` citations and `sacred` (gold/ochre) styling. |
+| **1. Qur'an Arabic & Philology** | Verse references and a few transliterated words (this guide quotes no full Arabic passages), root-form distinctions (`tafakkur` Form V, 17 words, vs `fakkara` Form II, once, in 74:18; `tadabbur` Form V, 4 words, about people vs `yudabbiru`, 4 words, about God; `fa-tabayyanu` Hafs reading in 49:6; `ba'da ma 'aqaluh` in 2:75). | Nodes with `Q ...` citations and `sacred` (gold/ochre) styling. |
 | **2. Tafsir Voices** | Named exegetes — **Ibn Ashur** (al-Tahrir wa'l-Tanwir: `isti'dad`, `i'rab 'amma fi al-damir` on 55:4, `khilafa` = *tasarruf* + *sann al-nizam* on 2:30, non-mas'um *ilham* on 42:51, two levels of *tadabbur*, `ma'alaja al-fikr` to `sukun` on 2:260, `tazyin` blocking advice on 35:8), **Ibn Kathir** (citing al-Hasan al-Basri: *al-bayan yani al-nutq* on 55:4 — shown alongside Ibn Ashur, not merged into fake consensus), **al-Tabari**, **Fakhr al-Razi** (tafsir + kalam). | Explicitly attributed in `Source:` meta lines. |
 | **3. Philosophical Systems (Falsafa, Ishraq, Irfan, Islah)** | Ikhwan al-Safa, al-Farabi, Ibn Sina, Abu Bakr al-Razi (heterodox theology boundary explicitly flagged), Fakhr al-Din al-Razi, al-Ghazali, Ibn Rushd, Ibn Tufayl, Suhrawardi, Ibn Arabi, Mulla Sadra, Ibn Ashur, Muhammad Iqbal. | Philosopher names attached to faculty/loop claims; their inter-disagreements preserved (see Section 7 & 8). |
 | **4. Engineered Synthesis / Workflow Model** | The stage pipeline (`S0`–`S8`), Dual Tracks (A & B), numbered gates, loop IDs (`L0`–`L12`), node IDs, and the **3-cycle anti-rumination halting rule** (`HALT`). These are **analytical modelling constructs** built by integrating the above sources — they are NOT claimed to be a diagram drawn by Ibn Sina or a verse-by-verse revealed flowchart. | Labeled explicitly wherever it is a modelling rule (e.g., node `HALT`: *'My synthesis of Q 17:36, 114:4-5; Ghazali, Ibn Sina'*). |
 
 **Additional safeguards:**
-- **Local corpus status:** The local `quran-tafsir-skill` database was not built (`status: not-built`) at the time of compilation, so exact Qur'anic strings and citations were retrieved directly from the Quran.com API and verified published tafsir texts rather than simulated from memory.
-- **Hadith discipline:** The workflow anchors primarily on Qur'anic ayat and named thinkers' written works; no standalone hadith grading (*sahih / da'if*) is asserted anywhere in these diagrams.
+- **Source status (v1.1.0):** Verse numbers, the word counts above and the main tafsir attributions were checked against Quran.com and the Arabic tafsir texts. The result, including what was *not* checked, is in §0.1 and `sources.md`. Statements about philosophers were not checked line by line: open the work before quoting it.
+- **Hadith discipline:** The workflow anchors primarily on Qur'anic ayat and named thinkers' written works; no standalone hadith grading (*sahih / da'if*) is asserted anywhere in these diagrams. `anchors.md` adds a short Sunnah table, taken only from Sahih al-Bukhari and Sahih Muslim.
 - **Non-fatwa notice:** `Furqan Firewall` is a pedagogical model of epistemic and moral discernment, not a substitute for qualified scholarly legal judgment (fiqh/fatwa) on disputed rulings.
+
+### 0.1 Corrections in v1.1.0 (Zaroor padhein)
+
+Pehle ke version mein kuch baatein ghalat thi, ya asal source se zyada pakki likhi thi. Ye badla gaya:
+
+| Kahan | Pehle | Ab |
+|---|---|---|
+| §3.3 `R2` | 17:36 ka ghalat transliteration | *wa-lā taqfu mā laysa laka bihi ʿilm* |
+| `F1`, `CS2`, L11 | "new *legislative* wahy / prophet" | Koi nayi wahy nahi, aur kisi qism ka naya nabi nahi (33:40; Ibn Kathir aur al-Muyassar) |
+| `O1`, `D_Q`, `Y_B` | "Burhani proof OR witnessed yaqin" | `O1` / `D_Q` sirf wo daleel jo doosre bhi check kar sakein. Andar ka itminan `O6` mein |
+| `LIM` (Tanzih) | 32:17 | 42:11. Ayah 32:17 jannat ke chhupe hue inaam ke baare mein hai |
+| `O6`, S7 | 53:11 | Hataya gaya. Wo ayah Nabi ﷺ ke apne dil ke baare mein hai |
+| `F3`, L8 | "fidya principle" | Ibrahim (AS) ka khwab wahy aur asli hukm tha. Ye apne khwab badalne ka usool nahi |
+| §0, §2, §8 | "exact", "verbatim", "verified" | Jitna check hua utna hi likha hai |
+
+**Ayah aur node ka rishta:** kisi node par `Q ...` likha ho to iska matlab hai ke author ne us ayah se soch li hai. Ye us node ki tafsir nahi. Khaas taur par 87:2-3 (design gate), 2:31 (naming), 42:51 + 33:40 (inner input ki qismein), 37:102-107 (symbol gate) aur 2:30 (institutions) author ki *application* hain.
 
 ---
 
 ## 1. Pack Contents & Recommended Viewing Order
 
-| File / Folder (inside Complete Pack ZIP) | Format | Best use |
-|---|---|---|
-| `Quranic_Creativity_All_4_Posters_Vector.pdf` | 4-page vector PDF (page = poster size) | **Best overall quality:** infinite zoom, sharp print (A0/plotter or tiled A3), text stays vector-crisp. |
-| `PNG_HighRes/Poster_1..4_*.png` | Ultra-high-res raster PNGs (1.5x supersampled) | Quick viewing, sharing on phone/tablet, inserting into slides. Poster 1 is **8093 × 4280 px**. |
-| `SVG_Vector/Poster_1..4_*.svg` | Standalone vector SVG (Fraunces, Inter, JetBrains Mono embedded as base64 woff2) | Scalable design editing (Figma, Illustrator, Inkscape) with zero font-substitution. |
-| `Interactive_HTML_Zoom/Poster_1..4_*.html` | Self-contained offline HTML with pan & wheel-zoom controls | **Best desktop experience** on normal monitors: open in Chrome/Firefox, scroll to zoom at cursor, drag to pan, click `Fit` to see whole poster. Works 100% offline. |
-| `Mermaid_Source/*.mmd` (8 files) | Validated Mermaid `flowchart` source | Edit stages/loops as code, render with `mmdc` or Mermaid Live Editor. All 8 validated with `@mermaid-js/mermaid-cli`. |
+| File (in this repository) | Best use |
+|---|---|
+| `skills/apply-workflow/assets/posters.pdf` | All four posters, one page each, as sharp vector drawings. Best for print. |
+| `poster-1.html` … `poster-4.html`, in each skill's `assets/` | Zoomable posters for a browser. They work offline, with a keyboard, and have a "Read as text" view. |
+| `*.mmd`, in each skill's `references/` (8 files) | Mermaid `flowchart` source, for reading or editing the flow as text. |
+
+The original pack also had PNG and SVG exports. They are not in this repository.
 
 **Suggested reading order:**
 1. **Poster 1 (Master Workflow)** — macro pipeline `I1–I5 → S0–S8 → O1–O6` plus outer loop buses `L9`, `L10A`, `L10B`, `L11`. Yeh pura master map hai.
@@ -60,7 +76,7 @@ Is pack mein chaar alag cheezein jaan-bujh kar alag rakhi gayi hain — unhe mix
 Every node card has three reading zones:
 1. **Badge pill (top):** System ID — e.g. `INPUT I1`, `STAGE S3`, `GATE G0`, `FURQAN GATE 2`, `LOOP CONTROLLER`.
 2. **Title (serif Fraunces) + Body (Inter):** Plain-language function in one or two lines.
-3. **Meta strip (monospace JetBrains Mono, bottom):** Exact `Q surah:ayah` anchors and/or named philosopher-tafsir attribution. This is your verification handle.
+3. **Meta strip (monospace JetBrains Mono, bottom):** `Q surah:ayah` references and/or a named philosopher or tafsir. This tells you where to look. It is the author's application of the verse, not its tafsir.
 
 ### 2.2 Edge Types (`ETYPE`)
 
@@ -93,7 +109,7 @@ Har cognitive cycle 5 raw streams se shuru hota hai — lekin har stream ka epis
 - **`I4` — Social Khabar / Reports** `[INPUT I4]`: News, testimony, custom from people. Arrives tagged UNVERIFIED. *(Source: Q 49:6, Q 17:36)*
 - **`I5` — Inner Spontaneous Input** `[INPUT I5]`: Dreams (ru'ya/manam), sudden insight (dafa), ilham or waswas impulse. *(Source: Q 12:4, Q 91:8; Ibn Ashur 42:51)*
 
-**Asymmetry note:** `I1` (Wahy) is the *criterion* (furqan) against which `I2`–`I5` are measured; it is not one hypothesis among equals. `I4` arrives pre-tagged **UNVERIFIED** (Q 49:6). `I5` (dreams, sudden inspiration, inner impulses) always gets tagged **non-ma'sum** unless it meets the exact Qur'anic wahy channel (Q 42:51 — for post-prophetic humans, inner inspiration is never legislative revelation).
+**Asymmetry note:** `I1` (Wahy) is the *criterion* (furqan) against which `I2`–`I5` are measured; it is not one hypothesis among equals. `I4` arrives pre-tagged **UNVERIFIED** (Q 49:6). `I5` (dreams, sudden inspiration, inner impulses) always gets tagged **non-ma'sum** unless it meets the exact Qur'anic wahy channel (Q 42:51 — for post-prophetic humans, inner inspiration is never revelation, and no prophet of any kind comes after Muhammad ﷺ, 33:40).
 
 ### 3.2 The Nine Stages (`S0`–`S8`) — Full Specification
 
@@ -108,7 +124,7 @@ Har cognitive cycle 5 raw streams se shuru hota hai — lekin har stream ka epis
 #### S1 — Intake, Reception & Initial Filter
 
 - **Input:** Sensory signals, Quranic text, social khabar, inner spontaneous images/ilham.
-- **Core Mechanism:** Four distinct intake lanes: S1A empirical Nazar asking kayfa (88:17-20); S1B Iqra (jam' al-mutafarriqat — gathering scattered meanings) + Qalam writing record (96:1-5); S1C Khabar gate (49:6 fa-tabyyanu) sending unverified reports to Tawaqquf (W1); S1D inner input tagged non-mas'um (Ibn Ashur on 42:51 — non-prophet ilham is non-uniform and unregulated).
+- **Core Mechanism:** Four distinct intake lanes: S1A empirical Nazar asking kayfa (88:17-20); S1B Iqra (jam' al-mutafarriqat — gathering scattered meanings) + Qalam writing record (96:1-5); S1C Khabar gate (49:6 fa-tabayyanu) sending unverified reports to Tawaqquf (W1); S1D inner input tagged non-mas'um (Ibn Ashur on 42:51 — non-prophet ilham is non-uniform and unregulated).
 - **Output:** Tagged & partly verified perceptual/textual streams.
 - **Fail-Path & Loops:** Unverified khabar -> W1 (Tawaqquf) -> Loop L4 to seek proof; never straight to belief.
 - **Primary Sources:** Q 49:6, 17:36, 88:17-20, 96:1-5, 42:51, 91:8 | Ibn Ashur (2:31, 42:51, 55:4), Fakhr al-Razi (17:36), Ibn Kathir (55:4 nuṭq).
@@ -132,7 +148,7 @@ Har cognitive cycle 5 raw streams se shuru hota hai — lekin har stream ka epis
 #### S5 (Track A) — Rational Verification Engine (For Truth Claims)
 
 - **Input:** Articulated truth-claims and causal/interpretive models from Bayan (M5).
-- **Core Mechanism:** Tafakkur unfolds meaning & hikma (R1 — Form V, 17x; guarded against Form II fakkarа scheming, 74:18). Nazar + Tajriba audits evidence and properties (R2 — Fakhr al-Razi's non-homogeneous induction from 88:17, Ibn Sina tajriba). Qiyas burhani finds middle term (hadd awsat) and abstracts universal via tajrid & Active Intellect (R3). Mantiq gate checks form, equivocation & premise grade (R4 — Ghazali miḥakk, Ibn Rushd premise classification). Tadabbur checks micro-maqasid & macro consistency / 4:82 ikhtilaf test (R5 — Ibn Ashur's two levels).
+- **Core Mechanism:** Tafakkur unfolds meaning & hikma (R1 — Form V, 17x; guarded against Form II fakkara scheming, 74:18). Nazar + Tajriba audits evidence and properties (R2 — Fakhr al-Razi's non-homogeneous induction from 88:17, Ibn Sina tajriba). Qiyas burhani finds middle term (hadd awsat) and abstracts universal via tajrid & Active Intellect (R3). Mantiq gate checks form, equivocation & premise grade (R4 — Ghazali miḥakk, Ibn Rushd premise classification). Tadabbur checks micro-maqasid & macro consistency / 4:82 ikhtilaf test (R5 — Ibn Ashur's two levels).
 - **Output:** Verified discursive model (tagged Qat'i or Zann) OR diagnostic failure.
 - **Fail-Path & Loops:** Fail R2/R3 -> Loop L4 (more data/tajriba); Fail R4 -> Loop L5 (re-analyze & re-abstract); Fail R5 -> Loop L6 (re-compose model due to ikhtilaf).
 - **Primary Sources:** Q 17:36, 4:82, 23:68 (yaddabbaru), 38:29 (li-yaddabbaru), 47:24, 74:18, 3:191, 88:17-20 | Ibn Sina, Fakhr al-Razi, Ghazali, Ibn Rushd (burhan vs jadal vs khitaba), Ibn Ashur (tadabbur).
@@ -148,7 +164,7 @@ Har cognitive cycle 5 raw streams se shuru hota hai — lekin har stream ka epis
 #### S6 — Furqan / Tamyiz Firewall (4 Non-Bypassable Gates)
 
 - **Input:** Verified rational models from Track A AND symbolic/craft candidates from Track B (plus decoded dreams).
-- **Core Mechanism:** F1 Wahy Boundary (contradicts revealed rule or claims new legislative wahy? 42:51, 33:40). F2 Tazyin & Ego Filter (evil beautified as good 35:8/15:39, distortion after knowing 2:75, blind taqlid 2:170, sophistry). F3 Ta'bir Non-Literal Safety (symbolic vs literal: Ibrahim 37:102 -> fidya 37:107 arbitration). F4 Tazkiya & Fruit (leads to tazkiya 91:9 & manfa'a 13:17 or fujur/waswas 114:4-5? Mulla Sadra lower vs higher imaginal sources).
+- **Core Mechanism:** F1 Wahy Boundary (contradicts revealed rule or claims any new wahy or prophethood? 42:51, 33:40). F2 Tazyin & Ego Filter (evil beautified as good 35:8/15:39, distortion after knowing 2:75, blind taqlid 2:170, sophistry). F3 Ta'bir Non-Literal Safety (is a symbol being acted on literally? 12:100. The author also cites 37:102-107, where Ibrahim's dream was revelation and its ransom came from God). F4 Tazkiya & Fruit (leads to tazkiya 91:9 & manfa'a 13:17 or fujur/waswas 114:4-5? Mulla Sadra lower vs higher imaginal sources).
 - **Output:** Cleared candidates with clean provenance OR rejected/quarantined outputs.
 - **Fail-Path & Loops:** Fail F1 -> RJ1 Hard Reject (no loop overrides!). Fail F2 -> H7 Muhasaba & Shura -> Loop L7 to S0. Fail F3 -> Loop L8 to Ta'bir V2. Fail F4 -> RJ2 Quarantine -> O5.
 - **Primary Sources:** Q 42:51, 33:40, 91:8-9, 35:8, 15:39, 2:75, 2:170, 37:102-107, 12:100, 114:4-5, 42:38 (shura ref) | Ibn Ashur (42:51 non-mas'um ilham, 35:8, 37:102), Mulla Sadra (two imaginal worlds), Ghazali (muhasaba), Ibn Sina (wahm/dream audit).
@@ -157,9 +173,9 @@ Har cognitive cycle 5 raw streams se shuru hota hai — lekin har stream ka epis
 
 - **Input:** Furqan-cleared candidates.
 - **Core Mechanism:** Y1 attaches honest epistemic label: Qat'i/Yaqin vs Zann vs Takhyil/'Ibra. Y2 (Sukun al-Itminan) models Ibn Ashur on 2:260 — transition from ma'alaja al-fikr wa-l-nazar (effortful motion of inference) to simplicity of witnessed necessity ('ilm daruri / mushahada) where heart no longer needs to re-run inference; harmonizes with Ibn Sina's non-discursive intellection (structured by middle terms without sequential delay) and Iqbal's organically related intuition & intellect. Y3 issues confidence verdict.
-- **Output:** Confidence-labeled knowledge (O1) or explicit hypothesis (O2) or inner witness state (O6).
+- **Output:** Knowledge with a checkable proof (O1) or explicit hypothesis (O2) or inner witness state (O6).
 - **Fail-Path & Loops:** Loop L12: new shubha (doubt) or need to teach others (who lack your direct yaqin) routes back to Tafakkur (R1) to build discursive burhan/bayan.
-- **Primary Sources:** Q 2:260, 53:11, 20:114, 17:36 | Ibn Ashur (2:260 verbatim), Ibn Sina (mushahada & middle terms), Ghazali (inner light, Munqidh), Iqbal (intuition-thought unity).
+- **Primary Sources:** Q 2:260, 20:114, 17:36 | Ibn Ashur (2:260, summarised), Ibn Sina (mushahada & middle terms), Ghazali (inner light, Munqidh), Iqbal (intuition-thought unity).
 
 #### S8 — Externalization into World (Amal, San'a, Bayan, Khilafa)
 
@@ -174,39 +190,39 @@ Har cognitive cycle 5 raw streams se shuru hota hai — lekin har stream ka epis
 Qur'an mein do tarah ki baatein hain: **propositional truth claims** (*'ilm / burhan / khabar*) aur **symbolic-figurative creations** (*mathal, tamthil, qissa, dream imagery, sina'at / craft*). Agar har shay ko syllogism se test karo toh poetry aur parables reject ho jayengi; agar har shay ko symbolism se test karo toh false scientific claims dhoka de dengi. Isliye `M5 (Bayan)` ke baad fork:
 
 - **Track A — Rational & Empirical Proof (`R1 → R2 → R3 → R4 → R5`):** For truth claims.
-  - `R1` **Tafakkur (Form V, 17× in Qur'an)** — reflective reasoning from God's signs (`3:191`); contrasted explicitly with `P1 Fakkara` (Form II, `74:18`, *fakkara wa-qaddara* — scheming calculation, 1× in Qur'an).
-  - `R2` **Nazar & Tajriba + Premise Audit** (`17:36` — *la tastughna ma laisa laka bihi ilm*; Ibn Sina's middle-term hunt & demand-driven tajriba).
+  - `R1` **Tafakkur (Form V, 17× in Qur'an by the Quran.com concordance)** — reflective reasoning from God's signs (`3:191`); contrasted explicitly with `P1 Fakkara` (Form II, `74:18`, *fakkara wa-qaddara* — scheming calculation, 1× in Qur'an).
+  - `R2` **Nazar & Tajriba + Premise Audit** (`17:36` — *wa-lā taqfu mā laysa laka bihi ʿilm*; Ibn Sina's middle-term hunt & demand-driven tajriba).
   - `R3` **Qiyas Burhani & Tajrid** — find the middle term (*hadd awsat*); abstract universal (*ma'na*) from particular image (Ibn Sina's stages of intellect, Poster 2A).
   - `R4` **Mantiq Gate (Ghazali's *Mihakk* / Ibn Rushd's 5 premise grades)** — form validity + premise grade; detects equivocation and sophistry. Failure triggers **L5**.
-  - `R5` **Tadabbur & Nazm Macro-Check** (`4:82` *ikhtilaf* test; Ibn Ashur's two levels: details→micro-maqasid, whole system→macro coherence). Failure triggers **L6**.
+  - `R5` **Tadabbur & Nazm Macro-Check** (`4:82` *ikhtilaf* test; Ibn Ashur gives two possible meanings of tadabbur, details→maqasid and the whole Qur'an→its divine source; using them as two levels for a model is the author's step). Failure triggers **L6**.
 - **Track B — Form, Benefit & Audience Fit (`D1 → D2`):** For art, parables, designs, and craft.
   - `D1` **Audience & Medium Fit** — Ibn Rushd's three discourses by audience (burhan for specialists, khitaba for general public, mathal/takhyil for imaginative formation) + `29:43` mathal principle.
-  - `D2` **Design Gate: Taswiya, Taqdir, Hidaya** (`87:2-3` *alladhi khalaqa fa-sawwa* — proportion & form; `13:17` — foam (*zabad*) goes to waste, water beneficial for earth remains; `59:2` *i'tibar*). Failure triggers **L2** (redesign loop back to `M1 Ta'lif`).
+  - `D2` **Design Gate: Taswiya, Taqdir, Hidaya** (`87:2-3` *alladhi khalaqa fa-sawwa* describes God's creating; taking proportion, limits and direction from it as a design check is the author's application, not tafsir; `13:17` — foam (*zabad*) goes to waste, water beneficial for earth remains; `59:2` *i'tibar*). Failure triggers **L2** (redesign loop back to `M1 Ta'lif`).
 
 **Crucial convergence:** Both Track A and Track B MUST pass through the **same Stage 6 Furqan Firewall (`F1–F4`)**. Neither scientific proof nor artistic beauty is exempt from moral/spiritual audit.
 
 ### 3.4 Stage 6 — The Four Non-Negotiable Furqan Gates (`F1`–`F4`)
 
-- **`F1` — Gate 1: Wahy Boundary** `[FURQAN GATE 1]`: Violates revealed principle or claims new legislative wahy? Non-negotiable. *(Source: Q 42:51, Q 33:40; Ibn Ashur)*
+- **`F1` — Gate 1: Wahy Boundary** `[FURQAN GATE 1]`: Violates revealed principle or claims any new wahy or prophethood? Non-negotiable. *(Source: Q 42:51, Q 33:40; Ibn Ashur)*
 - **`F2` — Gate 2: Tazyin & Ego Filter** `[FURQAN GATE 2]`: Evil beautified as good? Rationalizing after knowing? Blind ancestral custom? *(Source: Q 35:8, 15:39, 2:75, 2:170)*
-- **`F3` — Gate 3: Ta'bir Non-Literal** `[FURQAN GATE 3]`: Is symbol kept symbolic (not naive literal harm)? Divine arbitration sought? *(Source: Q 37:102-107, Q 12:100)*
+- **`F3` — Gate 3: Ta'bir Non-Literal** `[FURQAN GATE 3]`: Is symbol kept symbolic (not naive literal harm)? Is it kept under revelation? *(Source: Q 12:100; application of Q 37:102-107)*
 - **`F4` — Gate 4: Tazkiya & Fruit** `[FURQAN GATE 4]`: Fruit = tazkiya/benefit, or fujur, kibr, waswas (lower soul-images)? *(Source: Q 91:8-9, 114:4-5; Mulla Sadra)*
 
 - `F1` fail → **Hard Block (`RJ` / `O5`)** — no override, no `ta'wil` to evade explicit revelation (Ibn Ashur & Ibn Rushd's shared boundary on *mas'um* vs *non-mas'um*).
 - `F2` fail (Tazyin / Hawa / rationalization detected) → **`H7` Recovery (Muhasaba + Shura)** → **Loop L7** back to `S0B`/`G0` with cleaner intention. External critic is deliberately forced in because under *tazyin* the person rejects advice (`35:8`, Ibn Ashur).
-- `F3` fail (symbol taken naively literally, or ta'wil drifts from revealed arbitration) → **`V2` / `H7` re-decoding** → **Loop L8** (`Ta'bir` calibration; `37:102–107` fidya principle — divine arbitration transforms or replaces the literal dream-interpretation).
+- `F3` fail (symbol taken naively literally, or ta'wil drifts from revealed arbitration) → **`V2` / `H7` re-decoding** → **Loop L8** (`Ta'bir` calibration; `37:102–107` is cited with care: Ibrahim's dream was revelation and a real command, which God Himself abrogated and ransomed. It gives no one else a licence to act on a dream or to rewrite one).
 - `F4` fail (fruit is *fujur*, ego-inflation, waswas, or destructive habit) → **`RJ` / `O5` quarantine** or **`H7` moral rework**.
 
 ### 3.5 Stage 7–8 Transition & Six Terminal Outputs (`O1`–`O6`)
 
-`Y1` first **labels confidence honestly**: `Qat'i / Yaqin` vs `Zann` vs `Takhyil`. Then `Y2` (**Sukun al-Itminan**, `2:260`) is where discursive proof (`ma'alaja al-fikr`) settles into witnessed certainty (*'ilm nazari → sukun* — Ibn Ashur's reading of Ibrahim's request to *see* with heart's eye, not doubt of God's power). `Y2` also generates **O6** (inner tasted transformation, *dhawq* — non-propositional).
+`Y1` first **labels confidence honestly**: `Qat'i / Yaqin` vs `Zann` vs `Takhyil`. Then `Y2` (**Sukun al-Itminan**, `2:260`) is where discursive proof (`ma'alaja al-fikr`) settles into witnessed certainty (*'ilm nazari → sukun* — Ibn Ashur's reading of Ibrahim's request to *see* how God gives life to the dead, without any doubt of God's power). Ye itminan us shakhs ka apna hai, isliye ye `O6` hai aur doosron ke liye daleel (`O1`) nahi. `Y2` also generates **O6** (inner tasted transformation, *dhawq* — non-propositional).
 
-- **`O1` — Verified 'Ilm (Knowledge)** `[OUTPUT O1]`: Burhani proof or witnessed yaqin with explicit proof-type label. *(Source: Q 2:260; Ibn Sina, Ibn Ashur)*
+- **`O1` — Verified 'Ilm (Knowledge)** `[OUTPUT O1]`: A proof others can check, with its type and scope named. Inner certainty alone is not O1; it goes to O6. *(Source: Q 17:36; Ibn Sina)*
 - **`O2` — Provisional Hypothesis (Zann)** `[OUTPUT O2]`: Labeled working model; open to test; never taught as settled dogma. *(Source: Q 17:36; Fakhr al-Razi)*
 - **`O3` — Creative Artifact (San'a)** `[OUTPUT O3]`: Craft, invention, poem, mathal or design; beauty anchored in benefit. *(Source: Q 87:2-3, 13:17; Ikhwan)*
 - **`O4` — Ethical-Civilizational Order** `[OUTPUT O4]`: Just institutions, habits and laws; deed over mere idea (Iqbal). *(Source: Q 2:30, 13:11; Ibn Ashur, Iqbal)*
 - **`O5` — Rejected / Quarantined Output** `[OUTPUT O5]`: Waswas, tazyin lies, false wahy claim or broken model: discarded/blocked. *(Source: Q 42:51, 114:4-5)*
-- **`O6` — Inner Transformation (Dhawq)** `[OUTPUT O6]`: Non-propositional tasted reality; remakes the knower: awe, love, sukoon. *(Source: Q 53:11, 91:9; Ghazali, Iqbal)*
+- **`O6` — Inner Transformation (Dhawq)** `[OUTPUT O6]`: Non-propositional tasted reality; remakes the knower: awe, love, sukoon. True for that person only; no proof for anyone else. *(Source: Q 2:260, 91:9; Ghazali, Iqbal)*
 
 ---
 
@@ -222,11 +238,11 @@ Qur'an mein do tarah ki baatein hain: **propositional truth claims** (*'ilm / bu
 | **L5** | Mantiq & Abstraction Repair Loop | Logical-form repair loop | Syllogism form invalid (equivocation, false inference) or universal abstraction contaminated by particulars. | Exit when qiyas form is valid; if premises remain non-certain, downgrade output label to Zann (O2) rather than pretend burhan. |
 | **L6** | Tadabbur Consistency & Naẓm Loop | Macro-coherence loop | Macro-consistency check finds ikhtilaf (mutual contradiction, 4:82) or clash with established verified knowledge. | Exit when micro-maqasid (details' purposes) and macro-naẓm (whole system's coherence) agree. |
 | **L7** | De-Biasing, Tazyin & Conscience Loop | Moral-epistemic de-biasing loop | Detection of tazyin (35:8), hawa, 2:75 rationalization, taqlid (2:170) OR self-reproach of Nafs Lawwama (75:2). | Exit when ego adornment stripped and motive passes intention audit. |
-| **L8** | Ta'bir / Symbolic Decoding Loop | Symbolic-imagination calibration loop | Input or residue is a dream (ru'ya/manam), vision or parable carrying symbolic form rather than literal proposition. | Exit when symbolic meaning is decoded without naive literalism (37:102-107 fidya principle). |
+| **L8** | Ta'bir / Symbolic Decoding Loop | Symbolic-imagination calibration loop | Input or residue is a dream (ru'ya/manam), vision or parable carrying symbolic form rather than literal proposition. | Exit when symbolic meaning is decoded without naive literalism. |
 | **L9** | Empirical Consequence Loop (World -> New Data) | Outer real-world feedback loop | Artifacts, prototypes or social policies (O2 tested small, O3 craft, O4 institutions) released into world produce real outcomes. | Continuous (open-ended engineering/scientific loop); each cycle must update model honestly rather than hiding failure (17:36). |
 | **L10A** | Virtuous Soul Spiral (Upward Substantial Motion) | Moral-spiritual developmental spiral (compounding upward) | Good deeds + dhikr/shukr remove ran and stabilize fu'ad, lifting nafs states upward. | Open-ended growth spiral (never 'finished' in dunya — paired with 20:114 'rabbi zidni ilma'). |
 | **L10B** | Vicious Soul Spiral + Tawba Escape | Negative habituation loop (compounding downward) | Ignored truth or repeated deliberate sin thickens ran and tightens locks, lowering future discernment. | No self-generated exit once qalb is sealed — needs external/divine intervention via ESC (Tawba + Dhikr + Mercy remembrance, Q 39:53 ref) which breaks into UP1/L10A; crisis (shubha/wake-up) also routes to S0. |
-| **L11** | Civilizational Khilafa & Ijtihad Loop (with L11A Stagnation Sub-loop) | Generational / civilizational feedback loop | Outputs of Generation N (texts, crafts, laws, habits) sediment into heritage inherited by Generation N+1. | Open-ended across history under fixed boundary 33:40 (no new legislative wahy). |
+| **L11** | Civilizational Khilafa & Ijtihad Loop (with L11A Stagnation Sub-loop) | Generational / civilizational feedback loop | Outputs of Generation N (texts, crafts, laws, habits) sediment into heritage inherited by Generation N+1. | Open-ended across history under fixed boundary 33:40 (no new wahy and no new prophet of any kind). |
 | **L12** | Doubt–Pedagogy Re-Entry Loop (Shubha & Teaching Back) | Post-yaqin epistemic & pedagogical loop | Either a new intellectual doubt (shubha) arises after yaqin OR you must explain inner witnessed knowledge to someone who lacks it. | Exit when objection is answered by proof or inner yaqin translated into clear bayan. |
 
 *Sub-loops explicitly drawn inside the posters:* **`L11A`** (Taqlid stagnation sub-loop on Poster 4C, where `INH → Path A → L11A` recycles sedimented heritage without root renewal until crisis forces return to Wahy `CS1`) and **`L7` conscience micro-loop** on Poster 4A (`UP2 Lawwama → UP3 Muhasaba → corrective deed`).
@@ -304,7 +320,7 @@ Qur'an mein do tarah ki baatein hain: **propositional truth claims** (*'ilm / bu
 - **Loop Class:** Symbolic-imagination calibration loop
 - **Trigger (When does this loop start?):** Input or residue is a dream (ru'ya/manam), vision or parable carrying symbolic form rather than literal proposition.
 - **Exact Cycle Path:** Dream/Symbol -> Ta'bir (V2 / D_TB / Q_TB) -> cross-check with waking context, bodily state & revelation -> ambiguous -> re-interpret; literal hazard -> F3 loops back to V2.
-- **Exit / Halting Condition:** Exit when symbolic meaning is decoded without naive literalism (37:102-107 fidya principle). Never let dream bypass F4 moral/tazkiya check.
+- **Exit / Halting Condition:** Exit when symbolic meaning is decoded without naive literalism. Never let dream bypass F4 moral/tazkiya check.
 - **Sources (Qur'an · Tafsir · Philosophy):** Q 12:4, 12:6, 12:43, 12:100, 37:102-107, 48:27; Ibn Sina (ta'bir & humoral distortion in dreams), Ibn Ashur (ta'wil & ru'ya).
 
 ### L9 — Empirical Consequence Loop (World -> New Data)
@@ -336,7 +352,7 @@ Qur'an mein do tarah ki baatein hain: **propositional truth claims** (*'ilm / bu
 - **Loop Class:** Generational / civilizational feedback loop
 - **Trigger (When does this loop start?):** Outputs of Generation N (texts, crafts, laws, habits) sediment into heritage inherited by Generation N+1.
 - **Exact Cycle Path:** CG1 (S0-S8 engine) -> CG2 (initiative, 13:11) -> CSED (heritage) -> INH (Inheritance Fork) -> Path A (Taqlid -> L11A stagnation loop back to CSED) / Path B (Rootless cut-off -> crisis back to Wahy CS1) / Path C (Guided Ijtihad -> Progressive Creation R_C -> L11 enriches CSED).
-- **Exit / Halting Condition:** Open-ended across history under fixed boundary 33:40 (no new legislative wahy). Healthy exit condition for each generation is guided ijtihad ('guided but unhampered', Iqbal) rather than taqlid or total rupture.
+- **Exit / Halting Condition:** Open-ended across history under fixed boundary 33:40 (no new wahy and no new prophet of any kind). Healthy exit condition for each generation is guided ijtihad ('guided but unhampered', Iqbal) rather than taqlid or total rupture.
 - **Sources (Qur'an · Tafsir · Philosophy):** Q 2:30, 2:31, 2:170-171, 13:11, 33:40, 35:1 (ref), 52:35-36; Ibn Ashur (khilafa = teaching progeny + sann al-nizam), Iqbal (progressive creation, tajdid, guided but unhampered), Ikhwan (san'a heritage).
 
 ### L12 — Doubt–Pedagogy Re-Entry Loop (Shubha & Teaching Back)
@@ -373,7 +389,7 @@ Modern overthinking aur classical *waswas* ek hi cheez nahi hain, aur Qur'anic *
 
 ### 6.3 The Four Epistemic Dispositions — Where Every Claim Lands (`Q_OUT`)
 
-- **`D_Q` — Disposition 1: Qat'i / Yaqin** `[CERTAINTY TAG]`: Valid burhan from certain premises OR witnessed yaqin (2:260). Label proof type. Caution: personal yaqin != legislation. *(Source: Q 2:260; Fakhr al-Razi, Ibn Ashur)*
+- **`D_Q` — Disposition 1: Qat'i / Yaqin** `[CERTAINTY TAG]`: Valid burhan from certain premises only. Name the proof type. Witnessed yaqin (2:260) goes to O6. Caution: personal yaqin != revelation or law. *(Source: Q 2:260; Fakhr al-Razi, Ibn Ashur)*
 - **`D_Z` — Disposition 2: Zann (Probable)** `[HYPOTHESIS TAG]`: Preponderant working model, not proof. Must go to small-scale Tajriba test (L9). *(Source: Q 17:36; Fakhr al-Razi)*
 - **`D_T` — Disposition 3: Takhyil / 'Ibra** `[SYMBOLIC TAG]`: Valid as parable, symbol or moral lesson (12:111, 29:43) -- NOT literal physics. *(Source: Q 12:111, 29:43; Ibn Rushd (poetic premises))*
 - **`D_M` — Disposition 4: Mardud / Tawaqquf** `[REJECT / SUSPEND TAG]`: Mardud = rejected (O5). Tawaqquf = hold judgment pending evidence (loop L4 open). *(Source: Q 17:36, 49:6; Fakhr al-Razi)*
@@ -386,20 +402,22 @@ Modern overthinking aur classical *waswas* ek hi cheez nahi hain, aur Qur'anic *
 
 Diagram `S2` (`Imaging & Wahm`) aur `Poster 2B (D_3)` teen different sources ko mix hone dete hain — lekin inki **metaphysical reality (haqiqat)** par philosophers ke darmiyan asli ikhtilaf hai. Yahan synthesis ke saath ikhtilaf bhi preserved hai:
 
+> **Padhne se pehle:** Is hisse mein kai baatein ahl-e-ilm ke beech **mutanazi' (contested)** hain. Inhein yahan muqable ke liye bayan kiya gaya hai, aqeede ke taur par nahi. Jahan `[contested]` likha hai, wahan thinker ka naam lein aur ikhtilaf batayein. Allah ki kisi makhlooq se koi mushabahat nahi (`42:11`), aur ye rule is hisse ke har model se upar hai.
+
 ### 7.1 The Peripatetic Baseline: Ibn Sina & al-Farabi (and Ghazali's Mirror)
 - **Imagination is *combination* (`ta'lif`) of retained forms, not creation from nothing.** Senses receive forms → `Musawwira / Khayal` (form-imagining) preserves them briefly after object leaves → `Hafiza` (memory) stores them long-term → `Mutakhayyila / Mufakkira` (cogitative-imaginative faculty) **combines and separates** them at will to produce *new* composites (a flying horse, a city plan). That is why `52:35` / `2:30–31` contrasts human *tarkib* (composition) with God's *khalq*.
-- **Al-Farabi's `Muhakat` (imitation):** Imagination imitates intelligibles *through sensible images* — e.g., representing courage by a lion, or mercy by gentle rain. `Takhyil` (creating images in others) is how a prophet-poet-legislator moves the masses without giving them syllogisms.
+- **Al-Farabi's `Muhakat` (imitation):** Imagination imitates intelligibles *through sensible images* — e.g., representing courage by a lion, or mercy by gentle rain. `Takhyil` (creating images in others) is, in al-Farabi's account, how a lawgiver moves the public without syllogisms. `[contested]` Falasifa ka ye kehna ke nabuwwat imagination ki inteha hai, mainstream aqeede mein qabool nahi: wahy Allah ki taraf se aati hai, nabi ki takhyil se nahi (`42:51`).
 - **Ghazali's 5 inner senses (`Ihya`):** Explicitly names **`tafakkur`** (cogitative faculty of the heart) alongside `khayal`, `tadhakkur` (recollection), and `hifz` (memory) — a deliberate expansion over Ibn Sina's standard five (which split into common sense, form-imagery, cogitation/wahm, memory, estimation depending on school; Poster 2A shows the variant schema). Heart-as-mirror: clean mirror receives forms/images without distortion; rust (`ran`) distorts them.
 
 ### 7.2 The Ishraqi & Akbari Turn: Realms Beyond the Skull
 - **Suhrawardi — `Muthul Mu'allaqa` (Suspended Images):** Rejects mechanical localization of inner senses in brain ventricles (why? because image-presence is not like a tiny statue sitting in a physical cavity — size paradox of internal perception). Proposes suspended/subsistent images in a non-spatial mode of being. Knowledge ultimately culminates in **`'ilm huduri`** (knowledge by direct presence, unmediated by an image-representative) — like seeing light itself rather than a picture of light.
 - **Ibn Arabi — `Khayal` as `Barzakh` (Isthmus):** Imagination is the ontological bridge between spirit and body (gives *body* to the subtle and *spirit* to the dense). Three levels distinguished on Poster 2/3 notes:
-  1. **`Khayal Mutlaq` (Absolute / Cosmic Imagination):** The entire cosmos is a self-disclosure (*tajalli*) in the divine imagination of the Real — an imaginal cosmos.
-  2. **`Khayal Munfasil` (Detached / Non-Attached Imagination):** An *objective* imaginal realm with its own subsistence, encountered rather than self-produced (Qur'anic archetype: Gabriel appearing in *bashar* human form, `19:17` ref). Corbin called access to this **`imaginal` (*mundus imaginalis*)** — NOT **"merely imaginary"** (which means fantasy/delusion).
+  1. **`Khayal Mutlaq` (Absolute / Cosmic Imagination)** `[contested]`**:** In Ibn Arabi's account, the entire cosmos is a self-disclosure (*tajalli*) in the divine imagination of the Real — an imaginal cosmos. Many scholars rejected this language. The pack does not equate the world with God.
+  2. **`Khayal Munfasil` (Detached / Non-Attached Imagination)** `[contested]`**:** In the same account, an *objective* imaginal realm with its own subsistence, encountered rather than self-produced (he cites Gabriel appearing in human form, `19:17`; that verse reports an angel sent by God, not a realm others can enter). Corbin called access to this **`imaginal` (*mundus imaginalis*)** — NOT **"merely imaginary"** (which means fantasy/delusion).
   3. **`Khayal Muttasil` (Attached / Personal Imagination):** Images tied to the individual human soul's own faculty (dreams of the night, memory, personal fantasy).
-  - **Crucial discipline (`F3`, `LIM`):** `Khayal muttasil` (personal fantasy) can masquerade as `Khayal munfasil` (objective vision). Hence `Ta'bir` cross-check + `F4` tazkiya fruit-test are mandatory before treating an inner vision as real guidance. And **`Tanzih` (`LIM`, `32:17`)** forbids spatializing God inside imagination.
-- **Mulla Sadra — `Wujud Dhihni` (Mental Existence) & Incorporeal Imagination:**
-  - Mental beings are **real modes of existence** (`wujud dhihni`) — the soul *creates* substantial mental forms just as God creates external substantial forms, differing in **intensity/degree of being**, not in "real vs fake nothingness." Rejects the simplistic argument that mental images are mere non-existent shadows (like rainbow colors or mirror reflections which have no independent ipseity).
+  - **Crucial discipline (`F3`, `LIM`):** `Khayal muttasil` (personal fantasy) can masquerade as `Khayal munfasil` (objective vision). Hence `Ta'bir` cross-check + `F4` tazkiya fruit-test are mandatory before treating an inner vision as anything more than a personal reflection. Passing them never makes it revelation or a proof. And **`Tanzih` (`LIM`, `42:11` — nothing is like Him)** forbids picturing God in imagination at all. `32:17` adds only that some rewards are beyond what anyone knows.
+- **Mulla Sadra — `Wujud Dhihni` (Mental Existence) & Incorporeal Imagination** `[contested]`**:**
+  - Mental beings are **real modes of existence** (`wujud dhihni`) — the soul, in his comparison, produces mental forms, differing from outer things in **intensity/degree of being**, not in "real vs fake nothingness." Rejects the simplistic argument that mental images are mere non-existent shadows (like rainbow colors or mirror reflections which have no independent ipseity).
   - **Imagination is incorporeal:** because an image can be *larger* than the brain (or encompass the whole universe in memory), its subject of inhesion cannot be a tiny physical organ. Imagination is the **"psychic man" (*insan nafsaniyyah*)** — a bridge between corporeal man and purely intellectual man.
   - **Two Imaginal Worlds (critical for Poster 3 `P_WS` and `F4`):** (i) **Lower internal imaginal world** — soul-generated fantasies, whims, and **satanic whisperings** arising from one's own nafs; (ii) **Higher detached imaginal world** — forms emanating from higher intelligences/spiritual sources. Not every vivid inner image is holy! `F4` (fruit = tazkiya vs fujur/kibr) is how this metaphysical distinction becomes a practical workflow test.
 
@@ -414,19 +432,19 @@ Diagram `S2` (`Imaging & Wahm`) aur `Poster 2B (D_3)` teen different sources ko 
 | Thinker | Core Contribution in This Model | Where It Lives on the Diagrams |
 |---|---|---|
 | **Ikhwan al-Safa (Rasā'il, 10th c.)** | Riyadi sciences foundation (language, grammar, arithmetic, prosody, crafts before falsafa); Adamic names (2:31 cited in Epistles 23, 28, 31); crafts/san'a imitate divine maker; number/proportion as order. | S1B (language/prosody input), E2 (san'a craft output), L11 (craft & science heritage), 2:30-31 keynote (tasmiya). |
-| **Al-Farabi (d. 950)** | Quwwa mutakhayyila deals with sensibles and imitates intelligibles through sensible likenesses (muhakat), unlike pure intellect; prophet's supreme imagination receives intelligibles as sensory images via Active Intellect; takhyil for the multitude. | V2 & M3 (symbolic likeness & mathal translation), D1 (mass teaching via takhyil/mathal), Poster 2 P2A note (active intellect & imagination bridge). |
+| **Al-Farabi (d. 950)** | `[contested on prophecy]` Quwwa mutakhayyila deals with sensibles and imitates intelligibles through sensible likenesses (muhakat), unlike pure intellect; prophet's supreme imagination receives intelligibles as sensory images via Active Intellect; takhyil for the multitude. | V2 & M3 (symbolic likeness & mathal translation), D1 (mass teaching via takhyil/mathal), Poster 2 P2A note (active intellect & imagination bridge). |
 | **Ibn Sina (Avicenna, d. 1037)** | 5 internal senses (hiss mushtarak, khayal/musawwira, wahm estimative, mutakhayyila/mufakkira, hafiza); mufakkira's ta'lif & tafsil; wahm perceives particular ma'ani (can err); middle-term hunt (hadd awsat); demand-driven Active Intellect effluence; intellect stores no images; 4 intellect stages; tajriba & non-discursive mushahada with middle-term structure; humoral distortion in dreams -> ta'bir; Flying Man thought experiment. | S2A-S2D, M1-M2, R2-R3, Y2, L1, L2, L4, L5, L8, L9; Poster 2 P2A & P2B (entire micro-engine). |
 | **Abu Bakr al-Razi (d. 925/935)** | Equal aptitude of 'aql across humans (no monopoly of truth by prophets or masters); future progress of knowledge possible; empirical critique of authorities (Shukuk 'ala Jalinūs — testing Galen); reason regulates passions moderately (al-Tibb al-Ruhani). Distinct from Quranic mainstream on wahy & five eternals — flagged as boundary tension. | S1C & S1A critical testing spirit, L4/L9 anti-taqlid empirical challenge, Poster 3 anti-authority guard (balanced against F1 Wahy gate & I1 criterion). |
-| **Fakhr al-Din al-Razi (d. 1210)** | Wujub nazar; certainty requires proven premises, zann cannot ground theological yaqin; 17:36 anti-conjecture; non-homogeneous induction on 88:17 (why camel, sky, mountains, earth? -> method applies to all types) & functional co-occurrence of benefits (khawas & manafi' -> Wise Maker); wahm in Kalam = illusion (term contrast with Ibn Sina). | S1C, R2, R4, Y1 (Zann vs Qat'i labeling), Poster 2 P2A/P3 Q_WB wahm terminology box, Poster 3 Q_PREM & D_Z dispositions. |
+| **Fakhr al-Din al-Razi (d. 1210)** | Wujub nazar; certainty requires proven premises, zann cannot ground theological yaqin; 17:36 anti-conjecture; non-homogeneous induction on 88:17 (why camel, sky, mountains, earth? -> the reflection extends to all created things) & functional co-occurrence of benefits (khawas & manafi' -> Wise Maker); wahm in Kalam = illusion (term contrast with Ibn Sina). | S1C, R2, R4, Y1 (Zann vs Qat'i labeling), Poster 2 P2A/P3 Q_WB wahm terminology box, Poster 3 Q_PREM & D_Z dispositions. |
 | **Al-Ghazali (d. 1111)** | Heart as mirror (rust ran 83:14, polish by dhikr/tawba); outer eye vs blind inner heart (22:46); Ihya's 5 inner senses explicitly naming tafakkur ('cogitative faculty of the heart') alongside khayal, tadhakkur, hifz; logic as miḥakk/touchstone attacking false premises in Tahafut not syllogistic form itself; tafakkur ladder from creatures to divine names; imagination as ladder for beginners & veil if spatialized (tanzih); kashf/dhawq & Munqidh light cast into heart after crisis. | S0 & G0 & T0 (mirror polish), S2B/S2C (khayal & tadhakkur/hifz), R1 & R4 (tafakkur & miḥakk), Y2 (inner light), H7 (muhasaba), L0, L7, L10A/B, Poster 3 RUM/HALT loop-halting, Poster 4 Panel A. |
 | **Ibn Rushd (d. 1198)** | Truth cannot contradict truth -> ta'wil for apparent conflict by specialists; Quran itself commands nazar & i'tibar (88:17, 59:2); 5 argument types by premises (demonstrative = necessary, dialectical = accepted, rhetorical = received, poetic = imaginative, sophistical = deceiving); burhan highest for philosopher, takhyil/khitaba needed to form masses; don't publicize esoteric ta'wil; cogitative mufakkira refines images & covers part of wahm. | S1C, R4 (premise grade & sophistry check), D1 (medium fit & audience), E1 (burhan vs khitaba vs mathal delivery), Poster 2 M_F (mufakkira refinement). |
 | **Ibn Tufayl (d. 1185)** | Hayy ibn Yaqzan: isolated child progresses by observation -> analogy (mushabaha) -> empirical dissection/test -> soul -> cause -> Necessary Being; recapitulates human reason's developmental history; narrative imagination itself used to convey philosophical ascent. | S1A & R2 (empirical curiosity), E2 (hands-on test), Poster 4 Panel B T2 (Ibn Tufayl Ladder node inside knowledge lifecycle). |
-| **Suhrawardi (d. 1191)** | Critiques ventricle localization & mechanical brain-impression theory; soul is one perceiver; knowledge by presence ('ilm huduri) above discursive shadow; muthul mu'allaqa (suspended images in neither place nor substrate — later systematized into independent 'alam al-mithal by commentators like Shahrazuri); uses symbolic allegory himself (al-Ghurba al-Gharbiyya: East = light/intellect, West = dark exile). | Poster 2 P2A M_S (Suhrawardi's Critique counter-model node), Poster 2 D_3 (imaginal sources), supports non-reductive dream/vision lane while L8 Ta'bir disciplines it. |
-| **Ibn Arabi (d. 1240)** | Khayal as barzakh (gives body to spirit and spirit to body); 3 levels: khayal mutlaq (cosmos as self-disclosure), khayal munfasil (objective detached imaginal world — Gabriel's bashar form 19:17 ref) and khayal muttasil (attached personal faculty); Corbin's 'imaginal' (encountered, has its own life) vs 'merely imaginary' — resists Jungian psychological reduction AND resists confusing personal images with objective world; disciplined by sharia & yaqin. | Poster 1 V2 & F3/F4 (symbolic discipline), Poster 3 LIM (tanzih & epistemic boundaries on imaginal claims) & Q_WS (distinguishing waswas/private image from higher source), context note on Imagination metaphysics in Guide. |
-| **Mulla Sadra (17th c.)** | Mental existence (wujud dhihni): soul creates real mental beings analogous to God's creation of substantial forms (different intensities of being, not subjective idealism); imaginative faculty itself incorporeal/incorruptible ('psychic man' bridge between corporeal & intellectual man); rejects mirror images/rainbows as detached imaginal beings; distinguishes lower internal imaginal world (soul-generated fantasies & satanic temptations) from higher detached world (from higher intellects); haraka jawhariyya (substantial motion). | F4 (source discrimination of images), L10A (soul's substantial motion upward spiral), Poster 3 P_WS (lower soul-generated images vs higher source), Poster 2 D_3 (three source mixing in dreams). |
-| **Ibn Ashur / Muhammad al-Tahir ibn Ashur (d. 1973)** | 2:31 is detailed proof of human khalifa merit: taught names & articulated them ('anbi' hum'); khalifa on 2:30 = tasarruf in creatures in endless ways + sann al-nizam (order/law) + teaching progeny; 55:4 bayan = i'rab 'amma fi al-damir (expressing inner maqasid via speech/gesture/glance) gifted via isti'dad & ilham of language; tadabbur two levels (details->maqasid & whole Quran->source proof, naẓm); 2:260 from 'ilm nazari burhani through ma'alaja al-fikr to sukun of witnessed yaqin; 42:51 non-prophet ilham is non-mas'um, non-regular/unregulated; 91:8 ilham definition (without teaching/experience/reflection) & both fujur/taqwah inspired; 35:8 tazyin rejects naseeha. | S0/S1D (isti'dad & non-mas'um tag), M4-M5 (Ism-Musamma & Bayan), R5 (tadabbur micro+macro, 4:82), F1/F2/F3, Y2 (Sukun al-Itminan), E3 (khilafa & sann al-nizam), L3, L6, L7, L11 — backbone of Quranic-linguistic spine. |
-| **Muhammad Iqbal (d. 1938)** | Three modes: sense-perception of nature (empirical attitude as worship), discursive thought, and intuition — 'thought and intuition are organically related', not enemies; finite Ego (Khudi) strengthens rather than dissolving; Ultimate Reality as Ultimate Ego; 'Nature is to the Divine Self as character is to the human self'; God co-worker 'provided man takes the initiative' (13:11); 'The Qur'an emphasizes deed rather than idea'; life as 'process of progressive creation' — each generation 'guided but unhampered' (ijtihad); prophet's return is creative (re-entering sweep of time to create new world of ideals) vs mystic's stay; finality of prophethood. | Y2 (intuition/witness linked to thought), E3/O4 (deed, khilafa & initiative on 13:11), L10A (Khudi strengthening), L11 & Poster 4 Panel C (guided but unhampered ijtihad, progressive creation, creative return into history within 33:40). |
-| **Tafsir pillars used alongside (Ibn Kathir, Tabari/Saheeh Int.)** | Ibn Kathir on 55:4 cites al-Hasan al-Basri ('al-bayan yani al-nutq' — bayan is articulate speech, preferring this given context of teaching Qur'an pronunciation/makhraj); Quran Uthmani text from Quran.com open API (all Arabic strings verified against corpus). | M5 (Bayan primary anchor alongside Ibn Ashur's broader reading — both shown side by side as distinct tafsir voices, no false consensus). |
+| **Suhrawardi (d. 1191)** | `[contested]` Critiques ventricle localization & mechanical brain-impression theory; soul is one perceiver; knowledge by presence ('ilm huduri) above discursive shadow; muthul mu'allaqa (suspended images in neither place nor substrate — later systematized into independent 'alam al-mithal by commentators like Shahrazuri); uses symbolic allegory himself (al-Ghurba al-Gharbiyya: East = light/intellect, West = dark exile). | Poster 2 P2A M_S (Suhrawardi's Critique counter-model node), Poster 2 D_3 (imaginal sources), supports non-reductive dream/vision lane while L8 Ta'bir disciplines it. |
+| **Ibn Arabi (d. 1240)** | `[contested]` Khayal as barzakh (gives body to spirit and spirit to body); 3 levels: khayal mutlaq (cosmos as self-disclosure), khayal munfasil (objective detached imaginal world — Gabriel's bashar form 19:17 ref) and khayal muttasil (attached personal faculty); Corbin's 'imaginal' (encountered, has its own life) vs 'merely imaginary' — resists Jungian psychological reduction AND resists confusing personal images with objective world; disciplined by sharia & yaqin. | Poster 1 V2 & F3/F4 (symbolic discipline), Poster 3 LIM (tanzih & epistemic boundaries on imaginal claims) & Q_WS (distinguishing waswas/private image from higher source), context note on Imagination metaphysics in Guide. |
+| **Mulla Sadra (17th c.)** | `[contested]` Mental existence (wujud dhihni): soul produces mental beings with a lower intensity of being (his comparison with God's creating is not adopted here: 42:11); imaginative faculty itself incorporeal/incorruptible ('psychic man' bridge between corporeal & intellectual man); rejects mirror images/rainbows as detached imaginal beings; distinguishes lower internal imaginal world (soul-generated fantasies & satanic temptations) from higher detached world (from higher intellects); haraka jawhariyya (substantial motion). | F4 (source discrimination of images), L10A (soul's substantial motion upward spiral), Poster 3 P_WS (lower soul-generated images vs higher source), Poster 2 D_3 (three source mixing in dreams). |
+| **Ibn Ashur / Muhammad al-Tahir ibn Ashur (d. 1973)** | 2:31 is evidence of human fitness for khilafa: taught names & articulated them ('anbi' hum'); khalifa on 2:30 = tasarruf in creatures in endless ways + sann al-nizam (order/law) + teaching progeny; 55:4 bayan = i'rab 'amma fi al-damir (expressing inner maqasid; in the verse, speech, with gesture and glance as a lesser form) gifted via isti'dad & ilham of language; tadabbur, two possible meanings (details->maqasid; whole Quran->proof of its source); 2:260 from 'ilm nazari burhani through ma'alaja al-fikr to sukun of witnessed yaqin; 42:51 non-prophet ilham is non-mas'um, non-regular/unregulated; 91:8 ilham (special sense: without teaching/experience/reflection; he reads it more widely here); 35:8 tazyin rejects naseeha. | S0/S1D (isti'dad & non-mas'um tag), M4-M5 (Ism-Musamma & Bayan), R5 (tadabbur micro+macro, 4:82), F1/F2/F3, Y2 (Sukun al-Itminan), E3 (khilafa & sann al-nizam), L3, L6, L7, L11 — backbone of Quranic-linguistic spine. |
+| **Muhammad Iqbal (d. 1938)** | `[contested]` Three modes: sense-perception of nature (empirical attitude as worship), discursive thought, and intuition — 'thought and intuition are organically related', not enemies; finite Ego (Khudi) strengthens rather than dissolving; Ultimate Reality as Ultimate Ego; 'Nature is to the Divine Self as character is to the human self'; his phrase that God becomes man's co-worker 'provided man takes the initiative' (on 13:11; the verse speaks of God changing a people's condition when they change themselves); 'The Qur'an emphasizes deed rather than idea'; life as 'process of progressive creation' — each generation 'guided but unhampered' (ijtihad); prophet's return is creative (re-entering sweep of time to create new world of ideals) vs mystic's stay; finality of prophethood. | Y2 (intuition/witness linked to thought), E3/O4 (deed, khilafa & initiative on 13:11), L10A (Khudi strengthening), L11 & Poster 4 Panel C (guided but unhampered ijtihad, progressive creation, creative return into history within 33:40). |
+| **Tafsir pillars used alongside (Ibn Kathir, Tabari/Saheeh Int.)** | Ibn Kathir on 55:4 cites al-Hasan al-Basri ('al-bayan yani al-nutq' — bayan is articulate speech, preferring this given context of teaching Qur'an pronunciation/makhraj); Verse references follow Quran.com (references checked in v1.1.0, see `sources.md`). | M5 (Bayan primary anchor alongside Ibn Ashur's broader reading — both shown side by side as distinct tafsir voices, no false consensus). |
 
 ---
 
@@ -450,7 +468,7 @@ Diagram `S2` (`Imaging & Wahm`) aur `Poster 2B (D_3)` teen different sources ko 
 - `G0` **Gate: Heart Open & Ready?** — *Q 39:22 vs 47:24; Q 35:8*
 - `T0` **Tazkiya & Sadr-Sharh** — *Q 91:9, Q 39:22; Ghazali*
 
-**Group `P_S1` — STAGE 1: Intake & Tabyin** *(Reception, reading, report check)*
+**Group `P_S1` — STAGE 1: Intake & Tabayyun** *(Reception, reading, report check)*
 
 - `S1A` **Empirical Intake & Nazar** — *Q 88:17-20; Ibn Sina, Ibn Tufayl*
 - `S1B` **Iqra & Qalam (Textual Intake)** — *Q 96:1-5*
@@ -511,12 +529,12 @@ Diagram `S2` (`Imaging & Wahm`) aur `Poster 2B (D_3)` teen different sources ko 
 
 **Group `P_OUT` — TERMINAL OUTPUTS (O1-O6)** *(Classified results leaving the loop)*
 
-- `O1` **Verified 'Ilm (Knowledge)** — *Q 2:260; Ibn Sina, Ibn Ashur*
+- `O1` **Verified 'Ilm (Knowledge)** — *Q 17:36; Ibn Sina*
 - `O2` **Provisional Hypothesis (Zann)** — *Q 17:36; Fakhr al-Razi*
 - `O3` **Creative Artifact (San'a)** — *Q 87:2-3, 13:17; Ikhwan*
 - `O4` **Ethical-Civilizational Order** — *Q 2:30, 13:11; Ibn Ashur, Iqbal*
 - `O5` **Rejected / Quarantined Output** — *Q 42:51, 114:4-5*
-- `O6` **Inner Transformation (Dhawq)** — *Q 53:11, 91:9; Ghazali, Iqbal*
+- `O6` **Inner Transformation (Dhawq)** — *Q 91:9; Ghazali, Iqbal*
 
 **Outer Loop Controllers on bottom bus (`G_OUTERLOOPS`):**
 
@@ -599,11 +617,11 @@ Diagram `S2` (`Imaging & Wahm`) aur `Poster 2B (D_3)` teen different sources ko 
 **Group `Q_F1` — GATE 1: SOURCE & WAHY BOUNDARY** *(Is this revelation, report, intuition or claim of truth?)*
 
 - `Q_SRC` **Classify Source Type First** — *Q 42:51 (modes), Q 17:36*
-- `Q_KH` **A) Khabar Gate (49:6 Tabyin)** — *Q 49:6, Q 17:36*
+- `Q_KH` **A) Khabar Gate (49:6 Tabayyun)** — *Q 49:6, Q 17:36*
 - `Q_TB` **C) Symbol Gate (Ta'bir First)** — *Q 12:100; Q 37:102-107; Ibn Sina*
 - `Q_WAH` **Wahy Boundary (Hard Non-Negotiable)** — *Q 42:51, Q 33:40; Ibn Ashur (non-mas'um)*
 
-**Group `Q_F2` — GATE 2: PREMISES, FORm & WAHM** *(Is proof real, or imagination dressed as proof?)*
+**Group `Q_F2` — GATE 2: PREMISES, FORM & WAHM** *(Is proof real, or imagination dressed as proof?)*
 
 - `Q_FORM` **Mantiq Form & Equivocation Check** — *Ghazali (Mihakk al-Nazar / Mi'yar)*
 - `Q_PREM` **Premise Grade Check ('Ilm vs Zann)** — *Q 17:36; Fakhr al-Razi, Ibn Sina*
@@ -616,7 +634,7 @@ Diagram `S2` (`Imaging & Wahm`) aur `Poster 2B (D_3)` teen different sources ko 
 - `P_TR` **P3 - Tahrif After Knowing / Taqlid** — *Q 2:75 ('aqaluhu), Q 2:170*
 - `P_WS` **P4 - Waswas & Lower Images** — *Q 114:4-5; Mulla Sadra (lower imaginal)*
 - `G_MOT` **Master Motive & Tazkiya Gate** — *Q 91:8-9, Q 13:17*
-- `LIM` **Limits of Imagination (Tanzih)** — *Q 32:17, 33:40; Ghazali, Ibn Ashur*
+- `LIM` **Limits of Imagination (Tanzih)** — *Q 42:11, 32:17, 33:40; Ghazali*
 
 **Group `Q_F4` — GATE 4: TAFakkur vs WASWAS LOOP TEST** *(How to stop infinite rumination)*
 
@@ -685,7 +703,7 @@ Diagram `S2` (`Imaging & Wahm`) aur `Poster 2B (D_3)` teen different sources ko 
 **Group `KB_Y` — CONSOLIDATION** *(Yaqin and Sukun outcomes)*
 
 - `Y_A` **Burhani Yaqin (O1 Knowledge)** — *Q 17:36 ('ilm); Fakhr al-Razi*
-- `Y_B` **Sukun al-Itminan (O6 / O1)** — *Q 2:260; Ibn Ashur 2:260 (verbatim)*
+- `Y_B` **Sukun al-Itminan (O6, personal)** — *Q 2:260; Ibn Ashur 2:260*
 
 **Group `KB_C` — LOOP CONTROLLERS** *(Evidence loop L4 & Shubha loop L12)*
 
@@ -726,7 +744,7 @@ Diagram `S2` (`Imaging & Wahm`) aur `Poster 2B (D_3)` teen different sources ko 
 
 ## 10. Editing & Re-rendering the Mermaid Source Files
 
-Pack ke `Mermaid_Source/` folder mein 8 `.mmd` files hain, sab `mermaid-cli` (`mmdc`) se validated:
+Har skill ke `references/` folder mein uski `.mmd` files hain, kul 8:
 
 - `Chat_Master_Simple.mmd` — compact, mobile-friendly master overview (chat mein bhi inline render hota hai).
 - `Poster_1_Master.mmd` — full Poster 1 flow (49 nodes, all loops, Track A & B, Furqan gates, outer loop controllers).
@@ -734,14 +752,9 @@ Pack ke `Mermaid_Source/` folder mein 8 `.mmd` files hain, sab `mermaid-cli` (`m
 - `Poster_3_Furqan_Firewall.mmd` — Poster 3 firewall + pathologies + dispositions.
 - `Poster_4A_Soul_Spiral.mmd`, `Poster_4B_Knowledge_Lifecycle.mmd`, `Poster_4C_Civilizational_Khilafa.mmd` — Poster 4 ke teen panels.
 
-**Local render command:**
+**Dekhne ya badalne ka tareeqa:** `.mmd` file ka text [Mermaid Live Editor](https://mermaid.live) mein paste karein, ya GitHub par ek ```` ```mermaid ```` block mein rakhein. Kuch install karne ki zaroorat nahi.
 
-```bash
-# npm i -g @mermaid-js/mermaid-cli
-mmdc -i Poster_1_Master.mmd -o Poster_1.svg -b transparent -p puppeteer.json
-```
-
-(`puppeteer.json` pack mein included hai — Linux sandbox/server par Chromium `--no-sandbox` flag ke saath chalane ke liye. Desktop par aam taur par `-p puppeteer.json` ki zaroorat nahi padti.)
+**Posters badalne ka tareeqa:** posters Mermaid se nahi bante. Unka source repository ke `posters/` folder mein hai; README ka "Maintain" hissa dekhein.
 
 **Mermaid v11 syntax rule (jo error aata hai uska fix):** Labeled dotted edges hamesha canonical form mein likhein:
 - Sahi: `A -.->|"L2: re-compose"| B`

@@ -25,9 +25,14 @@ FIELDS["1.1.0"] = FIELDS["1.0.0"] | {"displayName", "privacyPolicyUrl", "termsOf
 PLUGIN_NAME = re.compile(r"[a-z0-9]([a-z0-9.-]{0,62}[a-z0-9])?$")
 SKILL_NAME = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*$")
 LINK = re.compile(r"\[[^\]]+\]\(([^)\s]+)\)")
-# Hand-written Markdown whose relative links must resolve. The source guide is
-# kept exactly as supplied and is not checked.
-DOCS = ["README.md", "AGENTS.md"]
+# Hand-written Markdown whose relative links must resolve. The source guide
+# names files of the original pack and is not checked.
+DOCS = ["README.md", "AGENTS.md", "CHANGELOG.md"]
+OPENAI_YAML = re.compile(r'interface:\n  display_name: "([^"]+)"\n  short_description: "([^"]+)"\n'
+                         r'  default_prompt: "([^"]+)"\n')
+# Wording corrected in 1.1.0 that must not come back. The guide's own list of corrections is exempt.
+RETIRED = ("tastughna", "legislative wahy", "legislative prophet", "tabyyanu", "witnessed yaqin with", "(verbatim)", "107 fidya",
+           "--no-sandbox", "npm i -g")
 
 errors = []
 
@@ -47,10 +52,19 @@ def unique(pairs):
 
 def load(rel):
     try:
-        return json.loads((ROOT / rel).read_text(encoding="utf8"), object_pairs_hook=unique)
-    except (OSError, ValueError) as err:
+        data = json.loads((ROOT / rel).read_text(encoding="utf8"), object_pairs_hook=unique)
+    except (OSError, ValueError, RecursionError) as err:
         check(False, "%s: %s" % (rel, err))
         return {}
+    check(isinstance(data, dict), "%s: the top level must be an object" % rel)
+    return data if isinstance(data, dict) else {}
+
+
+def typed(obj, key, kind, where):
+    """Return obj[key] if it has the right type, otherwise record an error and return an empty one."""
+    value = obj.get(key, kind())
+    check(isinstance(value, kind), "%s: %s must be %s" % (where, key, kind.__name__))
+    return value if isinstance(value, kind) else kind()
 
 
 def portable_manifest():
@@ -59,15 +73,21 @@ def portable_manifest():
     check(version, "plugin.json: $schema is not a known Agent Plugins version")
     unknown = set(m) - FIELDS.get(version, set(m))
     check(not unknown, "plugin.json: fields outside the closed schema: %s" % sorted(unknown))
-    name = m.get("name", "")
+    name = typed(m, "name", str, "plugin.json")
     check(PLUGIN_NAME.match(name) and ".." not in name and "--" not in name,
           "plugin.json: name breaks the Agent Plugins naming rules")
-    check(set(m.get("author", {})) <= {"name", "email", "url"}, "plugin.json: unknown author field")
-    check(all(isinstance(v, dict) for v in m.get("extensions", {}).values()),
+    check(re.match(r"\d+\.\d+\.\d+$", typed(m, "version", str, "plugin.json")),
+          "plugin.json: version must look like 1.2.3")
+    check(typed(m, "description", str, "plugin.json").strip(), "plugin.json: description is empty")
+    check(set(typed(m, "author", dict, "plugin.json")) <= {"name", "email", "url"},
+          "plugin.json: unknown author field")
+    extensions = typed(m, "extensions", dict, "plugin.json")
+    check(all(isinstance(v, dict) for v in extensions.values()),
           "plugin.json: every extensions value must be an object")
-    interface = m.get("extensions", {}).get("com.openai", {}).get("interface", {})
+    interface = typed(typed(extensions, "com.openai", dict, "plugin.json"), "interface", dict,
+                      "plugin.json: com.openai")
     for key in ("logo", "composerIcon"):
-        icon = interface.get(key, "")
+        icon = typed(interface, key, str, "plugin.json: com.openai")
         check(icon.startswith("./") and (ROOT / icon).is_file(),
               "plugin.json: com.openai %s does not point at a file" % key)
     # Agent Plugins 1.1.0 reserves the root assets/ directory for the plugin icon.
@@ -75,8 +95,25 @@ def portable_manifest():
     check(not extra, "assets/: only icon.* may live here, found %s" % extra)
     check((ROOT / "assets" / "icon.png").is_file(), "assets/icon.png is missing")
     for rel in ("mcp.json", "hooks.json"):
-        check(not (ROOT / rel).exists() or load(rel).get("$schema", "").split("/")[-2:-1] == [version],
+        check(not (ROOT / rel).exists() or str(load(rel).get("$schema")).split("/")[-2:-1] == [version],
               "%s must target the same Agent Plugins version as plugin.json" % rel)
+
+
+def licence():
+    m = load("plugin.json")
+    path = ROOT / "LICENSE"
+    check(path.is_file() and path.read_text(encoding="utf8").strip(), "LICENSE is missing or empty")
+    check(typed(m, "license", str, "plugin.json").strip(), "plugin.json: license is missing")
+
+
+def openai_listing(folder, title):
+    path = folder / "agents" / "openai.yaml"
+    rel = path.relative_to(ROOT).as_posix()
+    match = OPENAI_YAML.fullmatch(path.read_text(encoding="utf8")) if path.is_file() else None
+    check(match, "%s: expected display_name, short_description and default_prompt in quotes" % rel)
+    if match:
+        check(match.group(1) == title, "%s: display_name must equal the skill title %r" % (rel, title))
+        check(25 <= len(match.group(2)) <= 64, "%s: short_description must be 25 to 64 characters" % rel)
 
 
 def skills():
@@ -95,7 +132,10 @@ def skills():
         check(name == d.name, "%s: frontmatter name must equal the directory name" % rel)
         check(SKILL_NAME.match(name) and len(name) <= 64, "%s: invalid skill name" % rel)
         check(0 < len(desc) <= 1024, "%s: description must be 1 to 1024 characters" % rel)
+        check(desc.startswith("Use when "), "%s: description must start with the trigger, 'Use when'" % rel)
+        check(" Not for " in desc, "%s: description must say what the skill is not for" % rel)
         check(build.STANDARD_HEADING in body, "%s: shared standard section is missing" % rel)
+        openai_listing(d, body.splitlines()[0].lstrip("# "))
     check(len(names) == len(set(names)), "skills/: duplicate skill names")
     nested = [p for p in SKILLS.rglob("SKILL.md") if p.parent.parent != SKILLS]
     check(not nested, "skills/: SKILL.md below the first level is never discovered: %s" % nested)
@@ -121,18 +161,43 @@ def links():
                   "%s: broken link %s" % (doc.relative_to(ROOT).as_posix(), target))
 
 
+def wording():
+    """Corrected mistakes stay corrected, in the sources and in what is built from them."""
+    files = [p for p in SKILLS.rglob("*") if p.suffix in (".md", ".mmd")]
+    files += (ROOT / "posters").glob("*.svg")
+    for path in files:
+        text = path.read_text(encoding="utf8")
+        for phrase in RETIRED:
+            check(phrase not in text, "%s: retired wording %r" % (path.relative_to(ROOT).as_posix(), phrase))
+
+
+def readme():
+    """Install commands name the repository many times, so a rename must reach all of them."""
+    path = ROOT / "README.md"
+    if not path.is_file():
+        check(False, "README.md is missing")
+        return
+    slug = typed(load("plugin.json"), "repository", str, "plugin.json").split("github.com/")[-1]
+    named = set(re.findall(r"CodeWithJuber/[\w.-]*\w", path.read_text(encoding="utf8")))
+    check(named == {slug}, "README.md: repository names %s, plugin.json says %s" % (sorted(named), slug))
+    version = load("plugin.json").get("version")
+    log = ROOT / "CHANGELOG.md"
+    check(log.is_file() and "\n## %s" % version in log.read_text(encoding="utf8"),
+          "CHANGELOG.md has no entry for version %s" % version)
+
+
 def derived():
     try:
         expected = build.generated()
-    except (KeyError, ValueError) as err:
-        check(False, "build failed: %s" % err)
+    except (AttributeError, KeyError, OSError, TypeError, ValueError) as err:
+        check(False, "build failed: %s: %s" % (type(err).__name__, err))
         return
     for rel, content in expected.items():
         path = ROOT / rel
         check(path.is_file() and path.read_text(encoding="utf8") == content,
               "%s is stale, run python3 scripts/build.py" % rel)
-    check(len(expected["universal/instructions.md"]) <= build.INSTRUCTIONS_LIMIT,
-          "universal/instructions.md exceeds %d characters" % build.INSTRUCTIONS_LIMIT)
+    check(build.posters.pdf_is_current(),
+          "posters.pdf is older than posters/, run node scripts/render_pdf.js")
     # Every manifest an agent reads must name the same plugin and version.
     m = load("plugin.json")
     for rel in (".codex-plugin/plugin.json", ".claude-plugin/plugin.json",
@@ -147,7 +212,7 @@ def derived():
 
 
 def main():
-    for step in (portable_manifest, skills, links, derived):
+    for step in (portable_manifest, licence, skills, links, wording, readme, derived):
         step()
     if errors:
         print("\n".join("FAIL " + e for e in errors), file=sys.stderr)

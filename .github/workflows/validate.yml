@@ -10,15 +10,20 @@ permissions:
 
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v7
-      - name: Manifests, skills, links and derived files
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Manifests, skills, links, wording and derived files
         run: python3 -B scripts/validate.py
+      - name: Build and validator tests
+        run: python3 -B scripts/test_scripts.py
       - name: Furqan routing checker tests
         run: python3 -B skills/furqan-review/scripts/test_check.py
       - name: Agent Skills reference validator
         run: |
           for skill in skills/*/; do
-            pipx run --spec skills-ref agentskills validate "$skill"
+            pipx run --spec skills-ref==0.1.1 agentskills validate "$skill"
           done
