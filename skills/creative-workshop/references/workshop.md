@@ -4,15 +4,17 @@
 
 **Original fiction in Hinglish**
 
-Ayaan ne masjid ke group mein padha, “Kal se library band.” Uska angutha Forward par tha. Neeche kisi bachche ne poocha, “Phir meri kitab ka kya hoga?”
+Nani ki silai machine ka pedal phir atak gaya. Sana ne upar se zor lagaya. Kuch nahi hua.
 
-Ayaan ne librarian ko phone kiya. “Kal bas ek almari ki marammat hai,” unhone kaha. “Baaki library khuli hai.”
+“Nayi le lete hain,” usne kaha.
 
-Ayaan ne group mein naya message likha, “Library khuli rahegi. Kal bachchon ki kitaabein saamne wali mez par milengi.”
+Nani ne machine ulti ki aur ek chhota brush uske haath mein diya. Neeche dhaage ka gola phansa tha, teen rang ka. Sana ne neela pehchaan liya. “Ye toh mere school wale bag ka hai.”
 
-Agle din woh bachcha sabse pehle aaya. Usne do kitaabein uthayi. “Ek meri hai,” woh bola, “aur ek us dost ki, jise laga tha library band hai.”
+“Aur ye peela tumhari Ammi ke jhoole ka,” Nani boli.
 
-The story resolves the uncertainty through a specific action. It makes no claim about an actual community and quotes no religious authority.
+Sana ne dhaage nikaale, lekin phenke nahi. Shaam tak machine chal rahi thi, aur uske dabbe par teen rang ki ek chhoti si gaanth bandhi thi.
+
+Sana first uses force, then looks underneath, and her last action shows what changed. No one states a lesson. The piece makes no factual claim and quotes no religious authority. Write a new plot for each request.
 
 ## A metaphor with a boundary
 

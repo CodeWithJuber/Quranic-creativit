@@ -1,0 +1,740 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3034" height="4459" viewBox="0 0 3034 4459">
+    <pattern id="girihPattern" width="96" height="96" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#9C6E1E" stroke-width="0.9" opacity="0.065">
+        <polygon points="48,8 76,20 88,48 76,76 48,88 20,76 8,48 20,20"/>
+        <polygon points="48,24 65,31 72,48 65,65 48,72 31,65 24,48 31,31"/>
+        <line x1="0" y1="48" x2="24" y2="48"/>
+<line x1="72" y1="48" x2="96" y2="48"/>
+        <line x1="48" y1="0" x2="48" y2="24"/>
+<line x1="48" y1="72" x2="48" y2="96"/>
+      </g>
+    </pattern>
+    <marker id="mk_0" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#3E4E59"/>
+</marker>
+<marker id="mk_1" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#355F4B"/>
+</marker>
+<marker id="mk_2" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#B5412B"/>
+</marker>
+<marker id="mk_3" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#8C8477"/>
+</marker>
+<marker id="mk_4" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#2A6274"/>
+</marker>
+<marker id="mk_5" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#9C6E1E"/>
+</marker>
+<marker id="mk_6" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#8C6219"/>
+</marker>
+  <rect x="0" y="0" width="3034" height="4459" fill="#F7F2E7"/>
+<rect x="0" y="0" width="3034" height="4459" fill="url(#girihPattern)"/>
+<rect x="14" y="14" width="3006" height="4431" fill="none" stroke="#C8BEA8" stroke-width="1.5"/>
+<rect x="20" y="20" width="2994" height="4419" fill="none" stroke="#DED6C6" stroke-width="0.8"/>
+<rect x="20" y="20" width="2994" height="170" fill="#FAF7F0" opacity="0.9"/>
+<rect x="20" y="190" width="2994" height="3" fill="#B5412B"/>
+<rect x="20" y="195" width="2994" height="1" fill="#9C6E1E"/>
+<polygon points="129.3,94.0 84.0,139.3 38.7,94.0 84.0,48.7" fill="none" stroke="#B5412B" stroke-width="2.4"/>
+          <polygon points="116.0,126.0 52.0,126.0 52.0,62.0 116.0,62.0" fill="none" stroke="#9C6E1E" stroke-width="2.4"/>
+          <circle cx="84" cy="94" r="10.88" fill="#B5412B" opacity="0.88"/>
+<text x="138" y="86" font-family="Fraunces" font-weight="700" font-size="33" fill="#1F2421"><tspan x="138" dy="0">THE GREAT LOOPS: SOUL SPIRAL, KNOWLEDGE CYCLE &amp; CIVILIZATION</tspan></text>
+<text x="138" y="128" font-family="Inter" font-weight="400" font-size="15.5" fill="#555046"><tspan x="138" dy="0">Beyond single-thought processing: how loops shape a human soul across years (L10), build knowledge across tests (L4/L6/L12), and move civilizations across generations (L11)</tspan></text>
+<rect x="2272" y="34" width="710" height="142" rx="12" fill="#FDFBF7" stroke="#D6CEBE" stroke-width="1.3"/>
+<text x="2292" y="59" font-family="Fraunces" font-weight="600" font-size="15.5" fill="#1F2421">VISUAL LEGEND — Node Types &amp; Edge Flows</text>
+<rect x="2292" y="72" width="20" height="16" rx="3" fill="#F6ECD4" stroke="#8C6219" stroke-width="2"/>
+<text x="2320" y="84.5" font-family="Inter" font-weight="500" font-size="12" fill="#2B2F2B">Wahy / Revelation</text>
+<rect x="2518" y="72" width="20" height="16" rx="3" fill="#FBF4E2" stroke="#9C6E1E" stroke-width="2"/>
+<text x="2546" y="84.5" font-family="Inter" font-weight="500" font-size="12" fill="#2B2F2B">Imagination / Synthesis</text>
+<rect x="2744" y="72" width="20" height="16" rx="3" fill="#EEF3F8" stroke="#2E4963" stroke-width="2"/>
+<text x="2772" y="84.5" font-family="Inter" font-weight="500" font-size="12" fill="#2B2F2B">Gate / Logic Process</text>
+<rect x="2292" y="102" width="20" height="16" rx="3" fill="#EAF2EC" stroke="#355F4B" stroke-width="2"/>
+<text x="2320" y="114.5" font-family="Inter" font-weight="500" font-size="12" fill="#2B2F2B">Recovery / Tazkiya</text>
+<rect x="2518" y="102" width="20" height="16" rx="3" fill="#FAEAE5" stroke="#B5412B" stroke-width="2"/>
+<text x="2546" y="114.5" font-family="Inter" font-weight="500" font-size="12" fill="#2B2F2B">Failure / Quarantine</text>
+<rect x="2744" y="102" width="20" height="16" rx="3" fill="#F5ECE4" stroke="#8A4B32" stroke-width="2"/>
+<text x="2772" y="114.5" font-family="Inter" font-weight="500" font-size="12" fill="#2B2F2B">Yaqin / Witness / Khilafa</text>
+<line x1="2292" y1="140" x2="2336" y2="140" stroke="#3E4E59" stroke-width="2.4"/>
+<text x="2342" y="144" font-family="Inter" font-size="12" fill="#2B2F2B">Forward flow</text>
+<line x1="2452" y1="140" x2="2496" y2="140" stroke="#2A6274" stroke-width="2.4" stroke-dasharray="7 4"/>
+<text x="2502" y="144" font-family="Inter" font-size="12" fill="#2B2F2B">Loop return (L#)</text>
+<line x1="2650" y1="140" x2="2694" y2="140" stroke="#B5412B" stroke-width="2.4"/>
+<text x="2700" y="144" font-family="Inter" font-size="12" fill="#2B2F2B">Fail / reject path</text>
+<text x="2292" y="164" font-family="JetBrains Mono" font-size="10.5" fill="#6B5D4F">IDs: I1-I5 inputs | S0-S8 stages | L0-L12 loops | O1-O6 outputs</text>
+<rect x="32" y="214" width="2970" height="1123" rx="16" fill="#FDFBF7" stroke="#D6CEBE" stroke-width="1.3"/>
+<rect x="32" y="214" width="8" height="1123" rx="4" fill="#B5412B"/>
+<text x="56" y="246" font-family="Fraunces" font-weight="600" font-size="21.5" fill="#1F2421">Panel A - Moral-Soul Trajectory Loops: Ammara -&gt; Lawwama -&gt; Mutma'inna vs Ran Spiral</text>
+<text x="56" y="270" font-family="Inter" font-weight="400" font-size="13.5" fill="#5A544A">L10A virtuous spiral, L7 conscience micro-loop, L10B vicious spiral and the Tawba escape hatch</text>
+<text x="2978" y="248" text-anchor="end" font-family="JetBrains Mono" font-size="13" fill="#8C6219">P4A · Panel 1/3</text>
+<line x1="50" y1="290" x2="2984" y2="290" stroke="#E5DECF" stroke-width="1"/>
+<g transform="translate(62,304) scale(0.9864406779661017)">
+<rect x="36" y="303" width="370" height="348" rx="14" fill="#F5F1E8" stroke="#CFC7B8" stroke-width="1.6"/>
+<path d="M 36 373 L 36 316 Q 36 303 49 303 L 393 303 Q 406 303 406 316 L 406 373 Z" fill="#EAE4D6" stroke="#CFC7B8" stroke-width="1.2"/>
+<text x="56" y="329" font-family="Fraunces" font-weight="600" font-size="15" fill="#333832"><tspan x="56" dy="0">STARTING CONDITION</tspan></text>
+<text x="56" y="356" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Unpolished human baseline</text>
+<rect x="526" y="337" width="360" height="280" rx="14" fill="#F5F1E8" stroke="#CFC7B8" stroke-width="1.6"/>
+<path d="M 526 407 L 526 350 Q 526 337 539 337 L 873 337 Q 886 337 886 350 L 886 407 Z" fill="#EAE4D6" stroke="#CFC7B8" stroke-width="1.2"/>
+<text x="546" y="363" font-family="Fraunces" font-weight="600" font-size="15" fill="#333832"><tspan x="546" dy="0">MORAL CROSSROADS</tspan></text>
+<text x="546" y="390" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Hawa (desire) vs Tazkiya (purification)</text>
+<rect x="1006" y="108" width="1406" height="328" rx="14" fill="#F1F5F0" stroke="#BFD0C3" stroke-width="1.6"/>
+<path d="M 1006 178 L 1006 121 Q 1006 108 1019 108 L 2399 108 Q 2412 108 2412 121 L 2412 178 Z" fill="#E2ECE4" stroke="#BFD0C3" stroke-width="1.2"/>
+<text x="1026" y="134" font-family="Fraunces" font-weight="600" font-size="15" fill="#2E5544"><tspan x="1026" dy="0">UPWARD PATH (Virtuous Spiral L10A)</tspan></text>
+<text x="1026" y="161" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Ammara -&gt; Lawwama -&gt; Mutma'inna</text>
+<rect x="1006" y="521" width="1406" height="324" rx="14" fill="#FBF1ED" stroke="#E3C2B8" stroke-width="1.6"/>
+<path d="M 1006 591 L 1006 534 Q 1006 521 1019 521 L 2399 521 Q 2412 521 2412 534 L 2412 591 Z" fill="#F5E2DB" stroke="#E3C2B8" stroke-width="1.2"/>
+<text x="1026" y="547" font-family="Fraunces" font-weight="600" font-size="15" fill="#9B3722"><tspan x="1026" dy="0">DOWNWARD PATH (Vicious Spiral L10B)</tspan></text>
+<text x="1026" y="574" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Tazyin -&gt; Sin -&gt; Ran -&gt; Deeper Delusion</text>
+<rect x="2532" y="307" width="368" height="340" rx="14" fill="#F1F5F0" stroke="#BFD0C3" stroke-width="1.6"/>
+<path d="M 2532 377 L 2532 320 Q 2532 307 2545 307 L 2887 307 Q 2900 307 2900 320 L 2900 377 Z" fill="#E2ECE4" stroke="#BFD0C3" stroke-width="1.2"/>
+<text x="2552" y="333" font-family="Fraunces" font-weight="600" font-size="15" fill="#2E5544"><tspan x="2552" dy="0">ESCAPE HATCH (Tawba / Dhikr)</tspan></text>
+<text x="2552" y="360" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Only exit that breaks L10B cleanly</text>
+<path d="M 1314 293 L 1329.5 293.0 Q 1332 293 1332.0 290.5 L 1332.0 290.5 Q 1332 288 1334.5 288.0 L 1371.5 288.0 Q 1380 288 1380.0 296.5 L 1380.0 296.5 Q 1380 305 1388.5 305.0 L 1400 305" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 1666 305 L 1689.5 305.0 Q 1692 305 1692.0 302.5 L 1692.0 302.5 Q 1692 300 1694.5 300.0 L 1730.5 300.0 Q 1732 300 1732.0 301.5 L 1732.0 301.5 Q 1732 303 1733.5 303.0 L 1752 303" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 2018 303 L 2038.5 303.0 Q 2040 303 2040.0 301.5 L 2040.0 301.5 Q 2040 300 2041.5 300.0 L 2077.5 300.0 Q 2080 300 2080.0 297.5 L 2080.0 297.5 Q 2080 295 2082.5 295.0 L 2104 295" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 1314 696 L 1371.0 696.0 Q 1380 696 1380.0 705.0 L 1380.0 707.0 Q 1380 716 1389.0 716.0 L 1400 716" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 1666 716 L 1690.0 716.0 Q 1692 716 1692.0 718.0 L 1692.0 718.0 Q 1692 720 1694.0 720.0 L 1719.0 720.0 Q 1728 720 1728.0 711.0 L 1728.0 695.0 Q 1728 686 1737.0 686.0 L 1752 686" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 2018 686 L 2039.0 686.0 Q 2040 686 2040.0 685.0 L 2040.0 685.0 Q 2040 684 2041.0 684.0 L 2070.0 684.0 Q 2076 684 2076.0 690.0 L 2076.0 690.0 Q 2076 696 2082.0 696.0 L 2104 696" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 364 503 L 383.5 503.0 Q 384 503 384.0 503.5 L 384.0 503.5 Q 384 504 384.5 504.0 L 543.5 504.0 Q 544 504 544.0 503.5 L 544.0 503.5 Q 544 503 544.5 503.0 L 568 503" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 844 503 L 863.5 503.0 Q 864 503 864.0 503.5 L 864.0 503.5 Q 864 504 864.5 504.0 L 987.0 504.0 Q 996 504 996.0 495.0 L 996.0 297.0 Q 996 288 1005.0 288.0 L 1023.0 288.0 Q 1024 288 1024.0 287.0 L 1024.0 287.0 Q 1024 286 1025.0 286.0 L 1048 286" fill="none" stroke="#355F4B" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#mk_1)"/>
+<path d="M 2104 307 L 2078.5 307.0 Q 2076 307 2076.0 309.5 L 2076.0 309.5 Q 2076 312 2073.5 312.0 L 2061.0 312.0 Q 2052 312 2052.0 321.0 L 2052.0 471.0 Q 2052 480 2043.0 480.0 L 1341.0 480.0 Q 1332 480 1332.0 471.0 L 1332.0 314.0 Q 1332 305 1323.0 305.0 L 1314 305" fill="none" stroke="#355F4B" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_1)"/>
+<path d="M 844 517 L 863.5 517.0 Q 864 517 864.0 516.5 L 864.0 516.5 Q 864 516 864.5 516.0 L 987.0 516.0 Q 996 516 996.0 525.0 L 996.0 675.0 Q 996 684 1005.0 684.0 L 1021.5 684.0 Q 1024 684 1024.0 686.5 L 1024.0 686.5 Q 1024 689 1026.5 689.0 L 1048 689" fill="none" stroke="#B5412B" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mk_2)"/>
+<path d="M 2104 708 L 2061.0 708.0 Q 2052 708 2052.0 717.0 L 2052.0 891.0 Q 2052 900 2043.0 900.0 L 1341.0 900.0 Q 1332 900 1332.0 891.0 L 1332.0 717.0 Q 1332 708 1323.0 708.0 L 1314 708" fill="none" stroke="#B5412B" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 5" marker-end="url(#mk_2)"/>
+<path d="M 2018 665 L 2037.5 665.0 Q 2040 665 2040.0 662.5 L 2040.0 662.5 Q 2040 660 2042.5 660.0 L 2055.0 660.0 Q 2064 660 2064.0 669.0 L 2064.0 819.0 Q 2064 828 2073.0 828.0 L 2547.0 828.0 Q 2556 828 2556.0 819.0 L 2556.0 512.0 Q 2556 503 2565.0 503.0 L 2574 503" fill="none" stroke="#355F4B" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_1)"/>
+<path d="M 2370 295 L 2385.5 295.0 Q 2388 295 2388.0 297.5 L 2388.0 297.5 Q 2388 300 2390.5 300.0 L 2439.0 300.0 Q 2448 300 2448.0 291.0 L 2448.0 33.0 Q 2448 24 2439.0 24.0 L 429.0 24.0 Q 420 24 420.0 33.0 L 420.0 651.0 Q 420 660 411.0 660.0 L 237.0 660.0 Q 228 660 228.0 651.0 L 228 619" fill="none" stroke="#355F4B" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_1)"/>
+<path d="M 2237 773 L 2237.0 789.5 Q 2237 792 2234.5 792.0 L 2234.5 792.0 Q 2232 792 2232.0 794.5 L 2232.0 927.0 Q 2232 936 2223.0 936.0 L 813.0 936.0 Q 804 936 804.0 927.0 L 804.0 621.0 Q 804 612 795.0 612.0 L 715.0 612.0 Q 706 612 706.0 603.0 L 706 585" fill="none" stroke="#B5412B" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 5" marker-end="url(#mk_2)"/>
+<path d="M 2716 615 L 2716.0 634.0 Q 2716 636 2714.0 636.0 L 2714.0 636.0 Q 2712 636 2712.0 638.0 L 2712.0 963.0 Q 2712 972 2703.0 972.0 L 993.0 972.0 Q 984 972 984.0 963.0 L 984.0 429.0 Q 984 420 993.0 420.0 L 1168.0 420.0 Q 1176 420 1176.0 412.0 L 1176.0 406.5 Q 1176 404 1178.5 404.0 L 1178.5 404.0 Q 1181 404 1181.0 401.5 L 1181 380" fill="none" stroke="#355F4B" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#mk_1)"/>
+<line x1="1732" y1="300" x2="1732" y2="414.6" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="2080" y1="300" x2="2080" y2="389.5" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="2058" y1="684" x2="2058" y2="777" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="1314" y1="696" x2="1314" y2="785.5" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="1356" y1="288" x2="1356" y2="407" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="1728" y1="720" x2="1728" y2="759.2" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<rect x="1675.3" y="414.6" width="181" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1765.8" y="429.6" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">L7: conscience triggers audit</text>
+<rect x="2051.6" y="389.5" width="103" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="2103.1" y="404.5" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">reformed habit</text>
+<rect x="2001.5" y="777" width="113" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="2058" y="792.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">rust -&gt; blindness</text>
+<rect x="1249.4" y="785.5" width="109" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1303.9" y="800.5" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">impulse -&gt; deed</text>
+<rect x="1309" y="407" width="94" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1356" y="422.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">purified gaze</text>
+<rect x="1678" y="759.2" width="107" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1731.5" y="774.2" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">deed -&gt; residue</text>
+<rect x="402.5" y="493" width="123" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="464" y="508.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">impulse presented</text>
+<rect x="949" y="609.2" width="94" height="22" rx="6" fill="#FAECE7" stroke="#B5412B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="996" y="624.2" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#B5412B">choose hawa</text>
+<rect x="944" y="385" width="104" height="22" rx="6" fill="#FDFBF7" stroke="#355F4B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="996" y="400.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#355F4B">choose tazkiya</text>
+<rect x="2214" y="817" width="192" height="22" rx="6" fill="#F2F6F5" stroke="#355F4B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="2310" y="832.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#355F4B">sincere remorse / wake-up call</text>
+<rect x="1583.5" y="469" width="217" height="22" rx="6" fill="#F2F6F5" stroke="#355F4B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1692" y="484.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#355F4B">L10A: deeper mirror -&gt; clearer dhikr</text>
+<rect x="1607.5" y="889" width="169" height="22" rx="6" fill="#FAECE7" stroke="#B5412B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1692" y="904.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#B5412B">L10B: self-sealing delusion</text>
+<rect x="1417.5" y="925" width="201" height="22" rx="6" fill="#FAECE7" stroke="#B5412B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1518" y="940.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#B5412B">L10B: degrades next choice (G0)</text>
+<rect x="1759" y="961" width="178" height="22" rx="6" fill="#FDFBF7" stroke="#355F4B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1848" y="976.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#355F4B">re-enters L10A virtuous loop</text>
+<rect x="1340" y="13" width="188" height="22" rx="6" fill="#F2F6F5" stroke="#355F4B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1434" y="28.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#355F4B">L10A: transforms baseline self</text>
+<rect x="80" y="390" width="286" height="232" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="78" y="387" width="286" height="232" rx="10" fill="#F2EFE8" stroke="#5A554A" stroke-width="1.8"/>
+<rect x="81" y="398" width="4" height="210" rx="2" fill="#5A554A"/>
+<rect x="100" y="400" width="98" height="19" rx="4" fill="#5A554A"/>
+<text x="149" y="413.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">BASELINE NAFS</text>
+<text x="100" y="442.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Nafs Ammara (Commanding</text>
+<text x="100" y="464.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Soul)</text>
+<text x="100" y="490.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Pulls toward appetite &amp; self-will;</text>
+<text x="100" y="510.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">senses raw impulse; not yet</text>
+<text x="100" y="529.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">governed.</text>
+<text x="100" y="549.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Yusuf: 'I do not absolve myself'</text>
+<text x="100" y="568.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">(except grace).</text>
+<line x1="100" y1="582.5" x2="346" y2="582.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="100" y="599.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 12:53 (inna al-nafsa la-ammaratun)</text>
+<rect x="570" y="424" width="276" height="164" rx="8" fill="#1F2421" opacity="0.05"/>
+<polygon points="583,421 829,421 844,436 844,570 829,585 583,585 568,570 568,436" fill="#EEF3F8" stroke="#2E4963" stroke-width="2.1"/>
+<rect x="590" y="434" width="110" height="19" rx="4" fill="#2E4963"/>
+<text x="645" y="447.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="100" lengthAdjust="spacingAndGlyphs">CROSSROADS GATE</text>
+<text x="590" y="476.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Gate: Tazkiya or Hawa?</text>
+<text x="590" y="502.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Every inner image &amp; desire asks:</text>
+<text x="590" y="522.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">purify and examine it, or obey it?</text>
+<line x1="590" y1="536" x2="826" y2="536" stroke="#D8D0C1" stroke-width="1"/>
+<text x="590" y="552.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 91:9 vs Q 47:16 (hawa); Ibn Sina</text>
+<text x="590" y="567.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">(mudabbira)</text>
+<rect x="1050" y="195" width="266" height="188" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1048" y="192" width="266" height="188" rx="10" fill="#EAF2EC" stroke="#355F4B" stroke-width="1.8"/>
+<rect x="1051" y="203" width="4" height="166" rx="2" fill="#355F4B"/>
+<rect x="1070" y="205" width="98" height="19" rx="4" fill="#355F4B"/>
+<text x="1119" y="218.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">ASCENT STEP 1</text>
+<text x="1070" y="247.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Mujahada, Dhikr &amp; 'Ilm</text>
+<text x="1070" y="273.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Disciplines inner attention;</text>
+<text x="1070" y="293.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">remembers</text>
+<text x="1070" y="312.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Allah; seeks knowledge (rabbi</text>
+<text x="1070" y="332.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">zidni ilma).</text>
+<line x1="1070" y1="346" x2="1296" y2="346" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1070" y="362.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 3:191, Q 20:114; Ikhwan, Ghazali</text>
+<rect x="1402" y="195" width="266" height="212" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1400" y="192" width="266" height="212" rx="10" fill="#EAF2EC" stroke="#355F4B" stroke-width="1.8"/>
+<rect x="1403" y="203" width="4" height="190" rx="2" fill="#355F4B"/>
+<rect x="1422" y="205" width="98" height="19" rx="4" fill="#355F4B"/>
+<text x="1471" y="218.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">ASCENT STEP 2</text>
+<text x="1422" y="247.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Nafs Lawwama</text>
+<text x="1422" y="269.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">(Self-Reproach)</text>
+<text x="1422" y="295.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Conscience blames self for lapse</text>
+<text x="1422" y="315.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">-&gt;</text>
+<text x="1422" y="334.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">raises doubt about one's own</text>
+<text x="1422" y="354.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">motives.</text>
+<line x1="1422" y1="368" x2="1648" y2="368" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1422" y="384.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 75:2</text>
+<rect x="1754" y="195" width="266" height="208" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1752" y="192" width="266" height="208" rx="10" fill="#EAF2EC" stroke="#355F4B" stroke-width="1.8"/>
+<rect x="1755" y="203" width="4" height="186" rx="2" fill="#355F4B"/>
+<rect x="1774" y="205" width="98" height="19" rx="4" fill="#355F4B"/>
+<text x="1823" y="218.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">ASCENT STEP 3</text>
+<text x="1774" y="247.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Muhasaba &amp; Corrective</text>
+<text x="1774" y="269.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Deed</text>
+<text x="1774" y="295.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Ghazali's self-audit: converts guilt</text>
+<text x="1774" y="315.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">into concrete reform of habit and</text>
+<text x="1774" y="334.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">act.</text>
+<line x1="1774" y1="348.5" x2="2000" y2="348.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1774" y="365.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ghazali (Ihya: muhasaba &amp;</text>
+<text x="1774" y="380.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">tafakkur)</text>
+<rect x="2106" y="195" width="266" height="192" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="2104" y="192" width="266" height="192" rx="10" fill="#F5ECE4" stroke="#8A4B32" stroke-width="1.8"/>
+<rect x="2107" y="203" width="4" height="170" rx="2" fill="#8A4B32"/>
+<rect x="2126" y="205" width="98" height="19" rx="4" fill="#8A4B32"/>
+<text x="2175" y="218.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">ASCENT SUMMIT</text>
+<text x="2126" y="247.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Nafs Mutma'inna (Tranquil</text>
+<text x="2126" y="269.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Soul)</text>
+<text x="2126" y="295.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Heart settled in God (itminan);</text>
+<text x="2126" y="315.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">sadr expands; wisdom (hikma)</text>
+<text x="2126" y="334.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">opens.</text>
+<line x1="2126" y1="348.5" x2="2352" y2="348.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="2126" y="365.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 89:27, Q 2:269, Q 39:22</text>
+<rect x="1050" y="608" width="266" height="168" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1048" y="605" width="266" height="168" rx="10" fill="#FAEAE5" stroke="#B5412B" stroke-width="1.8"/>
+<rect x="1051" y="616" width="4" height="146" rx="2" fill="#B5412B"/>
+<rect x="1070" y="618" width="104" height="19" rx="4" fill="#B5412B"/>
+<text x="1122" y="631.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="94" lengthAdjust="spacingAndGlyphs">DESCENT STEP 1</text>
+<text x="1070" y="660.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Obey Hawa &amp; Tazyin</text>
+<text x="1070" y="686.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Lets Satan/ego adorn evil; self-</text>
+<text x="1070" y="706.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">image becomes more important</text>
+<text x="1070" y="725.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">than truth.</text>
+<line x1="1070" y1="739.5" x2="1296" y2="739.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1070" y="756.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 15:39, Q 35:8</text>
+<rect x="1402" y="608" width="266" height="208" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1400" y="605" width="266" height="208" rx="10" fill="#FAEAE5" stroke="#B5412B" stroke-width="1.8"/>
+<rect x="1403" y="616" width="4" height="186" rx="2" fill="#B5412B"/>
+<rect x="1422" y="618" width="104" height="19" rx="4" fill="#B5412B"/>
+<text x="1474" y="631.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="94" lengthAdjust="spacingAndGlyphs">DESCENT STEP 2</text>
+<text x="1422" y="660.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Sin or Deliberate</text>
+<text x="1422" y="682.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Distortion</text>
+<text x="1422" y="708.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Acts on polished falsehood or</text>
+<text x="1422" y="728.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">distorts</text>
+<text x="1422" y="747.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">text after understanding it.</text>
+<line x1="1422" y1="761.5" x2="1648" y2="761.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1422" y="778.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 2:75 (ba'da ma 'aqaluh); Q 2:30</text>
+<text x="1422" y="793.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">(fasad)</text>
+<rect x="1754" y="608" width="266" height="148" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1752" y="605" width="266" height="148" rx="10" fill="#FAEAE5" stroke="#B5412B" stroke-width="1.8"/>
+<rect x="1755" y="616" width="4" height="126" rx="2" fill="#B5412B"/>
+<rect x="1774" y="618" width="104" height="19" rx="4" fill="#B5412B"/>
+<text x="1826" y="631.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="94" lengthAdjust="spacingAndGlyphs">DESCENT STEP 3</text>
+<text x="1774" y="660.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Ran &amp; Locks Accumulate</text>
+<text x="1774" y="686.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Sins leave residue (ran) over qalb;</text>
+<text x="1774" y="706.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">hardness turns into locks (aqfal).</text>
+<line x1="1774" y1="720" x2="2000" y2="720" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1774" y="736.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 83:14 (ran), Q 47:24 (aqfal)</text>
+<rect x="2106" y="608" width="266" height="168" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="2104" y="605" width="266" height="168" rx="10" fill="#FAEAE5" stroke="#B5412B" stroke-width="1.8"/>
+<rect x="2107" y="616" width="4" height="146" rx="2" fill="#B5412B"/>
+<rect x="2126" y="618" width="92" height="19" rx="4" fill="#B5412B"/>
+<text x="2172" y="631.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="82" lengthAdjust="spacingAndGlyphs">DESCENT TRAP</text>
+<text x="2126" y="660.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Closed Against Naseeha</text>
+<text x="2126" y="686.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Sees evil as good; refuses both</text>
+<text x="2126" y="706.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">advice</text>
+<text x="2126" y="725.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">(nasih) and messenger (risala).</text>
+<line x1="2126" y1="739.5" x2="2352" y2="739.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="2126" y="756.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 35:8; Ibn Ashur on 35:8</text>
+<rect x="2576" y="394" width="284" height="224" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="2574" y="391" width="284" height="224" rx="10" fill="#EAF2EC" stroke="#355F4B" stroke-width="1.8"/>
+<rect x="2577" y="402" width="4" height="202" rx="2" fill="#355F4B"/>
+<rect x="2596" y="404" width="92" height="19" rx="4" fill="#355F4B"/>
+<text x="2642" y="417.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="82" lengthAdjust="spacingAndGlyphs">ESCAPE HATCH</text>
+<text x="2596" y="446.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Tawba, Dhikr &amp; Mercy</text>
+<text x="2596" y="468.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Remembrance</text>
+<text x="2596" y="494.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Divine mercy invitation interrupts</text>
+<text x="2596" y="514.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">despair</text>
+<text x="2596" y="533.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">and denial; breaks identification with</text>
+<text x="2596" y="553.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">sin.</text>
+<line x1="2596" y1="567" x2="2840" y2="567" stroke="#D8D0C1" stroke-width="1"/>
+<text x="2596" y="583.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 39:53 (ref), Q 91:9; Ghazali</text>
+<text x="2596" y="598.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">(al-Munqidh)</text>
+</g>
+<rect x="32" y="1373" width="2970" height="1125" rx="16" fill="#FDFBF7" stroke="#D6CEBE" stroke-width="1.3"/>
+<rect x="32" y="1373" width="8" height="1125" rx="4" fill="#B5412B"/>
+<text x="56" y="1405" font-family="Fraunces" font-weight="600" font-size="21.5" fill="#1F2421">Panel B - Knowledge Lifecycle Loop (From Question to Yaqin and Back)</text>
+<text x="56" y="1429" font-family="Inter" font-weight="400" font-size="13.5" fill="#5A544A">Integrates L4 (evidence), L5 (form), L6 (consistency) and L12 (shubha/pedagogy) with halting guards</text>
+<text x="2978" y="1407" text-anchor="end" font-family="JetBrains Mono" font-size="13" fill="#8C6219">P4B · Panel 2/3</text>
+<line x1="50" y1="1449" x2="2984" y2="1449" stroke="#E5DECF" stroke-width="1"/>
+<g transform="translate(323,1463) scale(1)">
+<rect x="36" y="238" width="340" height="544" rx="14" fill="#F0F3F7" stroke="#C4CFDC" stroke-width="1.6"/>
+<path d="M 36 308 L 36 251 Q 36 238 49 238 L 363 238 Q 376 238 376 251 L 376 308 Z" fill="#E2EAF3" stroke="#C4CFDC" stroke-width="1.2"/>
+<text x="56" y="264" font-family="Fraunces" font-weight="600" font-size="15" fill="#2A455E"><tspan x="56" dy="0">QUESTION &amp; SEARCH</tspan></text>
+<text x="56" y="291" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Starting a verification cycle</text>
+<rect x="496" y="132" width="350" height="756" rx="14" fill="#F0F3F7" stroke="#C4CFDC" stroke-width="1.6"/>
+<path d="M 496 202 L 496 145 Q 496 132 509 132 L 833 132 Q 846 132 846 145 L 846 202 Z" fill="#E2EAF3" stroke="#C4CFDC" stroke-width="1.2"/>
+<text x="516" y="158" font-family="Fraunces" font-weight="600" font-size="15" fill="#2A455E"><tspan x="516" dy="0">HYPOTHESIS &amp; PROOF</tspan></text>
+<text x="516" y="185" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Model building and syllogism</text>
+<rect x="966" y="108" width="356" height="804" rx="14" fill="#F1F5F0" stroke="#BFD0C3" stroke-width="1.6"/>
+<path d="M 966 178 L 966 121 Q 966 108 979 108 L 1309 108 Q 1322 108 1322 121 L 1322 178 Z" fill="#E2ECE4" stroke="#BFD0C3" stroke-width="1.2"/>
+<text x="986" y="134" font-family="Fraunces" font-weight="600" font-size="15" fill="#2E5544"><tspan x="986" dy="0">EMPIRICAL &amp; WITNESS TEST</tspan></text>
+<text x="986" y="161" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Tajriba and demonstration</text>
+<rect x="1442" y="226" width="346" height="568" rx="14" fill="#F8F1EB" stroke="#DEC7BA" stroke-width="1.6"/>
+<path d="M 1442 296 L 1442 239 Q 1442 226 1455 226 L 1775 226 Q 1788 226 1788 239 L 1788 296 Z" fill="#F0E2D7" stroke="#DEC7BA" stroke-width="1.2"/>
+<text x="1462" y="252" font-family="Fraunces" font-weight="600" font-size="15" fill="#7B422B"><tspan x="1462" dy="0">CONSOLIDATION</tspan></text>
+<text x="1462" y="279" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Yaqin and Sukun outcomes</text>
+<rect x="1908" y="124" width="364" height="772" rx="14" fill="#F5F1E8" stroke="#CFC7B8" stroke-width="1.6"/>
+<path d="M 1908 194 L 1908 137 Q 1908 124 1921 124 L 2259 124 Q 2272 124 2272 137 L 2272 194 Z" fill="#EAE4D6" stroke="#CFC7B8" stroke-width="1.2"/>
+<text x="1928" y="150" font-family="Fraunces" font-weight="600" font-size="15" fill="#333832"><tspan x="1928" dy="0">LOOP CONTROLLERS</tspan></text>
+<text x="1928" y="177" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Evidence loop L4 &amp; Shubha loop L12</text>
+<path d="M 206 510 L 206.0 519.0 Q 206 528 206.0 537.0 L 206 546" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 804 305 L 825.5 305.0 Q 828 305 828.0 302.5 L 828.0 302.5 Q 828 300 830.5 300.0 L 834.0 300.0 Q 840 300 840.0 306.0 L 840.0 508.0 Q 840 516 832.0 516.0 L 826.5 516.0 Q 824 516 824.0 518.5 L 824.0 518.5 Q 824 521 821.5 521.0 L 804 521" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 804 535 L 825.5 535.0 Q 828 535 828.0 537.5 L 828.0 537.5 Q 828 540 830.5 540.0 L 834.0 540.0 Q 840 540 840.0 546.0 L 840.0 748.0 Q 840 756 832.0 756.0 L 824.5 756.0 Q 824 756 824.0 755.5 L 824.0 755.5 Q 824 755 823.5 755.0 L 804 755" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 1277 307 L 1287.0 307.0 Q 1296 307 1296.0 316.0 L 1296.0 530.0 Q 1296 539 1287.0 539.0 L 1277 539" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 334 648 L 459.0 648.0 Q 468 648 468.0 639.0 L 468.0 309.0 Q 468 300 477.0 300.0 L 517.0 300.0 Q 518 300 518.0 301.0 L 518.0 301.0 Q 518 302 519.0 302.0 L 538 302" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 804 738 L 825.0 738.0 Q 828 738 828.0 741.0 L 828.0 741.0 Q 828 744 831.0 744.0 L 963.0 744.0 Q 972 744 972.0 735.0 L 972.0 307.5 Q 972 300 979.5 300.0 L 985.0 300.0 Q 987 300 987.0 302.0 L 987.0 302.0 Q 987 304 989.0 304.0 L 1011 304" fill="none" stroke="#355F4B" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#mk_1)"/>
+<path d="M 1277 522 L 1293.0 522.0 Q 1296 522 1296.0 525.0 L 1296.0 525.0 Q 1296 528 1299.0 528.0 L 1455.0 528.0 Q 1464 528 1464.0 519.0 L 1464.0 415.0 Q 1464 406 1473.0 406.0 L 1484 406" fill="none" stroke="#355F4B" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#mk_1)"/>
+<path d="M 1277 564 L 1455.0 564.0 Q 1464 564 1464.0 573.0 L 1464.0 641.0 Q 1464 650 1473.0 650.0 L 1484 650" fill="none" stroke="#355F4B" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#mk_1)"/>
+<path d="M 804 780 L 975.0 780.0 Q 984 780 984.0 789.0 L 984.0 891.0 Q 984 900 993.0 900.0 L 1923.0 900.0 Q 1932 900 1932.0 891.0 L 1932.0 311.0 Q 1932 302 1941.0 302.0 L 1954 302" fill="none" stroke="#B5412B" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mk_2)"/>
+<path d="M 1277 321 L 1294.5 321.0 Q 1296 321 1296.0 322.5 L 1296.0 322.5 Q 1296 324 1297.5 324.0 L 1311.0 324.0 Q 1320 324 1320.0 333.0 L 1320.0 760.0 Q 1320 768 1312.0 768.0 L 1305.5 768.0 Q 1304 768 1304.0 769.5 L 1304.0 769.5 Q 1304 771 1302.5 771.0 L 1280 771" fill="none" stroke="#8C8477" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="3 4" opacity="0.6" marker-end="url(#mk_3)"/>
+<path d="M 1277 508 L 1294.0 508.0 Q 1296 508 1296.0 506.0 L 1296.0 506.0 Q 1296 504 1298.0 504.0 L 1431.0 504.0 Q 1440 504 1440.0 495.0 L 1440.0 225.0 Q 1440 216 1449.0 216.0 L 1923.0 216.0 Q 1932 216 1932.0 225.0 L 1932.0 307.0 Q 1932 316 1941.0 316.0 L 1954 316" fill="none" stroke="#B5412B" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mk_2)"/>
+<path d="M 1746 406 L 1763.0 406.0 Q 1764 406 1764.0 407.0 L 1764.0 407.0 Q 1764 408 1765.0 408.0 L 1899.0 408.0 Q 1908 408 1908.0 417.0 L 1908.0 543.0 Q 1908 552 1917.0 552.0 L 1931.0 552.0 Q 1934 552 1934.0 549.0 L 1934.0 549.0 Q 1934 546 1937.0 546.0 L 1950 546" fill="none" stroke="#2A6274" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_4)"/>
+<path d="M 1746 650 L 1763.0 650.0 Q 1764 650 1764.0 649.0 L 1764.0 649.0 Q 1764 648 1765.0 648.0 L 1899.0 648.0 Q 1908 648 1908.0 639.0 L 1908.0 573.0 Q 1908 564 1917.0 564.0 L 1932.0 564.0 Q 1934 564 1934.0 562.0 L 1934.0 562.0 Q 1934 560 1936.0 560.0 L 1950 560" fill="none" stroke="#2A6274" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_4)"/>
+<path d="M 2226 305 L 2241.5 305.0 Q 2244 305 2244.0 302.5 L 2244.0 302.5 Q 2244 300 2246.5 300.0 L 2259.0 300.0 Q 2268 300 2268.0 309.0 L 2268.0 771.0 Q 2268 780 2259.0 780.0 L 2239.5 780.0 Q 2238 780 2238.0 781.5 L 2238.0 781.5 Q 2238 783 2236.5 783.0 L 2226 783" fill="none" stroke="#8C8477" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="3 4" opacity="0.6" marker-end="url(#mk_3)"/>
+<path d="M 2093 208 L 2093.0 122.5 Q 2093 120 2090.5 120.0 L 2090.5 120.0 Q 2088 120 2088.0 117.5 L 2088.0 69.0 Q 2088 60 2079.0 60.0 L 393.0 60.0 Q 384 60 384.0 69.0 L 384.0 519.0 Q 384 528 375.0 528.0 L 232.0 528.0 Q 223 528 223.0 537.0 L 223 546" fill="none" stroke="#2A6274" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_4)"/>
+<path d="M 2107 208 L 2107.0 122.5 Q 2107 120 2109.5 120.0 L 2109.5 120.0 Q 2112 120 2112.0 117.5 L 2112.0 57.0 Q 2112 48 2103.0 48.0 L 681.0 48.0 Q 672 48 672.0 57.0 L 672.0 123.0 Q 672 124 673.0 124.0 L 673.0 124.0 Q 674 124 674.0 125.0 L 674 216" fill="none" stroke="#9C6E1E" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_5)"/>
+<path d="M 2230 553 L 2255.5 553.0 Q 2256 553 2256.0 552.5 L 2256.0 552.5 Q 2256 552 2256.5 552.0 L 2283.0 552.0 Q 2292 552 2292.0 561.0 L 2292.0 951.0 Q 2292 960 2283.0 960.0 L 69.0 960.0 Q 60 960 60.0 951.0 L 60.0 537.0 Q 60 528 69.0 528.0 L 218.0 528.0 Q 227 528 227.0 519.0 L 227 510" fill="none" stroke="#2A6274" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_4)"/>
+<path d="M 2230 533 L 2253.5 533.0 Q 2256 533 2256.0 530.5 L 2256.0 530.5 Q 2256 528 2258.5 528.0 L 2283.0 528.0 Q 2292 528 2292.0 519.0 L 2292.0 45.0 Q 2292 36 2283.0 36.0 L 465.0 36.0 Q 456 36 456.0 45.0 L 456.0 315.0 Q 456 324 465.0 324.0 L 512.5 324.0 Q 516 324 516.0 320.5 L 516.0 320.5 Q 516 317 519.5 317.0 L 538 317" fill="none" stroke="#2A6274" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_4)"/>
+<line x1="840" y1="648" x2="840" y2="648" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="2268" y1="540" x2="2268" y2="540" stroke="#8C8477" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="1686" y1="216" x2="1686" y2="207" stroke="#B5412B" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<rect x="1299.5" y="553" width="142" height="22" rx="6" fill="#FDFBF7" stroke="#355F4B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1370.5" y="568.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#355F4B">PASS + direct witness</text>
+<rect x="820" y="637" width="80" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="860" y="652.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">proof draft</text>
+<rect x="1764.5" y="637" width="143" height="22" rx="6" fill="#F2F6F5" stroke="#2A6274" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1836" y="652.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#2A6274">shubha or teach-back</text>
+<rect x="787" y="397" width="106" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="840" y="412.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">model to justify</text>
+<rect x="1328.5" y="517" width="103" height="22" rx="6" fill="#FDFBF7" stroke="#355F4B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1380" y="532.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#355F4B">PASS + burhan</text>
+<rect x="1775.5" y="397" width="121" height="22" rx="6" fill="#F2F6F5" stroke="#2A6274" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1836" y="412.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#2A6274">teach / new doubt</text>
+<rect x="420" y="463" width="96" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="468" y="478.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">data -&gt; model</text>
+<rect x="2238.5" y="529" width="99" height="22" rx="6" fill="#FDFBF7" stroke="#8C8477" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="2288" y="544.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#8C8477">if no new data</text>
+<rect x="816" y="733" width="168" height="22" rx="6" fill="#FDFBF7" stroke="#355F4B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="900" y="748.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#355F4B">PASS proof -&gt; test in world</text>
+<rect x="1631" y="185" width="110" height="22" rx="6" fill="#FAECE7" stroke="#B5412B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1686" y="200.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#B5412B">FAIL experiment</text>
+<rect x="1279.5" y="37" width="225" height="22" rx="6" fill="#F2F6F5" stroke="#9C6E1E" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1392" y="52.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#9C6E1E">L6: revise hypothesis if model wrong</text>
+<rect x="1389" y="889" width="138" height="22" rx="6" fill="#FAECE7" stroke="#B5412B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1458" y="904.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#B5412B">FAIL logic/coherence</text>
+<rect x="950" y="49" width="163" height="22" rx="6" fill="#F2F6F5" stroke="#2A6274" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1031.5" y="64.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#2A6274">L4: gather fresh evidence</text>
+<rect x="1514.3" y="25" width="160" height="22" rx="6" fill="#F2F6F5" stroke="#2A6274" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1594.3" y="40.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#2A6274">L12: translate into burhan</text>
+<rect x="1110" y="949" width="132" height="22" rx="6" fill="#F2F6F5" stroke="#2A6274" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1176" y="964.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#2A6274">L12: re-enter inquiry</text>
+<rect x="80" y="325" width="256" height="188" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="78" y="322" width="256" height="188" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="81" y="333" width="4" height="166" rx="2" fill="#2E4963"/>
+<rect x="100" y="335" width="86" height="19" rx="4" fill="#2E4963"/>
+<text x="143" y="348.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="76" lengthAdjust="spacingAndGlyphs">CYCLE START</text>
+<text x="100" y="377.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Mas'ala (Live Question)</text>
+<text x="100" y="403.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Arises from wonder, problem or</text>
+<text x="100" y="423.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">gap;</text>
+<text x="100" y="442.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">asks kayfa (how) &amp; limadha</text>
+<text x="100" y="462.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">(why).</text>
+<line x1="100" y1="476" x2="316" y2="476" stroke="#D8D0C1" stroke-width="1"/>
+<text x="100" y="492.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 88:17 (kayfa), Q 3:191</text>
+<rect x="80" y="549" width="256" height="204" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="78" y="546" width="256" height="204" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="81" y="557" width="4" height="182" rx="2" fill="#2E4963"/>
+<rect x="100" y="559" width="104" height="19" rx="4" fill="#2E4963"/>
+<text x="152" y="572.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="94" lengthAdjust="spacingAndGlyphs">INPUT TO MODEL</text>
+<text x="100" y="601.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Directed Observation</text>
+<text x="100" y="627.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Collects fresh cases, not just</text>
+<text x="100" y="647.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">familiar</text>
+<text x="100" y="666.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">ones; records without</text>
+<text x="100" y="686.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">premature verdict.</text>
+<line x1="100" y1="700" x2="316" y2="700" stroke="#D8D0C1" stroke-width="1"/>
+<text x="100" y="716.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 41:53 (afaq &amp; anfus); Fakhr</text>
+<text x="100" y="731.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">al-Razi 88:17</text>
+<rect x="540" y="219" width="266" height="172" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="538" y="216" width="266" height="172" rx="10" fill="#FBF4E2" stroke="#9C6E1E" stroke-width="1.8"/>
+<rect x="541" y="227" width="4" height="150" rx="2" fill="#8A5F18"/>
+<rect x="560" y="229" width="86" height="19" rx="4" fill="#8A5F18"/>
+<text x="603" y="242.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="76" lengthAdjust="spacingAndGlyphs">MODEL DRAFT</text>
+<text x="560" y="271.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Hypothesis / Model</text>
+<text x="560" y="293.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">(Tagged Zann)</text>
+<text x="560" y="319.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Built via Ta'lif &amp; Mathal; honestly</text>
+<text x="560" y="339.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">labeled provisional before proof.</text>
+<line x1="560" y1="353" x2="786" y2="353" stroke="#D8D0C1" stroke-width="1"/>
+<text x="560" y="369.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 29:43; Ibn Sina (mufakkira)</text>
+<rect x="540" y="427" width="266" height="188" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="538" y="424" width="266" height="188" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="541" y="435" width="4" height="166" rx="2" fill="#2E4963"/>
+<rect x="560" y="437" width="98" height="19" rx="4" fill="#2E4963"/>
+<text x="609" y="450.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">DEMONSTRATION</text>
+<text x="560" y="479.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Burhan &amp; Middle Term</text>
+<text x="560" y="505.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Constructs qiyas burhani with</text>
+<text x="560" y="525.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">verified</text>
+<text x="560" y="544.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">middle term (hadd awsat) linking</text>
+<text x="560" y="564.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">parts.</text>
+<line x1="560" y1="578" x2="786" y2="578" stroke="#D8D0C1" stroke-width="1"/>
+<text x="560" y="594.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina; Fakhr al-Razi</text>
+<rect x="540" y="651" width="266" height="208" rx="8" fill="#1F2421" opacity="0.05"/>
+<polygon points="553,648 789,648 804,663 804,841 789,856 553,856 538,841 538,663" fill="#EEF3F8" stroke="#2E4963" stroke-width="2.1"/>
+<rect x="560" y="661" width="80" height="19" rx="4" fill="#2E4963"/>
+<text x="600" y="674.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="70" lengthAdjust="spacingAndGlyphs">PROOF GATE</text>
+<text x="560" y="703.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Gate: Mantiq &amp; 4:82</text>
+<text x="560" y="725.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Coherence</text>
+<text x="560" y="751.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Logic valid? Any ikhtilaf</text>
+<text x="560" y="771.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">(contradiction)</text>
+<text x="560" y="790.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">when deep-tested (tadabbur)?</text>
+<line x1="560" y1="804.5" x2="786" y2="804.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="560" y="821.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 4:82, Q 17:36; Ghazali, Ibn</text>
+<text x="560" y="836.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ashur</text>
+<rect x="1013" y="195" width="266" height="224" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1011" y="192" width="266" height="224" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="1014" y="203" width="4" height="202" rx="2" fill="#2E4963"/>
+<rect x="1033" y="205" width="80" height="19" rx="4" fill="#2E4963"/>
+<text x="1073" y="218.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="70" lengthAdjust="spacingAndGlyphs">WORLD TEST</text>
+<text x="1033" y="247.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Tajriba (Experiment /</text>
+<text x="1033" y="269.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Trial)</text>
+<text x="1033" y="295.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Tests model against repeatable</text>
+<text x="1033" y="315.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">reality;</text>
+<text x="1033" y="334.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">observes khawas &amp; manafi' in</text>
+<text x="1033" y="354.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">cases.</text>
+<line x1="1033" y1="368" x2="1259" y2="368" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1033" y="384.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina (tajriba), Ibn Tufayl,</text>
+<text x="1033" y="399.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Fakhr al-Razi</text>
+<rect x="1010" y="659" width="272" height="224" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1008" y="656" width="272" height="224" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="1011" y="667" width="4" height="202" rx="2" fill="#2E4963"/>
+<rect x="1030" y="669" width="140" height="19" rx="4" fill="#2E4963"/>
+<text x="1100" y="682.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="130" lengthAdjust="spacingAndGlyphs">REASON'S DEVELOPMENT</text>
+<text x="1030" y="711.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Ibn Tufayl Ladder</text>
+<text x="1030" y="733.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">(Reference)</text>
+<text x="1030" y="759.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Observation -&gt; analogy -&gt;</text>
+<text x="1030" y="779.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">dissection/test</text>
+<text x="1030" y="798.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">-&gt; life principle -&gt; cause -&gt;</text>
+<text x="1030" y="818.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Necessary Being.</text>
+<line x1="1030" y1="832" x2="1262" y2="832" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1030" y="848.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Hayy ibn Yaqzan (Islamic Philosophy</text>
+<text x="1030" y="863.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">A-Z)</text>
+<rect x="1013" y="455" width="266" height="168" rx="8" fill="#1F2421" opacity="0.05"/>
+<polygon points="1026,452 1262,452 1277,467 1277,605 1262,620 1026,620 1011,605 1011,467" fill="#EEF3F8" stroke="#2E4963" stroke-width="2.1"/>
+<rect x="1033" y="465" width="74" height="19" rx="4" fill="#2E4963"/>
+<text x="1070" y="478.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="64" lengthAdjust="spacingAndGlyphs">TEST GATE</text>
+<text x="1033" y="507.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Gate: Outcome Matches?</text>
+<text x="1033" y="533.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Does reality confirm model or</text>
+<text x="1033" y="553.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">refute it?</text>
+<text x="1033" y="572.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Ego does not get a vote on data.</text>
+<line x1="1033" y1="586.5" x2="1259" y2="586.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1033" y="603.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 17:36, Q 49:6</text>
+<rect x="1486" y="313" width="262" height="192" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1484" y="310" width="262" height="192" rx="10" fill="#F5ECE4" stroke="#8A4B32" stroke-width="1.8"/>
+<rect x="1487" y="321" width="4" height="170" rx="2" fill="#8A4B32"/>
+<rect x="1506" y="323" width="98" height="19" rx="4" fill="#8A4B32"/>
+<text x="1555" y="336.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">OUTPUT PATH A</text>
+<text x="1506" y="365.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Burhani Yaqin (O1</text>
+<text x="1506" y="387.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Knowledge)</text>
+<text x="1506" y="413.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Proven by demonstration; carries</text>
+<text x="1506" y="433.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">discursive proof chain that can</text>
+<text x="1506" y="452.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">be taught.</text>
+<line x1="1506" y1="466.5" x2="1728" y2="466.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1506" y="483.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 17:36 ('ilm); Fakhr al-Razi</text>
+<rect x="1486" y="541" width="262" height="224" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1484" y="538" width="262" height="224" rx="10" fill="#F5ECE4" stroke="#8A4B32" stroke-width="1.8"/>
+<rect x="1487" y="549" width="4" height="202" rx="2" fill="#8A4B32"/>
+<rect x="1506" y="551" width="98" height="19" rx="4" fill="#8A4B32"/>
+<text x="1555" y="564.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">OUTPUT PATH B</text>
+<text x="1506" y="593.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Sukun al-Itminan (O6,</text>
+<text x="1506" y="615.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">personal)</text>
+<text x="1506" y="641.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Ibrahim 2:260 path: moves</text>
+<text x="1506" y="661.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">beyond effortful</text>
+<text x="1506" y="680.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">argument to direct witnessed</text>
+<text x="1506" y="700.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">certainty.</text>
+<line x1="1506" y1="714" x2="1728" y2="714" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1506" y="730.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 2:260; Ibn Ashur 2:260</text>
+<text x="1506" y="745.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">(summary)</text>
+<rect x="1956" y="211" width="272" height="188" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1954" y="208" width="272" height="188" rx="10" fill="#FDFBF7" stroke="#2A6274" stroke-width="1.8"/>
+<rect x="1957" y="219" width="4" height="166" rx="2" fill="#2A6274"/>
+<rect x="1976" y="221" width="128" height="19" rx="4" fill="#2A6274"/>
+<text x="2040" y="234.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="118" lengthAdjust="spacingAndGlyphs">LOOP L4 CONTROLLER</text>
+<text x="1976" y="263.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">L4 Evidence Loop Hub</text>
+<text x="1976" y="289.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Triggered by failed premise or</text>
+<text x="1976" y="309.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">failed</text>
+<text x="1976" y="328.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">experiment -&gt; return for more</text>
+<text x="1976" y="348.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">data/test.</text>
+<line x1="1976" y1="362" x2="2208" y2="362" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1976" y="378.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 17:36, 49:6; Ibn Sina</text>
+<rect x="1952" y="435" width="280" height="228" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1950" y="432" width="280" height="228" rx="10" fill="#FDFBF7" stroke="#2A6274" stroke-width="1.8"/>
+<rect x="1953" y="443" width="4" height="206" rx="2" fill="#2A6274"/>
+<rect x="1972" y="445" width="134" height="19" rx="4" fill="#2A6274"/>
+<text x="2039" y="458.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="124" lengthAdjust="spacingAndGlyphs">LOOP L12 CONTROLLER</text>
+<text x="1972" y="487.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">L12 Shubha &amp; Pedagogy Hub</text>
+<text x="1972" y="513.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Two re-entry triggers: new doubt</text>
+<text x="1972" y="533.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">(shubha)</text>
+<text x="1972" y="552.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">OR need to teach others who lack</text>
+<text x="1972" y="572.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">your yaqin</text>
+<text x="1972" y="591.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">(must translate sukun back into</text>
+<text x="1972" y="611.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">burhan/bayan).</text>
+<line x1="1972" y1="625" x2="2212" y2="625" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1972" y="641.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 41:53, Q 12:111; Ibn Sina, Iqbal</text>
+<rect x="1956" y="699" width="272" height="168" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1954" y="696" width="272" height="168" rx="10" fill="#EAF2EC" stroke="#355F4B" stroke-width="1.8"/>
+<rect x="1957" y="707" width="4" height="146" rx="2" fill="#355F4B"/>
+<rect x="1976" y="709" width="98" height="19" rx="4" fill="#355F4B"/>
+<text x="2025" y="722.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">HALTING GUARD</text>
+<text x="1976" y="751.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Tawaqquf Circuit Breaker</text>
+<text x="1976" y="777.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">If L4 loops 3+ times with zero new</text>
+<text x="1976" y="797.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">evidence -&gt; switch to Tawaqquf</text>
+<text x="1976" y="816.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">(Poster 3).</text>
+<line x1="1976" y1="830.5" x2="2208" y2="830.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1976" y="847.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 17:36; anti-rumination synthesis</text>
+</g>
+<rect x="32" y="2534" width="2970" height="1869" rx="16" fill="#FDFBF7" stroke="#D6CEBE" stroke-width="1.3"/>
+<rect x="32" y="2534" width="8" height="1869" rx="4" fill="#B5412B"/>
+<text x="56" y="2566" font-family="Fraunces" font-weight="600" font-size="21.5" fill="#1F2421">Panel C - Civilizational Khilafa Loop (Generation N -&gt; Inheritance -&gt; Generation N+1)</text>
+<text x="56" y="2590" font-family="Inter" font-weight="400" font-size="13.5" fill="#5A544A">Three forks of cultural inheritance (taqlid, rootless self-creation, guided ijtihad) inside 33:40 finality</text>
+<text x="2978" y="2568" text-anchor="end" font-family="JetBrains Mono" font-size="13" fill="#8C6219">P4C · Panel 3/3</text>
+<line x1="50" y1="2610" x2="2984" y2="2610" stroke="#E5DECF" stroke-width="1"/>
+<g transform="translate(334,2624) scale(1)">
+<rect x="36" y="616" width="346" height="508" rx="14" fill="#F5F1E8" stroke="#CFC7B8" stroke-width="1.6"/>
+<path d="M 36 686 L 36 629 Q 36 616 49 616 L 369 616 Q 382 616 382 629 L 382 686 Z" fill="#EAE4D6" stroke="#CFC7B8" stroke-width="1.2"/>
+<text x="56" y="642" font-family="Fraunces" font-weight="600" font-size="15" fill="#333832"><tspan x="56" dy="0">FIXED SOURCE &amp; BOUNDARY</tspan></text>
+<text x="56" y="669" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">What never changes across centuries</text>
+<rect x="502" y="606" width="350" height="528" rx="14" fill="#F0F3F7" stroke="#C4CFDC" stroke-width="1.6"/>
+<path d="M 502 676 L 502 619 Q 502 606 515 606 L 839 606 Q 852 606 852 619 L 852 676 Z" fill="#E2EAF3" stroke="#C4CFDC" stroke-width="1.2"/>
+<text x="522" y="632" font-family="Fraunces" font-weight="600" font-size="15" fill="#2A455E"><tspan x="522" dy="0">GENERATION N</tspan></text>
+<text x="522" y="659" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Living workflow in a specific era</text>
+<rect x="972" y="700" width="354" height="340" rx="14" fill="#FBF6EA" stroke="#DFCEA6" stroke-width="1.6"/>
+<path d="M 972 770 L 972 713 Q 972 700 985 700 L 1313 700 Q 1326 700 1326 713 L 1326 770 Z" fill="#F5EAD2" stroke="#DFCEA6" stroke-width="1.2"/>
+<text x="992" y="726" font-family="Fraunces" font-weight="600" font-size="15" fill="#7E5815"><tspan x="992" dy="0">CULTURAL SEDIMENTATION</tspan></text>
+<text x="992" y="753" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">What gets handed down</text>
+<rect x="1446" y="718" width="350" height="304" rx="14" fill="#F5F1E8" stroke="#CFC7B8" stroke-width="1.6"/>
+<path d="M 1446 788 L 1446 731 Q 1446 718 1459 718 L 1783 718 Q 1796 718 1796 731 L 1796 788 Z" fill="#EAE4D6" stroke="#CFC7B8" stroke-width="1.2"/>
+<text x="1466" y="744" font-family="Fraunces" font-weight="600" font-size="15" fill="#333832"><tspan x="1466" dy="0">INHERITANCE FORK (Generation N+1)</tspan></text>
+<text x="1466" y="771" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Three ways a civilization inherits</text>
+<rect x="1916" y="108" width="356" height="1524" rx="14" fill="#F5F1E8" stroke="#CFC7B8" stroke-width="1.6"/>
+<path d="M 1916 178 L 1916 121 Q 1916 108 1929 108 L 2259 108 Q 2272 108 2272 121 L 2272 178 Z" fill="#EAE4D6" stroke="#CFC7B8" stroke-width="1.2"/>
+<text x="1936" y="134" font-family="Fraunces" font-weight="600" font-size="15" fill="#333832"><tspan x="1936" dy="0">THREE TRAJECTORIES</tspan></text>
+<text x="1936" y="161" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Where each inheritance path leads</text>
+<path d="M 810 787 L 825.5 787.0 Q 828 787 828.0 789.5 L 828.0 789.5 Q 828 792 830.5 792.0 L 834.0 792.0 Q 840 792 840.0 798.0 L 840.0 999.0 Q 840 1008 831.0 1008.0 L 823.5 1008.0 Q 822 1008 822.0 1009.5 L 822.0 1009.5 Q 822 1011 820.5 1011.0 L 810 1011" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 2230 289 L 2247.0 289.0 Q 2256 289 2256.0 298.0 L 2256.0 506.0 Q 2256 515 2247.0 515.0 L 2230 515" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 2230 753 L 2254.5 753.0 Q 2256 753 2256.0 754.5 L 2256.0 754.5 Q 2256 756 2257.5 756.0 L 2262.0 756.0 Q 2268 756 2268.0 762.0 L 2268.0 975.0 Q 2268 984 2259.0 984.0 L 2252.5 984.0 Q 2250 984 2250.0 986.5 L 2250.0 986.5 Q 2250 989 2247.5 989.0 L 2230 989" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 2230 1231 L 2252.5 1231.0 Q 2256 1231 2256.0 1227.5 L 2256.0 1227.5 Q 2256 1224 2259.5 1224.0 L 2283.0 1224.0 Q 2292 1224 2292.0 1233.0 L 2292.0 1467.0 Q 2292 1476 2283.0 1476.0 L 2263.5 1476.0 Q 2256 1476 2256.0 1483.5 L 2256.0 1483.5 Q 2256 1491 2248.5 1491.0 L 2230 1491" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 340 794 L 359.0 794.0 Q 360 794 360.0 793.0 L 360.0 793.0 Q 360 792 361.0 792.0 L 486.0 792.0 Q 492 792 492.0 786.0 L 492.0 786.0 Q 492 780 498.0 780.0 L 518.0 780.0 Q 520 780 520.0 782.0 L 520.0 782.0 Q 520 784 522.0 784.0 L 544 784" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 340 1008 L 507.0 1008.0 Q 516 1008 516.0 999.0 L 516.0 807.0 Q 516 798 525.0 798.0 L 544 798" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 810 994 L 827.0 994.0 Q 828 994 828.0 995.0 L 828.0 995.0 Q 828 996 829.0 996.0 L 987.0 996.0 Q 996 996 996.0 987.0 L 996.0 905.0 Q 996 896 1005.0 896.0 L 1014 896" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 1284 896 L 1306.0 896.0 Q 1308 896 1308.0 898.0 L 1308.0 898.0 Q 1308 900 1310.0 900.0 L 1466.0 900.0 Q 1468 900 1468.0 898.0 L 1468.0 898.0 Q 1468 896 1470.0 896.0 L 1488 896" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 1754 896 L 1774.0 896.0 Q 1776 896 1776.0 898.0 L 1776.0 898.0 Q 1776 900 1778.0 900.0 L 1887.0 900.0 Q 1896 900 1896.0 891.0 L 1896.0 309.0 Q 1896 300 1905.0 300.0 L 1925.0 300.0 Q 1932 300 1932.0 293.0 L 1932.0 293.0 Q 1932 286 1939.0 286.0 L 1958 286" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 1754 910 L 1775.0 910.0 Q 1776 910 1776.0 911.0 L 1776.0 911.0 Q 1776 912 1777.0 912.0 L 1923.0 912.0 Q 1932 912 1932.0 903.0 L 1932.0 759.0 Q 1932 750 1941.0 750.0 L 1958 750" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 1754 882 L 1773.0 882.0 Q 1776 882 1776.0 885.0 L 1776.0 885.0 Q 1776 888 1779.0 888.0 L 1899.0 888.0 Q 1908 888 1908.0 897.0 L 1908.0 1215.0 Q 1908 1224 1917.0 1224.0 L 1932.0 1224.0 Q 1934 1224 1934.0 1226.0 L 1934.0 1226.0 Q 1934 1228 1936.0 1228.0 L 1958 1228" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 2230 533 L 2253.5 533.0 Q 2256 533 2256.0 530.5 L 2256.0 530.5 Q 2256 528 2258.5 528.0 L 2295.0 528.0 Q 2304 528 2304.0 519.0 L 2304.0 69.0 Q 2304 60 2295.0 60.0 L 1341.0 60.0 Q 1332 60 1332.0 69.0 L 1332.0 1023.0 Q 1332 1032 1323.0 1032.0 L 1165.0 1032.0 Q 1156 1032 1156.0 1023.0 L 1156 1008" fill="none" stroke="#B5412B" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 5" marker-end="url(#mk_2)"/>
+<path d="M 2094 1600 L 2094.0 1617.0 Q 2094 1620 2097.0 1620.0 L 2097.0 1620.0 Q 2100 1620 2100.0 1623.0 L 2100.0 1659.0 Q 2100 1668 2091.0 1668.0 L 1149.0 1668.0 Q 1140 1668 1140.0 1659.0 L 1140.0 1030.5 Q 1140 1028 1137.5 1028.0 L 1137.5 1028.0 Q 1135 1028 1135.0 1025.5 L 1135 1008" fill="none" stroke="#8C6219" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="11 5 2 5" marker-end="url(#mk_6)"/>
+<path d="M 2230 1001 L 2253.5 1001.0 Q 2256 1001 2256.0 998.5 L 2256.0 998.5 Q 2256 996 2258.5 996.0 L 2307.0 996.0 Q 2316 996 2316.0 1005.0 L 2316.0 1695.0 Q 2316 1704 2307.0 1704.0 L 69.0 1704.0 Q 60 1704 60.0 1695.0 L 60.0 804.0 Q 60 795 69.0 795.0 L 78 795" fill="none" stroke="#355F4B" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_1)"/>
+<path d="M 2230 499 L 2253.5 499.0 Q 2256 499 2256.0 501.5 L 2256.0 501.5 Q 2256 504 2258.5 504.0 L 2307.0 504.0 Q 2316 504 2316.0 495.0 L 2316.0 57.0 Q 2316 48 2307.0 48.0 L 513.0 48.0 Q 504 48 504.0 57.0 L 504.0 760.0 Q 504 768 512.0 768.0 L 518.5 768.0 Q 520 768 520.0 769.5 L 520.0 769.5 Q 520 771 521.5 771.0 L 544 771" fill="none" stroke="#2A6274" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_4)"/>
+<line x1="840" y1="900" x2="840" y2="900" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<rect x="1336.5" y="889" width="103" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1388" y="904.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">inherited stock</text>
+<rect x="365.5" y="781" width="121" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="426" y="796.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">revealed standard</text>
+<rect x="815.5" y="889" width="89" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="860" y="904.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">inner reform</text>
+<rect x="844.5" y="985" width="135" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="912" y="1000.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">leaves trace in world</text>
+<rect x="1826" y="901" width="56" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1854" y="916.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">path B</text>
+<rect x="353" y="997" width="150" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="428" y="1012.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">no new wahy boundary</text>
+<rect x="1879.5" y="1045" width="57" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1908" y="1060.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">path C</text>
+<rect x="1867.5" y="589" width="57" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1896" y="604.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">path A</text>
+<rect x="1527.5" y="1657" width="185" height="22" rx="6" fill="#F2F6F5" stroke="#8C6219" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1620" y="1672.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#8C6219">L11: enriches heritage for N+2</text>
+<rect x="1710" y="49" width="216" height="22" rx="6" fill="#FAECE7" stroke="#B5412B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1818" y="64.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#B5412B">L11A: repeats shell without new 'ilm</text>
+<rect x="1313" y="37" width="194" height="22" rx="6" fill="#F2F6F5" stroke="#2A6274" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1410" y="52.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#2A6274">stagnation crisis -&gt; new inquiry</text>
+<rect x="1075.5" y="1693" width="225" height="22" rx="6" fill="#F2F6F5" stroke="#355F4B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1188" y="1708.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#355F4B">crisis -&gt; return to Wahy &amp; Tawba (L0)</text>
+<rect x="80" y="703" width="262" height="188" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="78" y="700" width="262" height="188" rx="10" fill="#F6ECD4" stroke="#8C6219" stroke-width="2.3"/>
+<rect x="82.5" y="704.5" width="253" height="179" rx="6" fill="none" stroke="#8C6219" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="81" y="711" width="4" height="166" rx="2" fill="#8C6219"/>
+<rect x="100" y="713" width="110" height="19" rx="4" fill="#8C6219"/>
+<text x="155" y="726.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="100" lengthAdjust="spacingAndGlyphs">SOURCE CONSTANT</text>
+<text x="100" y="755.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Wahy &amp; Fitra Seed</text>
+<text x="100" y="781.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Revelation given from outside</text>
+<text x="100" y="801.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">history;</text>
+<text x="100" y="820.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Adam taught Ism (2:31) to start</text>
+<text x="100" y="840.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">human 'ilm.</text>
+<line x1="100" y1="854" x2="322" y2="854" stroke="#D8D0C1" stroke-width="1"/>
+<text x="100" y="870.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 42:51, Q 2:31; Ibn Ashur</text>
+<rect x="80" y="927" width="262" height="168" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="78" y="924" width="262" height="168" rx="10" fill="#F6ECD4" stroke="#8C6219" stroke-width="2.3"/>
+<rect x="82.5" y="928.5" width="253" height="159" rx="6" fill="none" stroke="#8C6219" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="81" y="935" width="4" height="146" rx="2" fill="#8C6219"/>
+<rect x="100" y="937" width="92" height="19" rx="4" fill="#8C6219"/>
+<text x="146" y="950.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="82" lengthAdjust="spacingAndGlyphs">BOUNDARY LAW</text>
+<text x="100" y="979.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Finality of Prophethood</text>
+<text x="100" y="1005.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">No new prophet of any kind after</text>
+<text x="100" y="1025.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Prophet Muhammad; loop runs</text>
+<text x="100" y="1044.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">on ijtihad.</text>
+<line x1="100" y1="1058.5" x2="322" y2="1058.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="100" y="1075.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 33:40; Ibn Ashur, Iqbal</text>
+<rect x="546" y="693" width="266" height="188" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="544" y="690" width="266" height="188" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="547" y="701" width="4" height="166" rx="2" fill="#2E4963"/>
+<rect x="566" y="703" width="104" height="19" rx="4" fill="#2E4963"/>
+<text x="618" y="716.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="94" lengthAdjust="spacingAndGlyphs">LIVING CYCLE N</text>
+<text x="566" y="745.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Generation N Runs S0-S8</text>
+<text x="566" y="771.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Community applies tafakkur,</text>
+<text x="566" y="791.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">tajriba,</text>
+<text x="566" y="810.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">tadabbur &amp; craft to ITS specific</text>
+<text x="566" y="830.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">world.</text>
+<line x1="566" y1="844" x2="792" y2="844" stroke="#D8D0C1" stroke-width="1"/>
+<text x="566" y="860.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Master Poster 1 workflow engine</text>
+<rect x="546" y="917" width="266" height="188" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="544" y="914" width="266" height="188" rx="10" fill="#F5ECE4" stroke="#8A4B32" stroke-width="1.8"/>
+<rect x="547" y="925" width="4" height="166" rx="2" fill="#8A4B32"/>
+<rect x="566" y="927" width="110" height="19" rx="4" fill="#8A4B32"/>
+<text x="621" y="940.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="100" lengthAdjust="spacingAndGlyphs">IQBAL CONDITION</text>
+<text x="566" y="969.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Inner Initiative Condition</text>
+<text x="566" y="995.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Change in self precedes change</text>
+<text x="566" y="1015.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">outside;</text>
+<text x="566" y="1034.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">God co-works when man takes</text>
+<text x="566" y="1054.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">initiative.</text>
+<line x1="566" y1="1068" x2="792" y2="1068" stroke="#D8D0C1" stroke-width="1"/>
+<text x="566" y="1084.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 13:11; Iqbal (Reconstruction)</text>
+<rect x="1016" y="787" width="270" height="224" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1014" y="784" width="270" height="224" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="1017" y="795" width="4" height="202" rx="2" fill="#2E4963"/>
+<rect x="1036" y="797" width="104" height="19" rx="4" fill="#2E4963"/>
+<text x="1088" y="810.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="94" lengthAdjust="spacingAndGlyphs">HERITAGE STOCK</text>
+<text x="1036" y="839.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">What Sediments into</text>
+<text x="1036" y="861.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Heritage</text>
+<text x="1036" y="887.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Texts &amp; tafsir; sciences; crafts</text>
+<text x="1036" y="907.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">(san'a);</text>
+<text x="1036" y="926.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">laws (sann al-nizam); moral habits</text>
+<text x="1036" y="946.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">&amp; adab.</text>
+<line x1="1036" y1="960" x2="1266" y2="960" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1036" y="976.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 2:30 (tarkiz -&gt; naql); Ibn Ashur</text>
+<text x="1036" y="991.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">2:30</text>
+<rect x="1490" y="805" width="266" height="188" rx="8" fill="#1F2421" opacity="0.05"/>
+<polygon points="1503,802 1739,802 1754,817 1754,975 1739,990 1503,990 1488,975 1488,817" fill="#EEF3F8" stroke="#2E4963" stroke-width="2.1"/>
+<rect x="1510" y="815" width="74" height="19" rx="4" fill="#2E4963"/>
+<text x="1547" y="828.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="64" lengthAdjust="spacingAndGlyphs">FORK GATE</text>
+<text x="1510" y="857.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Inheritance Gate (N+1)</text>
+<text x="1510" y="883.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Next generation receives heritage</text>
+<text x="1510" y="903.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">PLUS</text>
+<text x="1510" y="922.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">new conditions and unsolved</text>
+<text x="1510" y="942.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">problems.</text>
+<line x1="1510" y1="956" x2="1736" y2="956" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1510" y="972.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Iqbal: 'guided but unhampered'</text>
+<rect x="1960" y="195" width="272" height="188" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1958" y="192" width="272" height="188" rx="10" fill="#FAEAE5" stroke="#B5412B" stroke-width="1.8"/>
+<rect x="1961" y="203" width="4" height="166" rx="2" fill="#B5412B"/>
+<rect x="1980" y="205" width="128" height="19" rx="4" fill="#B5412B"/>
+<text x="2044" y="218.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="118" lengthAdjust="spacingAndGlyphs">FORK A - IMITATION</text>
+<text x="1980" y="247.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Path A: Dead Taqlid</text>
+<text x="1980" y="273.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Inherits outer lafz without inner</text>
+<text x="1980" y="293.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">ma'na;</text>
+<text x="1980" y="312.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">blocks tajriba &amp; nazar on</text>
+<text x="1980" y="332.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">ancestors' forms.</text>
+<line x1="1980" y1="346" x2="2212" y2="346" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1980" y="362.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 2:170-171 (shepherd-cry mathal)</text>
+<rect x="1960" y="647" width="272" height="212" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1958" y="644" width="272" height="212" rx="10" fill="#FAEAE5" stroke="#B5412B" stroke-width="1.8"/>
+<rect x="1961" y="655" width="4" height="190" rx="2" fill="#B5412B"/>
+<rect x="1980" y="657" width="116" height="19" rx="4" fill="#B5412B"/>
+<text x="2038" y="670.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="106" lengthAdjust="spacingAndGlyphs">FORK B - CUT-OFF</text>
+<text x="1980" y="699.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Path B: Rootless</text>
+<text x="1980" y="721.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Self-Creation</text>
+<text x="1980" y="747.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Cuts off Wahy &amp; fitra; claims</text>
+<text x="1980" y="767.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">human</text>
+<text x="1980" y="786.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">species is self-created (52:35</text>
+<text x="1980" y="806.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">delusion).</text>
+<line x1="1980" y1="820" x2="2212" y2="820" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1980" y="836.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 52:35-36, Q 2:30 (fasad risk)</text>
+<rect x="1960" y="1119" width="272" height="224" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1958" y="1116" width="272" height="224" rx="10" fill="#EAF2EC" stroke="#355F4B" stroke-width="1.8"/>
+<rect x="1961" y="1127" width="4" height="202" rx="2" fill="#355F4B"/>
+<rect x="1980" y="1129" width="122" height="19" rx="4" fill="#355F4B"/>
+<text x="2041" y="1142.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="112" lengthAdjust="spacingAndGlyphs">FORK C - CREATIVE</text>
+<text x="1980" y="1171.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Path C: Guided Ijtihad &amp;</text>
+<text x="1980" y="1193.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Tajdid</text>
+<text x="1980" y="1219.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Anchored in Wahy &amp; maqasid, free</text>
+<text x="1980" y="1239.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">from</text>
+<text x="1980" y="1258.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">unexamined custom; solves new</text>
+<text x="1980" y="1278.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">problems.</text>
+<line x1="1980" y1="1292" x2="2212" y2="1292" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1980" y="1308.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 4:59 (ref) / maqasid; Ibn Ashur,</text>
+<text x="1980" y="1323.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Iqbal</text>
+<rect x="1960" y="419" width="272" height="192" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1958" y="416" width="272" height="192" rx="10" fill="#FAEAE5" stroke="#B5412B" stroke-width="1.8"/>
+<rect x="1961" y="427" width="4" height="170" rx="2" fill="#B5412B"/>
+<rect x="1980" y="429" width="110" height="19" rx="4" fill="#B5412B"/>
+<text x="2035" y="442.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="100" lengthAdjust="spacingAndGlyphs">L11A STAGNATION</text>
+<text x="1980" y="471.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Trajectory A: Stagnation</text>
+<text x="1980" y="493.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Loop</text>
+<text x="1980" y="519.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Form survives, spirit thins; society</text>
+<text x="1980" y="539.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">cycles inside old answers to dead</text>
+<text x="1980" y="558.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">questions.</text>
+<line x1="1980" y1="572.5" x2="2212" y2="572.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1980" y="589.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 2:171 (na'iq mathal)</text>
+<rect x="1960" y="895" width="272" height="188" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1958" y="892" width="272" height="188" rx="10" fill="#FAEAE5" stroke="#B5412B" stroke-width="1.8"/>
+<rect x="1961" y="903" width="4" height="166" rx="2" fill="#B5412B"/>
+<rect x="1980" y="905" width="110" height="19" rx="4" fill="#B5412B"/>
+<text x="2035" y="918.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="100" lengthAdjust="spacingAndGlyphs">BREAKDOWN CYCLE</text>
+<text x="1980" y="947.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Trajectory B: Fasad &amp; Crisis</text>
+<text x="1980" y="973.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Creative power without hidaya</text>
+<text x="1980" y="993.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">breeds</text>
+<text x="1980" y="1012.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">injustice; breakdown triggers</text>
+<text x="1980" y="1032.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">wake-up crisis.</text>
+<line x1="1980" y1="1046" x2="2212" y2="1046" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1980" y="1062.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 2:30 (ifsad), Q 30:41 (fasad ref)</text>
+<rect x="1960" y="1379" width="272" height="224" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1958" y="1376" width="272" height="224" rx="10" fill="#F5ECE4" stroke="#8A4B32" stroke-width="1.8"/>
+<rect x="1961" y="1387" width="4" height="202" rx="2" fill="#8A4B32"/>
+<rect x="1980" y="1389" width="134" height="19" rx="4" fill="#8A4B32"/>
+<text x="2047" y="1402.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="124" lengthAdjust="spacingAndGlyphs">L11 CREATIVE GROWTH</text>
+<text x="1980" y="1431.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Trajectory C: Progressive</text>
+<text x="1980" y="1453.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Creation</text>
+<text x="1980" y="1479.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">New beneficial creations</text>
+<text x="1980" y="1499.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">accumulate;</text>
+<text x="1980" y="1518.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">enriches heritage for Generation</text>
+<text x="1980" y="1538.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">N+2.</text>
+<line x1="1980" y1="1552" x2="2212" y2="1552" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1980" y="1568.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 35:1 (yazidu fi al-khalq ref);</text>
+<text x="1980" y="1583.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Iqbal</text>
+</g>
+<line x1="44" y1="4403" x2="2990" y2="4403" stroke="#D6CEBE" stroke-width="1"/>
+<text x="46" y="4425" font-family="JetBrains Mono" font-size="12" fill="#6B5D4F">Qur'anic Creativity-Imagination-Reasoning Workflow Pack | Author's model. Verse tags mark the author's application, not tafsir. Check a source before quoting it — see guide §0.1</text>
+<text x="2988" y="4425" text-anchor="end" font-family="Fraunces" font-weight="600" font-size="15" fill="#B5412B">Poster 4 of 4</text>
+</svg>

@@ -1,12 +1,14 @@
 {
   "name": "quranic-creativity",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Apply the Quranic Creativity poster pack to research, invention, storytelling and reflection. Check claims and creative work separately, then review both for integrity, meaning and benefit.",
   "author": {
-    "name": "Zubair Shaikh"
+    "name": "Zubair Shaikh",
+    "url": "https://github.com/CodeWithJuber"
   },
   "homepage": "https://github.com/CodeWithJuber/Quranic-creativit",
   "repository": "https://github.com/CodeWithJuber/Quranic-creativit",
+  "license": "MIT",
   "keywords": [
     "quranic-creativity",
     "furqan",

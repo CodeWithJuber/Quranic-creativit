@@ -10,6 +10,9 @@ RULES = {"claim": ("demonstrated", "hypothesis", "unverified", "refuted"),
          "artifact": ("draft",), "parable": ("symbolic",),
          "practice": ("proposal",), "reflection": ("personal",)}
 REQUIRED = {"id", "kind", "support", "basis", "review", "gates", "passes"}
+# A demonstrated record also names how others can check it. Inner certainty is a reflection.
+PROOFS = ("deduction", "measurement", "observation", "record", "quotation")
+MIN_BASIS_WORDS = 4
 
 
 def require(condition, message):
@@ -26,12 +29,17 @@ def unique(pairs):
 
 
 def check(record):
-    require(isinstance(record, dict) and set(record) == REQUIRED,
-            "each record needs exactly " + ", ".join(sorted(REQUIRED)))
+    require(isinstance(record, dict), "each record must be an object")
+    needed = REQUIRED | {"proof"} if record.get("support") == "demonstrated" else REQUIRED
+    require(set(record) == needed, "this record needs exactly " + ", ".join(sorted(needed)))
     for k in ("id", "kind", "support", "basis", "review"):
         require(isinstance(record[k], str) and record[k].strip(), "missing " + k)
+    require(len(record["basis"].split()) >= MIN_BASIS_WORDS,
+            "basis must describe the evidence, limit or intent in at least %d words" % MIN_BASIS_WORDS)
     kind, support = record["kind"], record["support"]
     require(kind in RULES and support in RULES[kind], "kind and support disagree")
+    require(support != "demonstrated" or record["proof"] in PROOFS,
+            "proof must be one of " + ", ".join(PROOFS))
     review = record["review"]
     require(review in ("clear", "inference", "conflict", "design", "unknown"), "unknown review")
     require(review != "design" or kind in DESIGNS, "use design for a draft or practice")
@@ -74,7 +82,7 @@ def check(record):
     if kind in CLAIMS:
         if support == "hypothesis":
             return outcome("test", "limited evidence", "D_Z", "O2", "L9")
-        return outcome("bounded result", "given demonstration", "D_Q", "O1")
+        return outcome("bounded result", "given " + record["proof"], "D_Q", "O1")
     if kind == "reflection":
         return outcome("personal only", "self-report", output="O6")
     if kind == "practice":

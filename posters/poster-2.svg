@@ -1,0 +1,629 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2523" height="4131" viewBox="0 0 2523 4131">
+    <pattern id="girihPattern" width="96" height="96" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#9C6E1E" stroke-width="0.9" opacity="0.065">
+        <polygon points="48,8 76,20 88,48 76,76 48,88 20,76 8,48 20,20"/>
+        <polygon points="48,24 65,31 72,48 65,65 48,72 31,65 24,48 31,31"/>
+        <line x1="0" y1="48" x2="24" y2="48"/>
+<line x1="72" y1="48" x2="96" y2="48"/>
+        <line x1="48" y1="0" x2="48" y2="24"/>
+<line x1="48" y1="72" x2="48" y2="96"/>
+      </g>
+    </pattern>
+    <marker id="mk_0" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#3E4E59"/>
+</marker>
+<marker id="mk_1" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#355F4B"/>
+</marker>
+<marker id="mk_2" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#B5412B"/>
+</marker>
+<marker id="mk_3" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#8C8477"/>
+</marker>
+<marker id="mk_4" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#2A6274"/>
+</marker>
+<marker id="mk_5" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#9C6E1E"/>
+</marker>
+<marker id="mk_6" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 1 1.2 L 11 6 L 1 10.8 Q 2.5 6 1 1.2 Z" fill="#8C6219"/>
+</marker>
+  <rect x="0" y="0" width="2523" height="4131" fill="#F7F2E7"/>
+<rect x="0" y="0" width="2523" height="4131" fill="url(#girihPattern)"/>
+<rect x="14" y="14" width="2495" height="4103" fill="none" stroke="#C8BEA8" stroke-width="1.5"/>
+<rect x="20" y="20" width="2483" height="4091" fill="none" stroke="#DED6C6" stroke-width="0.8"/>
+<rect x="20" y="20" width="2483" height="170" fill="#FAF7F0" opacity="0.9"/>
+<rect x="20" y="190" width="2483" height="3" fill="#B5412B"/>
+<rect x="20" y="195" width="2483" height="1" fill="#9C6E1E"/>
+<polygon points="129.3,94.0 84.0,139.3 38.7,94.0 84.0,48.7" fill="none" stroke="#B5412B" stroke-width="2.4"/>
+          <polygon points="116.0,126.0 52.0,126.0 52.0,62.0 116.0,62.0" fill="none" stroke="#9C6E1E" stroke-width="2.4"/>
+          <circle cx="84" cy="94" r="10.88" fill="#B5412B" opacity="0.88"/>
+<text x="138" y="86" font-family="Fraunces" font-weight="700" font-size="33" fill="#1F2421"><tspan x="138" dy="0">MICRO-COGNITIVE ENGINE: INTERNAL SENSES, CREATIVITY &amp; ABSTRACTION</tspan></text>
+<text x="138" y="128" font-family="Inter" font-weight="400" font-size="15.5" fill="#555046"><tspan x="138" dy="0">Inside the black box: how Ibn Sina, Ghazali, Ibn Rushd, Suhrawardi and Ibn Ashur map the faculties that produce creativity, imagination and reasoning</tspan></text>
+<rect x="1761" y="34" width="710" height="142" rx="12" fill="#FDFBF7" stroke="#D6CEBE" stroke-width="1.3"/>
+<text x="1781" y="59" font-family="Fraunces" font-weight="600" font-size="15.5" fill="#1F2421">VISUAL LEGEND — Node Types &amp; Edge Flows</text>
+<rect x="1781" y="72" width="20" height="16" rx="3" fill="#F6ECD4" stroke="#8C6219" stroke-width="2"/>
+<text x="1809" y="84.5" font-family="Inter" font-weight="500" font-size="12" fill="#2B2F2B">Wahy / Revelation</text>
+<rect x="2007" y="72" width="20" height="16" rx="3" fill="#FBF4E2" stroke="#9C6E1E" stroke-width="2"/>
+<text x="2035" y="84.5" font-family="Inter" font-weight="500" font-size="12" fill="#2B2F2B">Imagination / Synthesis</text>
+<rect x="2233" y="72" width="20" height="16" rx="3" fill="#EEF3F8" stroke="#2E4963" stroke-width="2"/>
+<text x="2261" y="84.5" font-family="Inter" font-weight="500" font-size="12" fill="#2B2F2B">Gate / Logic Process</text>
+<rect x="1781" y="102" width="20" height="16" rx="3" fill="#EAF2EC" stroke="#355F4B" stroke-width="2"/>
+<text x="1809" y="114.5" font-family="Inter" font-weight="500" font-size="12" fill="#2B2F2B">Recovery / Tazkiya</text>
+<rect x="2007" y="102" width="20" height="16" rx="3" fill="#FAEAE5" stroke="#B5412B" stroke-width="2"/>
+<text x="2035" y="114.5" font-family="Inter" font-weight="500" font-size="12" fill="#2B2F2B">Failure / Quarantine</text>
+<rect x="2233" y="102" width="20" height="16" rx="3" fill="#F5ECE4" stroke="#8A4B32" stroke-width="2"/>
+<text x="2261" y="114.5" font-family="Inter" font-weight="500" font-size="12" fill="#2B2F2B">Yaqin / Witness / Khilafa</text>
+<line x1="1781" y1="140" x2="1825" y2="140" stroke="#3E4E59" stroke-width="2.4"/>
+<text x="1831" y="144" font-family="Inter" font-size="12" fill="#2B2F2B">Forward flow</text>
+<line x1="1941" y1="140" x2="1985" y2="140" stroke="#2A6274" stroke-width="2.4" stroke-dasharray="7 4"/>
+<text x="1991" y="144" font-family="Inter" font-size="12" fill="#2B2F2B">Loop return (L#)</text>
+<line x1="2139" y1="140" x2="2183" y2="140" stroke="#B5412B" stroke-width="2.4"/>
+<text x="2189" y="144" font-family="Inter" font-size="12" fill="#2B2F2B">Fail / reject path</text>
+<text x="1781" y="164" font-family="JetBrains Mono" font-size="10.5" fill="#6B5D4F">IDs: I1-I5 inputs | S0-S8 stages | L0-L12 loops | O1-O6 outputs</text>
+<rect x="32" y="214" width="2459" height="1542" rx="16" fill="#FDFBF7" stroke="#D6CEBE" stroke-width="1.3"/>
+<rect x="32" y="214" width="8" height="1542" rx="4" fill="#B5412B"/>
+<text x="56" y="246" font-family="Fraunces" font-weight="600" font-size="21.5" fill="#1F2421">Panel A - Five Internal Senses (and Their Critics) + Stages of Intellect</text>
+<text x="56" y="270" font-family="Inter" font-weight="400" font-size="13.5" fill="#5A544A">Faculty psychology and the immaterial rational soul</text>
+<text x="2467" y="248" text-anchor="end" font-family="JetBrains Mono" font-size="13" fill="#8C6219">P2A · Panel 1/2</text>
+<line x1="50" y1="290" x2="2473" y2="290" stroke="#E5DECF" stroke-width="1"/>
+<g transform="translate(62,304) scale(0.98359983599836)">
+<rect x="36" y="608" width="348" height="304" rx="14" fill="#F5F1E8" stroke="#CFC7B8" stroke-width="1.6"/>
+<path d="M 36 678 L 36 621 Q 36 608 49 608 L 371 608 Q 384 608 384 621 L 384 678 Z" fill="#EAE4D6" stroke="#CFC7B8" stroke-width="1.2"/>
+<text x="56" y="634" font-family="Fraunces" font-weight="600" font-size="15" fill="#333832"><tspan x="56" dy="0">BAHARI INPUT (5 Senses)</tspan></text>
+<text x="56" y="661" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Sam', Basar and touch/taste/smell</text>
+<rect x="504" y="108" width="360" height="1304" rx="14" fill="#FBF6EA" stroke="#DFCEA6" stroke-width="1.6"/>
+<path d="M 504 178 L 504 121 Q 504 108 517 108 L 851 108 Q 864 108 864 121 L 864 178 Z" fill="#F5EAD2" stroke="#DFCEA6" stroke-width="1.2"/>
+<text x="524" y="134" font-family="Fraunces" font-weight="600" font-size="15" fill="#7E5815"><tspan x="524" dy="0">FIVE INTERNAL SENSES</tspan></text>
+<text x="524" y="161" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Brain-linked faculties (perish with body)</text>
+<rect x="984" y="314" width="370" height="892" rx="14" fill="#F5F1E8" stroke="#CFC7B8" stroke-width="1.6"/>
+<path d="M 984 384 L 984 327 Q 984 314 997 314 L 1341 314 Q 1354 314 1354 327 L 1354 384 Z" fill="#EAE4D6" stroke="#CFC7B8" stroke-width="1.2"/>
+<text x="1004" y="340" font-family="Fraunces" font-weight="600" font-size="15" fill="#333832"><tspan x="1004" dy="0">THREE MODELS COMPARED</tspan></text>
+<text x="1004" y="367" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Ibn Sina vs Ghazali (Ihya) vs Ibn Rushd</text>
+<rect x="1474" y="112" width="336" height="1296" rx="14" fill="#F0F3F7" stroke="#C4CFDC" stroke-width="1.6"/>
+<path d="M 1474 182 L 1474 125 Q 1474 112 1487 112 L 1797 112 Q 1810 112 1810 125 L 1810 182 Z" fill="#E2EAF3" stroke="#C4CFDC" stroke-width="1.2"/>
+<text x="1494" y="138" font-family="Fraunces" font-weight="600" font-size="15" fill="#2A455E"><tspan x="1494" dy="0">RATIONAL SOUL (Immateriel)</tspan></text>
+<text x="1494" y="165" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Nafs-e Natiqa -- stores NO images</text>
+<rect x="1930" y="342" width="340" height="836" rx="14" fill="#F1F5F0" stroke="#BFD0C3" stroke-width="1.6"/>
+<path d="M 1930 412 L 1930 355 Q 1930 342 1943 342 L 2257 342 Q 2270 342 2270 355 L 2270 412 Z" fill="#E2ECE4" stroke="#BFD0C3" stroke-width="1.2"/>
+<text x="1950" y="368" font-family="Fraunces" font-weight="600" font-size="15" fill="#2E5544"><tspan x="1950" dy="0">ACTIVE INTELLECT</tspan></text>
+<text x="1950" y="395" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Al-'Aql al-Fa'al -- universal giver</text>
+<path d="M 822 291 L 838.5 291.0 Q 840 291 840.0 289.5 L 840.0 289.5 Q 840 288 841.5 288.0 L 846.0 288.0 Q 852 288 852.0 294.0 L 852.0 498.0 Q 852 504 846.0 504.0 L 846.0 504.0 Q 840 504 840.0 510.0 L 840.0 511.5 Q 840 519 832.5 519.0 L 822 519" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 822 533 L 837.5 533.0 Q 840 533 840.0 530.5 L 840.0 530.5 Q 840 528 842.5 528.0 L 846.0 528.0 Q 852 528 852.0 534.0 L 852.0 1263.0 Q 852 1272 843.0 1272.0 L 836.5 1272.0 Q 834 1272 834.0 1274.5 L 834.0 1274.5 Q 834 1277 831.5 1277.0 L 822 1277" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 546 1020 L 537.0 1020.0 Q 528 1020 528.0 1011.0 L 528.0 769.0 Q 528 760 537.0 760.0 L 546 760" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 822 763 L 836.5 763.0 Q 840 763 840.0 759.5 L 840.0 759.5 Q 840 756 843.5 756.0 L 879.0 756.0 Q 888 756 888.0 765.0 L 888.0 1299.0 Q 888 1308 879.0 1308.0 L 848.5 1308.0 Q 840 1308 840.0 1299.5 L 840.0 1299.5 Q 840 1291 831.5 1291.0 L 822 1291" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 2228 535 L 2247.0 535.0 Q 2256 535 2256.0 544.0 L 2256.0 774.0 Q 2256 783 2247.0 783.0 L 2228 783" fill="none" stroke="#355F4B" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#mk_1)"/>
+<path d="M 2228 797 L 2253.5 797.0 Q 2256 797 2256.0 794.5 L 2256.0 794.5 Q 2256 792 2258.5 792.0 L 2262.0 792.0 Q 2268 792 2268.0 798.0 L 2268.0 1024.0 Q 2268 1032 2260.0 1032.0 L 2254.5 1032.0 Q 2252 1032 2252.0 1034.5 L 2252.0 1034.5 Q 2252 1037 2249.5 1037.0 L 2228 1037" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 1766 305 L 1785.5 305.0 Q 1788 305 1788.0 302.5 L 1788.0 302.5 Q 1788 300 1790.5 300.0 L 1794.0 300.0 Q 1800 300 1800.0 306.0 L 1800.0 522.0 Q 1800 528 1794.0 528.0 L 1794.0 528.0 Q 1788 528 1788.0 534.0 L 1788.0 535.5 Q 1788 543 1780.5 543.0 L 1766 543" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 1766 557 L 1785.5 557.0 Q 1788 557 1788.0 554.5 L 1788.0 554.5 Q 1788 552 1790.5 552.0 L 1794.0 552.0 Q 1800 552 1800.0 558.0 L 1800.0 750.0 Q 1800 756 1794.0 756.0 L 1794.0 756.0 Q 1788 756 1788.0 762.0 L 1788.0 763.5 Q 1788 771 1780.5 771.0 L 1766 771" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 1766 785 L 1785.5 785.0 Q 1788 785 1788.0 782.5 L 1788.0 782.5 Q 1788 780 1790.5 780.0 L 1794.0 780.0 Q 1800 780 1800.0 786.0 L 1800.0 987.0 Q 1800 996 1791.0 996.0 L 1783.5 996.0 Q 1782 996 1782.0 997.5 L 1782.0 997.5 Q 1782 999 1780.5 999.0 L 1766 999" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 342 786 L 357.0 786.0 Q 360 786 360.0 789.0 L 360.0 789.0 Q 360 792 363.0 792.0 L 471.0 792.0 Q 480 792 480.0 783.0 L 480.0 309.0 Q 480 300 489.0 300.0 L 522.0 300.0 Q 528 300 528.0 294.0 L 528.0 294.0 Q 528 288 534.0 288.0 L 546 288" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 822 502 L 839.0 502.0 Q 840 502 840.0 503.0 L 840.0 503.0 Q 840 504 841.0 504.0 L 975.0 504.0 Q 984 504 984.0 495.0 L 984.0 69.0 Q 984 60 993.0 60.0 L 1899.0 60.0 Q 1908 60 1908.0 69.0 L 1908.0 759.0 Q 1908 768 1917.0 768.0 L 1938.0 768.0 Q 1944 768 1944.0 774.0 L 1944.0 774.0 Q 1944 780 1950.0 780.0 L 1972 780" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 822 488 L 838.0 488.0 Q 840 488 840.0 490.0 L 840.0 490.0 Q 840 492 842.0 492.0 L 1003.0 492.0 Q 1008 492 1008.0 497.0 L 1008.0 497.0 Q 1008 502 1013.0 502.0 L 1026 502" fill="none" stroke="#8C8477" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="3 4" opacity="0.6" marker-end="url(#mk_3)"/>
+<path d="M 822 746 L 839.0 746.0 Q 840 746 840.0 745.0 L 840.0 745.0 Q 840 744 841.0 744.0 L 999.0 744.0 Q 1008 744 1008.0 753.0 L 1008.0 757.0 Q 1008 766 1017.0 766.0 L 1026 766" fill="none" stroke="#8C8477" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="3 4" opacity="0.6" marker-end="url(#mk_3)"/>
+<path d="M 822 788 L 838.0 788.0 Q 840 788 840.0 790.0 L 840.0 790.0 Q 840 792 842.0 792.0 L 999.0 792.0 Q 1008 792 1008.0 801.0 L 1008.0 1041.0 Q 1008 1050 1017.0 1050.0 L 1026 1050" fill="none" stroke="#8C8477" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="3 4" opacity="0.6" marker-end="url(#mk_3)"/>
+<path d="M 1972 1034 L 1945.0 1034.0 Q 1944 1034 1944.0 1033.0 L 1944.0 1033.0 Q 1944 1032 1943.0 1032.0 L 1905.0 1032.0 Q 1896 1032 1896.0 1023.0 L 1896.0 537.0 Q 1896 528 1905.0 528.0 L 1946.0 528.0 Q 1948 528 1948.0 530.0 L 1948.0 530.0 Q 1948 532 1950.0 532.0 L 1972 532" fill="none" stroke="#2A6274" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_4)"/>
+<path d="M 1518 996 L 1497.0 996.0 Q 1488 996 1488.0 987.0 L 1488.0 549.0 Q 1488 540 1497.0 540.0 L 1518 540" fill="none" stroke="#2A6274" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_4)"/>
+<path d="M 2228 767 L 2255.5 767.0 Q 2256 767 2256.0 767.5 L 2256.0 767.5 Q 2256 768 2256.5 768.0 L 2295.0 768.0 Q 2304 768 2304.0 759.0 L 2304.0 57.0 Q 2304 48 2295.0 48.0 L 1437.0 48.0 Q 1428 48 1428.0 57.0 L 1428.0 291.0 Q 1428 300 1437.0 300.0 L 1500.5 300.0 Q 1502 300 1502.0 301.5 L 1502.0 301.5 Q 1502 303 1503.5 303.0 L 1518 303" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<line x1="1800" y1="888" x2="1800" y2="888" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="852" y1="396" x2="864" y2="396" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="2256" y1="659" x2="2268" y2="659" stroke="#355F4B" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="1800" y1="414" x2="1812" y2="414" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="852" y1="900" x2="864" y2="900" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<rect x="1765" y="643" width="70" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1800" y="658.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">attention</text>
+<rect x="1788.5" y="877" width="63" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1820" y="892.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">contact</text>
+<rect x="864" y="385" width="123" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="925.5" y="400.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">integrated percept</text>
+<rect x="478.5" y="879" width="99" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="528" y="894.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">ma'ani judged</text>
+<rect x="2268" y="648" width="121" height="22" rx="6" fill="#FDFBF7" stroke="#355F4B" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="2328.5" y="663.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#355F4B">light / form-giving</text>
+<rect x="1812" y="403" width="105" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1864.5" y="418.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">axioms learned</text>
+<rect x="1409" y="871" width="158" height="22" rx="6" fill="#F2F6F5" stroke="#2A6274" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1488" y="886.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#2A6274">re-call via malaka (habit)</text>
+<rect x="1845" y="769" width="102" height="22" rx="6" fill="#F2F6F5" stroke="#2A6274" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1896" y="784.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#2A6274">soul's demand</text>
+<rect x="845.5" y="1021" width="85" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="888" y="1036.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">composites</text>
+<rect x="431.5" y="535" width="97" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="480" y="550.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">all 5 channels</text>
+<rect x="864" y="889" width="91" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="909.5" y="904.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">forms stored</text>
+<rect x="1798.5" y="37" width="135" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1866" y="52.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">potential meets form</text>
+<rect x="1362.5" y="49" width="167" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1446" y="64.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">particular image substrate</text>
+<rect x="80" y="695" width="264" height="188" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="78" y="692" width="264" height="188" rx="10" fill="#FDFBF7" stroke="#4A554E" stroke-width="1.8"/>
+<rect x="81" y="703" width="4" height="166" rx="2" fill="#4A554E"/>
+<rect x="100" y="705" width="104" height="19" rx="4" fill="#4A554E"/>
+<text x="152" y="718.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="94" lengthAdjust="spacingAndGlyphs">INPUT - SENSES</text>
+<text x="100" y="747.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">5 External Senses</text>
+<text x="100" y="773.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Hearing (sam'), sight (basar),</text>
+<text x="100" y="793.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">touch,</text>
+<text x="100" y="812.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">taste, smell; raw perceptual</text>
+<text x="100" y="832.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">stream.</text>
+<line x1="100" y1="846" x2="324" y2="846" stroke="#D8D0C1" stroke-width="1"/>
+<text x="100" y="862.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 16:78, 67:23; Ibn Sina</text>
+<rect x="548" y="195" width="276" height="192" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="546" y="192" width="276" height="192" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="549" y="203" width="4" height="170" rx="2" fill="#2E4963"/>
+<rect x="568" y="205" width="104" height="19" rx="4" fill="#2E4963"/>
+<text x="620" y="218.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="94" lengthAdjust="spacingAndGlyphs">ANTERIOR BRAIN</text>
+<text x="568" y="247.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">1. Hiss Mushtarak (Common</text>
+<text x="568" y="269.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Sense)</text>
+<text x="568" y="295.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Unites color, sound &amp; shape into</text>
+<text x="568" y="315.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">one</text>
+<text x="568" y="334.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">perceived thing (shared sense).</text>
+<line x1="568" y1="348.5" x2="804" y2="348.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="568" y="365.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina #1; Ghazali #1; Ibn Rushd</text>
+<rect x="548" y="423" width="276" height="192" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="546" y="420" width="276" height="192" rx="10" fill="#FBF4E2" stroke="#9C6E1E" stroke-width="1.8"/>
+<rect x="549" y="431" width="4" height="170" rx="2" fill="#8A5F18"/>
+<rect x="568" y="433" width="98" height="19" rx="4" fill="#8A5F18"/>
+<text x="617" y="446.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">IMAGE STORAGE</text>
+<text x="568" y="475.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">2. Khayal / Musawwira</text>
+<text x="568" y="497.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">(Imaging)</text>
+<text x="568" y="523.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Stores forms of absent objects;</text>
+<text x="568" y="543.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">retentive imagination ('psychic</text>
+<text x="568" y="562.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">possession').</text>
+<line x1="568" y1="576.5" x2="804" y2="576.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="568" y="593.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina #2; Ghazali #2; Ibn Rushd</text>
+<rect x="548" y="911" width="276" height="224" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="546" y="908" width="276" height="224" rx="10" fill="#FBF4E2" stroke="#9C6E1E" stroke-width="1.8"/>
+<rect x="549" y="919" width="4" height="202" rx="2" fill="#8A5F18"/>
+<rect x="568" y="921" width="218" height="19" rx="4" fill="#8A5F18"/>
+<text x="677" y="934.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="208" lengthAdjust="spacingAndGlyphs">WAHM WARNING: != Kalam 'illusion'</text>
+<text x="568" y="963.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">3. Wahm (Estimative</text>
+<text x="568" y="985.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Faculty)</text>
+<text x="568" y="1011.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Picks non-sensory meanings:</text>
+<text x="568" y="1031.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">wolf's</text>
+<text x="568" y="1050.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">enmity, benefit/harm. Can</text>
+<text x="568" y="1070.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">misjudge!</text>
+<line x1="568" y1="1084" x2="804" y2="1084" stroke="#D8D0C1" stroke-width="1"/>
+<text x="568" y="1100.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina #3; Ibn Rushd merges into</text>
+<text x="568" y="1115.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">mufakkira</text>
+<rect x="548" y="651" width="276" height="224" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="546" y="648" width="276" height="224" rx="10" fill="#FBF4E2" stroke="#9C6E1E" stroke-width="1.8"/>
+<rect x="549" y="659" width="4" height="202" rx="2" fill="#8A5F18"/>
+<rect x="568" y="661" width="110" height="19" rx="4" fill="#8A5F18"/>
+<text x="623" y="674.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="100" lengthAdjust="spacingAndGlyphs">COGITATIVE SEAT</text>
+<text x="568" y="703.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">4. Mufakkira /</text>
+<text x="568" y="725.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Mutakhayyila</text>
+<text x="568" y="751.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Animals: instinctive</text>
+<text x="568" y="771.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">image-combining.</text>
+<text x="568" y="790.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Humans: deliberate compose &amp;</text>
+<text x="568" y="810.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">divide.</text>
+<line x1="568" y1="824" x2="804" y2="824" stroke="#D8D0C1" stroke-width="1"/>
+<text x="568" y="840.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina; Ghazali calls #3</text>
+<text x="568" y="855.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">'tafakkur'</text>
+<rect x="548" y="1171" width="276" height="212" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="546" y="1168" width="276" height="212" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="549" y="1179" width="4" height="190" rx="2" fill="#2E4963"/>
+<rect x="568" y="1181" width="110" height="19" rx="4" fill="#2E4963"/>
+<text x="623" y="1194.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="100" lengthAdjust="spacingAndGlyphs">POSTERIOR BRAIN</text>
+<text x="568" y="1223.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">5. Hafiza &amp; Tadhakkur</text>
+<text x="568" y="1245.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">(Memory)</text>
+<text x="568" y="1271.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Hifz stores meanings; tadhakkur</text>
+<text x="568" y="1291.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">recalls</text>
+<text x="568" y="1310.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">forgotten images (Ghazali</text>
+<text x="568" y="1330.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">separates both).</text>
+<line x1="568" y1="1344" x2="804" y2="1344" stroke="#D8D0C1" stroke-width="1"/>
+<text x="568" y="1360.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina #4-5; Ghazali #4-5</text>
+<rect x="1028" y="401" width="286" height="208" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1026" y="398" width="286" height="208" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="1029" y="409" width="4" height="186" rx="2" fill="#2E4963"/>
+<rect x="1048" y="411" width="122" height="19" rx="4" fill="#2E4963"/>
+<text x="1109" y="424.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="112" lengthAdjust="spacingAndGlyphs">CONSENSUS POINT 1</text>
+<text x="1048" y="453.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">KHAYAL (All Three Agree)</text>
+<text x="1048" y="479.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Ibn Sina: musawwira (stores forms).</text>
+<text x="1048" y="499.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Ghazali: khayal/takhayyul. Ibn</text>
+<text x="1048" y="518.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Rushd: khayal.</text>
+<text x="1048" y="538.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Core = keep sensory forms after</text>
+<text x="1048" y="557.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">stimulus.</text>
+<line x1="1048" y1="571.5" x2="1294" y2="571.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1048" y="588.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">SEP / Marvels of the Heart</text>
+<rect x="1028" y="645" width="286" height="248" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1026" y="642" width="286" height="248" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="1029" y="653" width="4" height="226" rx="2" fill="#2E4963"/>
+<rect x="1048" y="655" width="110" height="19" rx="4" fill="#2E4963"/>
+<text x="1103" y="668.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="100" lengthAdjust="spacingAndGlyphs">TERMINOLOGY MAP</text>
+<text x="1048" y="697.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Cogitative Faculty (Labels</text>
+<text x="1048" y="719.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Differ)</text>
+<text x="1048" y="745.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Ibn Sina: mufakkira (separate from</text>
+<text x="1048" y="765.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">wahm).</text>
+<text x="1048" y="784.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Ibn Rushd: mufakkira covers much</text>
+<text x="1048" y="804.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">of wahm too.</text>
+<text x="1048" y="823.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Ghazali (Ihya): names reflection</text>
+<text x="1048" y="843.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">'tafakkur'.</text>
+<line x1="1048" y1="857" x2="1294" y2="857" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1048" y="873.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">SEP Ibn Rushd; Marvels of the Heart</text>
+<rect x="1028" y="929" width="286" height="248" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1026" y="926" width="286" height="248" rx="10" fill="#F5ECE4" stroke="#8A4B32" stroke-width="1.8"/>
+<rect x="1029" y="937" width="4" height="226" rx="2" fill="#8A4B32"/>
+<rect x="1048" y="939" width="98" height="19" rx="4" fill="#8A4B32"/>
+<text x="1097" y="952.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">COUNTER-MODEL</text>
+<text x="1048" y="981.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Suhrawardi's Critique</text>
+<text x="1048" y="1003.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">(Ishraqi)</text>
+<text x="1048" y="1029.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Rejects localizing inner powers in</text>
+<text x="1048" y="1049.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">brain</text>
+<text x="1048" y="1068.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">ventricles &amp; mechanical</text>
+<text x="1048" y="1088.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">form-impressions.</text>
+<text x="1048" y="1107.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Soul is ONE perceiver; knowledge =</text>
+<text x="1048" y="1127.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">presence.</text>
+<line x1="1048" y1="1141" x2="1294" y2="1141" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1048" y="1157.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Hikmat al-Ishraq (SEP)</text>
+<rect x="1520" y="199" width="248" height="212" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1518" y="196" width="248" height="212" rx="10" fill="#F2EFE8" stroke="#5A554A" stroke-width="1.8"/>
+<rect x="1521" y="207" width="4" height="190" rx="2" fill="#5A554A"/>
+<rect x="1540" y="209" width="62" height="19" rx="4" fill="#5A554A"/>
+<text x="1571" y="222.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="52" lengthAdjust="spacingAndGlyphs">STAGE I</text>
+<text x="1540" y="251.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">1. 'Aql Hayulani</text>
+<text x="1540" y="273.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">(Potential)</text>
+<text x="1540" y="299.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Pure material-like potentiality</text>
+<text x="1540" y="319.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">of child;</text>
+<text x="1540" y="338.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">no actual universal concepts</text>
+<text x="1540" y="358.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">yet.</text>
+<line x1="1540" y1="372" x2="1748" y2="372" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1540" y="388.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina (Shifa: al-Nafs)</text>
+<rect x="1520" y="447" width="248" height="192" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1518" y="444" width="248" height="192" rx="10" fill="#F2EFE8" stroke="#5A554A" stroke-width="1.8"/>
+<rect x="1521" y="455" width="4" height="170" rx="2" fill="#5A554A"/>
+<rect x="1540" y="457" width="68" height="19" rx="4" fill="#5A554A"/>
+<text x="1574" y="470.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="58" lengthAdjust="spacingAndGlyphs">STAGE II</text>
+<text x="1540" y="499.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">2. 'Aql bi-l-Malaka</text>
+<text x="1540" y="521.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">(Habitus)</text>
+<text x="1540" y="547.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">First principles &amp; sciences</text>
+<text x="1540" y="567.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">acquired as</text>
+<text x="1540" y="586.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">habit; retrievable when willed.</text>
+<line x1="1540" y1="600.5" x2="1748" y2="600.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1540" y="617.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina (stages of intellect)</text>
+<rect x="1520" y="675" width="248" height="192" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1518" y="672" width="248" height="192" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="1521" y="683" width="4" height="170" rx="2" fill="#2E4963"/>
+<rect x="1540" y="685" width="74" height="19" rx="4" fill="#2E4963"/>
+<text x="1577" y="698.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="64" lengthAdjust="spacingAndGlyphs">STAGE III</text>
+<text x="1540" y="727.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">3. 'Aql bi-l-Fi'l (Active</text>
+<text x="1540" y="749.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Now)</text>
+<text x="1540" y="775.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Actually contemplating</text>
+<text x="1540" y="795.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">intelligibles</text>
+<text x="1540" y="814.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">in the present moment.</text>
+<line x1="1540" y1="828.5" x2="1748" y2="828.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1540" y="845.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina</text>
+<rect x="1520" y="903" width="248" height="192" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1518" y="900" width="248" height="192" rx="10" fill="#F5ECE4" stroke="#8A4B32" stroke-width="1.8"/>
+<rect x="1521" y="911" width="4" height="170" rx="2" fill="#8A4B32"/>
+<rect x="1540" y="913" width="68" height="19" rx="4" fill="#8A4B32"/>
+<text x="1574" y="926.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="58" lengthAdjust="spacingAndGlyphs">STAGE IV</text>
+<text x="1540" y="955.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">4. 'Aql Mustafad</text>
+<text x="1540" y="977.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">(Acquired)</text>
+<text x="1540" y="1003.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Joins Active Intellect in actual</text>
+<text x="1540" y="1023.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">contact</text>
+<text x="1540" y="1042.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">(ittisal); grasps universal now.</text>
+<line x1="1540" y1="1056.5" x2="1748" y2="1056.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1540" y="1073.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina; SEP Ibn Sina</text>
+<rect x="1518" y="1131" width="252" height="248" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1516" y="1128" width="252" height="248" rx="10" fill="#F2EFE8" stroke="#5A554A" stroke-width="1.8"/>
+<rect x="1519" y="1139" width="4" height="226" rx="2" fill="#5A554A"/>
+<rect x="1538" y="1141" width="110" height="19" rx="4" fill="#5A554A"/>
+<text x="1593" y="1154.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="100" lengthAdjust="spacingAndGlyphs">CRITICAL NUANCE</text>
+<text x="1538" y="1183.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Intellect Does NOT Store</text>
+<text x="1538" y="1205.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Boxes</text>
+<text x="1538" y="1231.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">SEP: immaterial intellect has no</text>
+<text x="1538" y="1251.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">memory-</text>
+<text x="1538" y="1270.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">box for universals; re-acquires</text>
+<text x="1538" y="1290.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">by contact.</text>
+<text x="1538" y="1309.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Brain storage belongs to khayal</text>
+<text x="1538" y="1329.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">&amp; hafiza.</text>
+<line x1="1538" y1="1343" x2="1750" y2="1343" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1538" y="1359.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">SEP Ibn Sina (Gutas / Hasse)</text>
+<rect x="1974" y="429" width="256" height="212" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1972" y="426" width="256" height="212" rx="10" fill="#F6ECD4" stroke="#8C6219" stroke-width="2.3"/>
+<rect x="1976.5" y="430.5" width="247" height="203" rx="6" fill="none" stroke="#8C6219" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="1975" y="437" width="4" height="190" rx="2" fill="#8C6219"/>
+<rect x="1994" y="439" width="110" height="19" rx="4" fill="#8C6219"/>
+<text x="2049" y="452.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="100" lengthAdjust="spacingAndGlyphs">NON-HUMAN AGENT</text>
+<text x="1994" y="481.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Al-'Aql al-Fa'al (Active</text>
+<text x="1994" y="503.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Intellect)</text>
+<text x="1994" y="529.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Locus of intelligibles in act;</text>
+<text x="1994" y="549.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">analogous</text>
+<text x="1994" y="568.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">to light illuminating potential</text>
+<text x="1994" y="588.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">sight.</text>
+<line x1="1994" y1="602" x2="2210" y2="602" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1994" y="618.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina, al-Farabi; SEP</text>
+<rect x="1974" y="677" width="256" height="212" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1972" y="674" width="256" height="212" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="1975" y="685" width="4" height="190" rx="2" fill="#2E4963"/>
+<rect x="1994" y="687" width="98" height="19" rx="4" fill="#2E4963"/>
+<text x="2043" y="700.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">DEMAND-DRIVEN</text>
+<text x="1994" y="729.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Tajrid (Abstraction /</text>
+<text x="1994" y="751.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Stripping)</text>
+<text x="1994" y="777.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Strips matter &amp; spatial limits</text>
+<text x="1994" y="797.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">from image</text>
+<text x="1994" y="816.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">to yield universal ma'qul in</text>
+<text x="1994" y="836.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">intellect.</text>
+<line x1="1994" y1="850" x2="2210" y2="850" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1994" y="866.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina; Ikhwan</text>
+<rect x="1974" y="925" width="256" height="224" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1972" y="922" width="256" height="224" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="1975" y="933" width="4" height="202" rx="2" fill="#2E4963"/>
+<rect x="1994" y="935" width="86" height="19" rx="4" fill="#2E4963"/>
+<text x="2037" y="948.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="76" lengthAdjust="spacingAndGlyphs">DEMAND LOOP</text>
+<text x="1994" y="977.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Effluence Follows</text>
+<text x="1994" y="999.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Demand</text>
+<text x="1994" y="1025.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Not blind magic: soul must</text>
+<text x="1994" y="1045.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">actively seek;</text>
+<text x="1994" y="1064.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">when soul turns away, effluence</text>
+<text x="1994" y="1084.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">pauses.</text>
+<line x1="1994" y1="1098" x2="2210" y2="1098" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1994" y="1114.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Shifa al-Nafs (SEP quote:</text>
+<text x="1994" y="1129.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">demand)</text>
+</g>
+<rect x="32" y="1792" width="2459" height="2283" rx="16" fill="#FDFBF7" stroke="#D6CEBE" stroke-width="1.3"/>
+<rect x="32" y="1792" width="8" height="2283" rx="4" fill="#B5412B"/>
+<text x="56" y="1824" font-family="Fraunces" font-weight="600" font-size="21.5" fill="#1F2421">Panel B - Creative Workshop, Dream Decoding &amp; Bayan Engine</text>
+<text x="56" y="1848" font-family="Inter" font-weight="400" font-size="13.5" fill="#5A544A">Ta'lif-Tafsil loop, Mathal patterns, dream sources and expression-to-proof bridge</text>
+<text x="2467" y="1826" text-anchor="end" font-family="JetBrains Mono" font-size="13" fill="#8C6219">P2B · Panel 2/2</text>
+<line x1="50" y1="1868" x2="2473" y2="1868" stroke="#E5DECF" stroke-width="1"/>
+<g transform="translate(496,1882) scale(1)">
+<rect x="36" y="825" width="354" height="588" rx="14" fill="#FBF6EA" stroke="#DFCEA6" stroke-width="1.6"/>
+<path d="M 36 895 L 36 838 Q 36 825 49 825 L 377 825 Q 390 825 390 838 L 390 895 Z" fill="#F5EAD2" stroke="#DFCEA6" stroke-width="1.2"/>
+<text x="56" y="851" font-family="Fraunces" font-weight="600" font-size="15" fill="#7E5815"><tspan x="56" dy="0">IMAGERY &amp; ESTIMATION INPUT</tspan></text>
+<text x="56" y="878" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Prepared material for creativity</text>
+<rect x="510" y="108" width="362" height="1080" rx="14" fill="#FBF6EA" stroke="#DFCEA6" stroke-width="1.6"/>
+<path d="M 510 178 L 510 121 Q 510 108 523 108 L 859 108 Q 872 108 872 121 L 872 178 Z" fill="#F5EAD2" stroke="#DFCEA6" stroke-width="1.2"/>
+<text x="530" y="134" font-family="Fraunces" font-weight="600" font-size="15" fill="#7E5815"><tspan x="530" dy="0">CREATIVE MICRO-WORKSHOP</tspan></text>
+<text x="530" y="161" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Mufakkira operations + Mathal models</text>
+<rect x="510" y="1273" width="350" height="856" rx="14" fill="#F0F3F7" stroke="#C4CFDC" stroke-width="1.6"/>
+<path d="M 510 1343 L 510 1286 Q 510 1273 523 1273 L 847 1273 Q 860 1273 860 1286 L 860 1343 Z" fill="#E2EAF3" stroke="#C4CFDC" stroke-width="1.2"/>
+<text x="530" y="1299" font-family="Fraunces" font-weight="600" font-size="15" fill="#2A455E"><tspan x="530" dy="0">DREAM / ILHAM PARALLEL LANE</tspan></text>
+<text x="530" y="1326" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">Non-discursive inner symbolism</text>
+<rect x="992" y="579" width="360" height="1080" rx="14" fill="#F0F3F7" stroke="#C4CFDC" stroke-width="1.6"/>
+<path d="M 992 649 L 992 592 Q 992 579 1005 579 L 1339 579 Q 1352 579 1352 592 L 1352 649 Z" fill="#E2EAF3" stroke="#C4CFDC" stroke-width="1.2"/>
+<text x="1012" y="605" font-family="Fraunces" font-weight="600" font-size="15" fill="#2A455E"><tspan x="1012" dy="0">EXPRESSION &amp; ABSTRACTION</tspan></text>
+<text x="1012" y="632" font-family="Inter" font-weight="400" font-size="11.5" fill="#5F594F">From image to language and proof</text>
+<path d="M 213 1121 L 213.0 1131.5 Q 213 1140 213.0 1148.5 L 213 1157" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 825 301 L 843.0 301.0 Q 852 301 852.0 310.0 L 852.0 528.0 Q 852 537 843.0 537.0 L 825 537" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 825 551 L 851.5 551.0 Q 852 551 852.0 551.5 L 852.0 551.5 Q 852 552 852.5 552.0 L 858.0 552.0 Q 864 552 864.0 558.0 L 864.0 771.0 Q 864 780 855.0 780.0 L 847.5 780.0 Q 846 780 846.0 781.5 L 846.0 781.5 Q 846 783 844.5 783.0 L 830 783" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 830 797 L 849.5 797.0 Q 852 797 852.0 794.5 L 852.0 794.5 Q 852 792 854.5 792.0 L 879.0 792.0 Q 888 792 888.0 801.0 L 888.0 1023.0 Q 888 1032 879.0 1032.0 L 859.5 1032.0 Q 852 1032 852.0 1039.5 L 852.0 1039.5 Q 852 1047 844.5 1047.0 L 827 1047" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 1310 770 L 1331.0 770.0 Q 1332 770 1332.0 769.0 L 1332.0 769.0 Q 1332 768 1333.0 768.0 L 1338.0 768.0 Q 1344 768 1344.0 774.0 L 1344.0 1002.0 Q 1344 1008 1338.0 1008.0 L 1336.0 1008.0 Q 1332 1008 1332.0 1012.0 L 1332.0 1012.0 Q 1332 1016 1328.0 1016.0 L 1310 1016" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 1310 1030 L 1331.0 1030.0 Q 1332 1030 1332.0 1031.0 L 1332.0 1031.0 Q 1332 1032 1333.0 1032.0 L 1338.0 1032.0 Q 1344 1032 1344.0 1038.0 L 1344.0 1251.0 Q 1344 1260 1335.0 1260.0 L 1310 1260" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 815 1456 L 838.0 1456.0 Q 840 1456 840.0 1454.0 L 840.0 1454.0 Q 840 1452 842.0 1452.0 L 846.0 1452.0 Q 852 1452 852.0 1458.0 L 852.0 1707.0 Q 852 1716 843.0 1716.0 L 836.0 1716.0 Q 834 1716 834.0 1718.0 L 834.0 1718.0 Q 834 1720 832.0 1720.0 L 818 1720" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 818 1734 L 837.0 1734.0 Q 840 1734 840.0 1737.0 L 840.0 1737.0 Q 840 1740 843.0 1740.0 L 846.0 1740.0 Q 852 1740 852.0 1746.0 L 852.0 1983.0 Q 852 1992 843.0 1992.0 L 835.0 1992.0 Q 834 1992 834.0 1993.0 L 834.0 1993.0 Q 834 1994 833.0 1994.0 L 818 1994" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 348 1015 L 369.5 1015.0 Q 372 1015 372.0 1017.5 L 372.0 1017.5 Q 372 1020 374.5 1020.0 L 471.0 1020.0 Q 480 1020 480.0 1011.0 L 480.0 321.0 Q 480 312 489.0 312.0 L 533.0 312.0 Q 540 312 540.0 305.0 L 540.0 305.0 Q 540 298 547.0 298.0 L 557 298" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 220 1381 L 220.0 1395.0 Q 220 1404 229.0 1404.0 L 435.0 1404.0 Q 444 1404 444.0 1395.0 L 444.0 333.0 Q 444 324 453.0 324.0 L 542.5 324.0 Q 545 324 545.0 321.5 L 545.0 321.5 Q 545 319 547.5 319.0 L 557 319" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 827 1030 L 843.0 1030.0 Q 852 1030 852.0 1021.0 L 852.0 1017.0 Q 852 1008 861.0 1008.0 L 999.0 1008.0 Q 1008 1008 1008.0 999.0 L 1008.0 776.0 Q 1008 767 1017.0 767.0 L 1034 767" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 818 2012 L 838.0 2012.0 Q 840 2012 840.0 2014.0 L 840.0 2014.0 Q 840 2016 842.0 2016.0 L 879.0 2016.0 Q 888 2016 888.0 2007.0 L 888.0 1233.0 Q 888 1224 879.0 1224.0 L 429.0 1224.0 Q 420 1224 420.0 1215.0 L 420.0 345.0 Q 420 336 429.0 336.0 L 543.5 336.0 Q 545 336 545.0 334.5 L 545.0 334.5 Q 545 333 546.5 333.0 L 557 333" fill="none" stroke="#3E4E59" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mk_0)"/>
+<path d="M 557 534 L 548.5 534.0 Q 540 534 540.0 525.5 L 540.0 357.0 Q 540 348 531.0 348.0 L 525.0 348.0 Q 516 348 516.0 339.0 L 516.0 297.0 Q 516 288 525.0 288.0 L 543.0 288.0 Q 545 288 545.0 286.0 L 545.0 286.0 Q 545 284 547.0 284.0 L 557 284" fill="none" stroke="#9C6E1E" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_5)"/>
+<path d="M 1310 1274 L 1331.0 1274.0 Q 1332 1274 1332.0 1273.0 L 1332.0 1273.0 Q 1332 1272 1333.0 1272.0 L 1359.0 1272.0 Q 1368 1272 1368.0 1281.0 L 1368.0 1491.0 Q 1368 1500 1359.0 1500.0 L 1339.0 1500.0 Q 1332 1500 1332.0 1507.0 L 1332.0 1507.0 Q 1332 1514 1325.0 1514.0 L 1310 1514" fill="none" stroke="#8C8477" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="3 4" opacity="0.6" marker-end="url(#mk_3)"/>
+<path d="M 348 1269 L 363.0 1269.0 Q 372 1269 372.0 1278.0 L 372.0 1443.0 Q 372 1452 381.0 1452.0 L 530.5 1452.0 Q 531 1452 531.0 1452.5 L 531.0 1452.5 Q 531 1453 531.5 1453.0 L 555 1453" fill="none" stroke="#8C8477" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="3 4" opacity="0.6" marker-end="url(#mk_3)"/>
+<path d="M 552 1991 L 537.0 1991.0 Q 528 1991 528.0 1982.0 L 528.0 1726.0 Q 528 1717 537.0 1717.0 L 552 1717" fill="none" stroke="#2A6274" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_4)"/>
+<path d="M 1310 782 L 1327.0 782.0 Q 1332 782 1332.0 787.0 L 1332.0 787.0 Q 1332 792 1337.0 792.0 L 1371.0 792.0 Q 1380 792 1380.0 783.0 L 1380.0 57.0 Q 1380 48 1371.0 48.0 L 417.0 48.0 Q 408 48 408.0 57.0 L 408.0 555.0 Q 408 564 417.0 564.0 L 532.5 564.0 Q 540 564 540.0 556.5 L 540.0 556.5 Q 540 549 547.5 549.0 L 557 549" fill="none" stroke="#9C6E1E" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_5)"/>
+<path d="M 1310 1000 L 1330.0 1000.0 Q 1332 1000 1332.0 998.0 L 1332.0 998.0 Q 1332 996 1334.0 996.0 L 1383.0 996.0 Q 1392 996 1392.0 987.0 L 1392.0 45.0 Q 1392 36 1383.0 36.0 L 405.0 36.0 Q 396 36 396.0 45.0 L 396.0 507.0 Q 396 516 405.0 516.0 L 542.5 516.0 Q 545 516 545.0 518.5 L 545.0 518.5 Q 545 521 547.5 521.0 L 557 521" fill="none" stroke="#2A6274" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mk_4)"/>
+<line x1="213" y1="1137.2292951726656" x2="213" y2="1137.2292951726656" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="852" y1="419" x2="864" y2="419" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="1344" y1="1146" x2="1356" y2="1146" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="864" y1="620.4" x2="864" y2="620.4" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="528" y1="1854" x2="516" y2="1854" stroke="#2A6274" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="540" y1="441" x2="528" y2="441" stroke="#9C6E1E" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<line x1="852" y1="1584" x2="852" y2="1584" stroke="#3E4E59" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.7"/>
+<rect x="209.2" y="1126.2" width="88" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="253.2" y="1141.2" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">raw impulse</text>
+<rect x="864" y="408" width="157" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="942.5" y="423.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">L2a: compose -&gt; inspect</text>
+<rect x="1356" y="1135" width="125" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1418.5" y="1150.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">practice + practice</text>
+<rect x="832" y="609.4" width="104" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="884" y="624.4" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">propose model</text>
+<rect x="1268" y="877" width="152" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1344" y="892.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">concept ready for proof</text>
+<rect x="375" y="1843" width="141" height="22" rx="6" fill="#F2F6F5" stroke="#2A6274" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="445.5" y="1858.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#2A6274">L8: test interpretation</text>
+<rect x="785.5" y="1855" width="133" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="852" y="1870.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">undecoded symbols</text>
+<rect x="362" y="430" width="166" height="22" rx="6" fill="#F2F6F5" stroke="#9C6E1E" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="445" y="445.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#9C6E1E">L2b: revise -&gt; re-compose</text>
+<rect x="826.5" y="1573" width="91" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="872" y="1588.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">images arise</text>
+<rect x="1320.5" y="1375" width="95" height="22" rx="6" fill="#FDFBF7" stroke="#8C8477" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1368" y="1390.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#8C8477">self &gt; images</text>
+<rect x="846.5" y="901" width="83" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="888" y="916.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">fix concept</text>
+<rect x="315" y="1395.3" width="114" height="22" rx="6" fill="#FDFBF7" stroke="#8C8477" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="372" y="1410.3" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#8C8477">sensory quieting</text>
+<rect x="947.5" y="876.5" width="121" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1008" y="891.5" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">name -&gt; utterance</text>
+<rect x="453.5" y="655" width="53" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="480" y="670.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">forms</text>
+<rect x="387.5" y="982.6" width="113" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="444" y="997.6" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">audited meaning</text>
+<rect x="339" y="769" width="162" height="22" rx="6" fill="#FDFBF7" stroke="#3E4E59" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="420" y="784.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#3E4E59">symbolic insight (tagged)</text>
+<rect x="806.5" y="37" width="175" height="22" rx="6" fill="#F2F6F5" stroke="#9C6E1E" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="894" y="52.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#9C6E1E">L3: expression exposes gap</text>
+<rect x="1037.5" y="25" width="211" height="22" rx="6" fill="#F2F6F5" stroke="#2A6274" stroke-opacity="0.5" stroke-width="1.1"/>
+<text x="1143" y="40.0" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11.5" fill="#2A6274">no middle term? inspect parts (L5)</text>
+<rect x="80" y="912" width="270" height="212" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="78" y="909" width="270" height="212" rx="10" fill="#FBF4E2" stroke="#9C6E1E" stroke-width="1.8"/>
+<rect x="81" y="920" width="4" height="190" rx="2" fill="#8A5F18"/>
+<rect x="100" y="922" width="104" height="19" rx="4" fill="#8A5F18"/>
+<text x="152" y="935.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="94" lengthAdjust="spacingAndGlyphs">WORKSHOP INPUT</text>
+<text x="100" y="964.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Stored Images (Khayal) &amp;</text>
+<text x="100" y="986.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Meanings</text>
+<text x="100" y="1012.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Particular, spatial, composite</text>
+<text x="100" y="1032.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">images;</text>
+<text x="100" y="1051.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">wahm deliverables; memory</text>
+<text x="100" y="1071.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">traces.</text>
+<line x1="100" y1="1085" x2="330" y2="1085" stroke="#D8D0C1" stroke-width="1"/>
+<text x="100" y="1101.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina; Ghazali</text>
+<rect x="80" y="1160" width="270" height="224" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="78" y="1157" width="270" height="224" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="81" y="1168" width="4" height="202" rx="2" fill="#2E4963"/>
+<rect x="100" y="1170" width="116" height="19" rx="4" fill="#2E4963"/>
+<text x="158" y="1183.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="106" lengthAdjust="spacingAndGlyphs">ESTIMATIVE GUARD</text>
+<text x="100" y="1212.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Wahm Filter (Do Not Trust</text>
+<text x="100" y="1234.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Raw)</text>
+<text x="100" y="1260.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Raw wahm can over-rate gain or</text>
+<text x="100" y="1280.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">fear;</text>
+<text x="100" y="1299.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">hand its output to intellect for</text>
+<text x="100" y="1319.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">audit.</text>
+<line x1="100" y1="1333" x2="330" y2="1333" stroke="#D8D0C1" stroke-width="1"/>
+<text x="100" y="1349.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina (wahm is particular, not</text>
+<text x="100" y="1364.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">proof)</text>
+<rect x="559" y="195" width="268" height="212" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="557" y="192" width="268" height="212" rx="10" fill="#FBF4E2" stroke="#9C6E1E" stroke-width="1.8"/>
+<rect x="560" y="203" width="4" height="190" rx="2" fill="#8A5F18"/>
+<rect x="579" y="205" width="74" height="19" rx="4" fill="#8A5F18"/>
+<text x="616" y="218.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="64" lengthAdjust="spacingAndGlyphs">SYNTHESIS</text>
+<text x="579" y="247.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Ta'lif (Compose /</text>
+<text x="579" y="269.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Synthesize)</text>
+<text x="579" y="295.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Joins remote images into a novel</text>
+<text x="579" y="315.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">whole</text>
+<text x="579" y="334.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">(blueprint, hypothesis, metaphor,</text>
+<text x="579" y="354.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">design).</text>
+<line x1="579" y1="368" x2="807" y2="368" stroke="#D8D0C1" stroke-width="1"/>
+<text x="579" y="384.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina: human mufakkira function</text>
+<rect x="559" y="443" width="268" height="188" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="557" y="440" width="268" height="188" rx="10" fill="#FBF4E2" stroke="#9C6E1E" stroke-width="1.8"/>
+<rect x="560" y="451" width="4" height="166" rx="2" fill="#8A5F18"/>
+<rect x="579" y="453" width="68" height="19" rx="4" fill="#8A5F18"/>
+<text x="613" y="466.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="58" lengthAdjust="spacingAndGlyphs">ANALYSIS</text>
+<text x="579" y="495.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Tafsil (Divide / Analyze)</text>
+<text x="579" y="521.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Separates joined parts to inspect</text>
+<text x="579" y="541.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">each;</text>
+<text x="579" y="560.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">checks structure, ratio and</text>
+<text x="579" y="580.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">function.</text>
+<line x1="579" y1="594" x2="807" y2="594" stroke="#D8D0C1" stroke-width="1"/>
+<text x="579" y="610.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina; Ikhwan</text>
+<rect x="554" y="667" width="278" height="232" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="552" y="664" width="278" height="232" rx="10" fill="#FBF4E2" stroke="#9C6E1E" stroke-width="1.8"/>
+<rect x="555" y="675" width="4" height="210" rx="2" fill="#8A5F18"/>
+<rect x="574" y="677" width="110" height="19" rx="4" fill="#8A5F18"/>
+<text x="629" y="690.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="100" lengthAdjust="spacingAndGlyphs">ANALOGY TOOLKIT</text>
+<text x="574" y="719.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Four Qur'anic Mathal</text>
+<text x="574" y="741.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Patterns</text>
+<text x="574" y="767.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Tree: roots-&gt;branches-&gt;fruit</text>
+<text x="574" y="787.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">(14:24);</text>
+<text x="574" y="806.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Foam vs benefit (13:17); Light</text>
+<text x="574" y="826.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">nested (24:35);</text>
+<text x="574" y="845.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">1 grain -&gt; 700 (2:261 ratio model).</text>
+<line x1="574" y1="859.5" x2="812" y2="859.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="574" y="876.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 14:24, 13:17, 24:35, 2:261</text>
+<rect x="557" y="935" width="272" height="224" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="555" y="932" width="272" height="224" rx="10" fill="#FBF4E2" stroke="#9C6E1E" stroke-width="1.8"/>
+<rect x="558" y="943" width="4" height="202" rx="2" fill="#8A5F18"/>
+<rect x="577" y="945" width="98" height="19" rx="4" fill="#8A5F18"/>
+<text x="626" y="958.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">SEMANTIC LINK</text>
+<text x="577" y="987.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Ism &lt;-&gt; Musamma</text>
+<text x="577" y="1009.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">(Naming)</text>
+<text x="577" y="1035.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Name is relational: no ism without</text>
+<text x="577" y="1055.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">a</text>
+<text x="577" y="1074.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">musamma. Links image to</text>
+<text x="577" y="1094.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">class/identity.</text>
+<line x1="577" y1="1108" x2="809" y2="1108" stroke="#D8D0C1" stroke-width="1"/>
+<text x="577" y="1124.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 2:31; Ibn Ashur ('al-ism la</text>
+<text x="577" y="1139.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">yakunu illa li-musamma')</text>
+<rect x="557" y="1360" width="260" height="192" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="555" y="1357" width="260" height="192" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="558" y="1368" width="4" height="170" rx="2" fill="#2E4963"/>
+<rect x="577" y="1370" width="86" height="19" rx="4" fill="#2E4963"/>
+<text x="620" y="1383.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="76" lengthAdjust="spacingAndGlyphs">DREAM STATE</text>
+<text x="577" y="1412.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Sleep Quiets External</text>
+<text x="577" y="1434.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Senses</text>
+<text x="577" y="1460.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Outer sensory input dims; inner</text>
+<text x="577" y="1480.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">khayal</text>
+<text x="577" y="1499.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">and wahm act with freer play.</text>
+<line x1="577" y1="1513.5" x2="797" y2="1513.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="577" y="1530.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina dream theory</text>
+<rect x="554" y="1588" width="266" height="264" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="552" y="1585" width="266" height="264" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="555" y="1596" width="4" height="242" rx="2" fill="#2E4963"/>
+<rect x="574" y="1598" width="98" height="19" rx="4" fill="#2E4963"/>
+<text x="623" y="1611.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="88" lengthAdjust="spacingAndGlyphs">SOURCE MIXING</text>
+<text x="574" y="1640.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Three Sources Mix in</text>
+<text x="574" y="1662.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Images</text>
+<text x="574" y="1688.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">1) Higher imaginal/intellective</text>
+<text x="574" y="1708.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">truth;</text>
+<text x="574" y="1727.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">2) Day-residue &amp; humoral</text>
+<text x="574" y="1747.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">imbalance;</text>
+<text x="574" y="1766.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">3) Satanic whisper / lower</text>
+<text x="574" y="1786.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">soul-fantasy.</text>
+<line x1="574" y1="1800" x2="800" y2="1800" stroke="#D8D0C1" stroke-width="1"/>
+<text x="574" y="1816.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina; Mulla Sadra (two</text>
+<text x="574" y="1831.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">imaginal worlds)</text>
+<rect x="554" y="1888" width="266" height="212" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="552" y="1885" width="266" height="212" rx="10" fill="#FBF4E2" stroke="#9C6E1E" stroke-width="1.8"/>
+<rect x="555" y="1896" width="4" height="190" rx="2" fill="#8A5F18"/>
+<rect x="574" y="1898" width="62" height="19" rx="4" fill="#8A5F18"/>
+<text x="605" y="1911.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="52" lengthAdjust="spacingAndGlyphs">DECODER</text>
+<text x="574" y="1940.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Ta'bir (Interpret Before</text>
+<text x="574" y="1962.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Believing)</text>
+<text x="574" y="1988.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Decodes symbols; checks</text>
+<text x="574" y="2008.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">bodily/moral</text>
+<text x="574" y="2027.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">state of dreamer; tests against</text>
+<text x="574" y="2047.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">reality.</text>
+<line x1="574" y1="2061" x2="800" y2="2061" stroke="#D8D0C1" stroke-width="1"/>
+<text x="574" y="2077.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 12:43 (ta'bir), 12:100; Ibn Sina</text>
+<rect x="1036" y="666" width="276" height="208" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1034" y="663" width="276" height="208" rx="10" fill="#FBF4E2" stroke="#9C6E1E" stroke-width="1.8"/>
+<rect x="1037" y="674" width="4" height="186" rx="2" fill="#8A5F18"/>
+<rect x="1056" y="676" width="80" height="19" rx="4" fill="#8A5F18"/>
+<text x="1096" y="689.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="70" lengthAdjust="spacingAndGlyphs">EXPRESSION</text>
+<text x="1056" y="718.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Bayan (i'rab 'amma fi</text>
+<text x="1056" y="740.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">al-damir)</text>
+<text x="1056" y="766.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Brings inner maqasid into signs:</text>
+<text x="1056" y="786.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">speech</text>
+<text x="1056" y="805.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">(nutq), writing, gesture &amp; glance.</text>
+<line x1="1056" y1="819.5" x2="1292" y2="819.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1056" y="836.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Q 55:4, 3:138, 75:19; Ibn Ashur,</text>
+<text x="1056" y="851.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Kathir</text>
+<rect x="1036" y="910" width="276" height="212" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1034" y="907" width="276" height="212" rx="10" fill="#FDFBF7" stroke="#2E4963" stroke-width="1.8"/>
+<rect x="1037" y="918" width="4" height="190" rx="2" fill="#2E4963"/>
+<rect x="1056" y="920" width="116" height="19" rx="4" fill="#2E4963"/>
+<text x="1114" y="933.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="106" lengthAdjust="spacingAndGlyphs">REASONING ENGINE</text>
+<text x="1056" y="962.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Middle-Term Hunt (Hadd</text>
+<text x="1056" y="984.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Awsat)</text>
+<text x="1056" y="1010.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Finds link connecting subject to</text>
+<text x="1056" y="1030.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">predicate.</text>
+<text x="1056" y="1049.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Acumen (dhaka'/hads) = hits it</text>
+<text x="1056" y="1069.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">faster.</text>
+<line x1="1056" y1="1083" x2="1292" y2="1083" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1056" y="1099.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina (Shifa; Isharat); SEP</text>
+<rect x="1036" y="1158" width="276" height="204" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1034" y="1155" width="276" height="204" rx="10" fill="#F5ECE4" stroke="#8A4B32" stroke-width="1.8"/>
+<rect x="1037" y="1166" width="4" height="182" rx="2" fill="#8A4B32"/>
+<rect x="1056" y="1168" width="164" height="19" rx="4" fill="#8A4B32"/>
+<text x="1138" y="1181.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="154" lengthAdjust="spacingAndGlyphs">NON-DISCURSIVE INTELLECT</text>
+<text x="1056" y="1210.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Mushahada-e Ma'qulat</text>
+<text x="1056" y="1236.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">After long syllogistic practice:</text>
+<text x="1056" y="1256.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">direct</text>
+<text x="1056" y="1275.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">intimacy with truth WITHOUT</text>
+<text x="1056" y="1295.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">losing structure.</text>
+<line x1="1056" y1="1309" x2="1292" y2="1309" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1056" y="1325.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina (SEP: 'middle</text>
+<text x="1056" y="1340.5" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">term...present'); Iqbal</text>
+<rect x="1036" y="1398" width="276" height="232" rx="10" fill="#1F2421" opacity="0.05"/>
+<rect x="1034" y="1395" width="276" height="232" rx="10" fill="#F5ECE4" stroke="#8A4B32" stroke-width="1.8"/>
+<rect x="1037" y="1406" width="4" height="210" rx="2" fill="#8A4B32"/>
+<rect x="1056" y="1408" width="134" height="19" rx="4" fill="#8A4B32"/>
+<text x="1123" y="1421.2" text-anchor="middle" font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#FDFBF7" textLength="124" lengthAdjust="spacingAndGlyphs">BOUNDARY EXPERIMENT</text>
+<text x="1056" y="1450.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">Flying Man Proof</text>
+<text x="1056" y="1472.5" font-family="Fraunces" font-weight="600" font-size="17" fill="#1F2421">(Imagination Used Right)</text>
+<text x="1056" y="1498.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Imagine body, limbs, sight &amp;</text>
+<text x="1056" y="1518.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">sensation</text>
+<text x="1056" y="1537.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">stripped away: 'I am' awareness</text>
+<text x="1056" y="1557.0" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">remains.</text>
+<text x="1056" y="1576.5" font-family="Inter" font-weight="400" font-size="13.8" fill="#3A3D38">Proves self != khayal image.</text>
+<line x1="1056" y1="1590.5" x2="1292" y2="1590.5" stroke="#D8D0C1" stroke-width="1"/>
+<text x="1056" y="1607.0" font-family="JetBrains Mono" font-weight="400" font-size="10.8" fill="#6A5A48">Ibn Sina, Shifa: al-Nafs I.1</text>
+</g>
+<line x1="44" y1="4075" x2="2479" y2="4075" stroke="#D6CEBE" stroke-width="1"/>
+<text x="46" y="4097" font-family="JetBrains Mono" font-size="12" fill="#6B5D4F">Qur'anic Creativity-Imagination-Reasoning Workflow Pack | Author's model. Verse tags mark the author's application, not tafsir. Check a source before quoting it — see guide §0.1</text>
+<text x="2477" y="4097" text-anchor="end" font-family="Fraunces" font-weight="600" font-size="15" fill="#B5412B">Poster 2 of 4</text>
+</svg>

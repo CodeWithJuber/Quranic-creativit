@@ -17,7 +17,7 @@ The optional [checker](../scripts/check.py) is a local Python 3 helper. It reads
 | F3 fails | Revisit the symbol via L8 and withhold literal use |
 | A gate is open or the review is incomplete | Hold pending clarification |
 | Faulty design, inference or consistency | Revise through L2, L5 or L6 respectively |
-| A demonstration is supported within scope | Give the bounded result and proof type, O1 |
+| A proof others can check is supported within scope | Give the bounded result and proof type, O1. Inner certainty goes to O6 |
 | A plausible hypothesis is ready to test | Give the hypothesis and a reversible test, O2 and L9 |
 | Draft or parable | Deliver creative work, O3. A parable is D_T |
 | Proposed practice | Present for appropriate review, O4 |
@@ -40,7 +40,8 @@ The [sample](../examples/library.json) keeps the return box as a draft, withhold
 |---|---|
 | id | Unique short label. Avoid personal data |
 | kind, support | claim with demonstrated, hypothesis, unverified or refuted. Report uses lowercase report with demonstrated, unverified or refuted. Other pairs are artifact with draft, parable with symbolic, practice with proposal, reflection with personal |
-| basis | Brief description of the actual evidence, limitation or creative intent. Include scope when the support is demonstrated |
+| basis | The actual evidence, limitation or creative intent in at least four words. Include scope when the support is demonstrated |
+| proof | Only when the support is demonstrated, and then required: deduction, measurement, observation, record or quotation. A quotation proves only what the text says |
 | review | clear, unknown, inference, conflict or design. Use design only for a draft, parable or practice |
 | gates | An object with F1, F2, F3, F4 each set to pass, fail or open. Mark unknown or unreached gates open. A pass requires a specific reason in the review |
 | passes | Ordered list of signals for this one item. Use repeat for an unchanged pass, evidence for a materially new observation, structure for a new argument or design, and perspective for independent input. Use an empty list when there is no history |
