@@ -1,0 +1,24 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Manifests, skills, links and derived files
+        run: python3 -B scripts/validate.py
+      - name: Furqan routing checker tests
+        run: python3 -B skills/furqan-review/scripts/test_check.py
+      - name: Agent Skills reference validator
+        run: |
+          for skill in skills/*/; do
+            pipx run --spec skills-ref agentskills validate "$skill"
+          done

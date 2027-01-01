@@ -1,0 +1,27 @@
+{
+  "name": "codewithjuber",
+  "owner": {
+    "name": "Zubair Shaikh"
+  },
+  "metadata": {
+    "description": "Quranic Creativity skills for AI agents"
+  },
+  "plugins": [
+    {
+      "name": "quranic-creativity",
+      "source": "./",
+      "description": "Apply the Quranic Creativity poster pack to research, invention, storytelling and reflection. Check claims and creative work separately, then review both for integrity, meaning and benefit.",
+      "version": "1.0.0",
+      "category": "Creativity",
+      "keywords": [
+        "quranic-creativity",
+        "furqan",
+        "tafakkur",
+        "creative-writing",
+        "evidence",
+        "design",
+        "reflection"
+      ]
+    }
+  ]
+}
