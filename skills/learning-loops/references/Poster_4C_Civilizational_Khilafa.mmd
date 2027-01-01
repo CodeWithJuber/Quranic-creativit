@@ -1,0 +1,64 @@
+flowchart LR
+  %% Panel C - Civilizational Khilafa Loop (Generation N to Inheritance to Generation N+1)
+  subgraph SG_CV_SRC["FIXED SOURCE & BOUNDARY"]
+    CS1(["[SOURCE CONSTANT] Wahy & Fitra Seed<br/>Revelation given from outside history; Adam taught Ism (2:31) to start human 'ilm."])
+    CS2(["[BOUNDARY LAW] Finality of Prophethood<br/>No new legislative prophet after Prophet Muhammad; loop runs on ijtihad."])
+  end
+  subgraph SG_CV_GEN["GENERATION N"]
+    CG1["[LIVING CYCLE N] Generation N Runs S0-S8<br/>Community applies tafakkur, tajriba, tadabbur & craft to ITS specific world."]
+    CG2(["[IQBAL CONDITION] Inner Initiative Condition<br/>Change in self precedes change outside; God co-works when man takes initiative."])
+  end
+  subgraph SG_CV_SED["CULTURAL SEDIMENTATION"]
+    CSED["[HERITAGE STOCK] What Sediments into Heritage<br/>Texts & tafsir; sciences; crafts (san'a); laws (sann al-nizam); moral habits & adab."]
+  end
+  subgraph SG_CV_FORK["INHERITANCE FORK (Generation N+1)"]
+    INH{{"[FORK GATE] Inheritance Gate (N+1)<br/>Next generation receives heritage PLUS new conditions and unsolved problems."}}
+  end
+  subgraph SG_CV_TR["THREE TRAJECTORIES"]
+    T_A["[FORK A - IMITATION] Path A: Dead Taqlid<br/>Inherits outer lafz without inner ma'na; blocks tajriba & nazar on ancestors' forms."]
+    T_B["[FORK B - CUT-OFF] Path B: Rootless Self-Creation<br/>Cuts off Wahy & fitra; claims human species is self-created (52:35 delusion)."]
+    T_C["[FORK C - CREATIVE] Path C: Guided Ijtihad & Tajdid<br/>Anchored in Wahy & maqasid, free from unexamined custom; solves new problems."]
+    R_A["[L11A STAGNATION] Trajectory A: Stagnation Loop<br/>Form survives, spirit thins; society cycles inside old answers to dead questions."]
+    R_B["[BREAKDOWN CYCLE] Trajectory B: Fasad & Crisis<br/>Creative power without hidaya breeds injustice; breakdown triggers wake-up crisis."]
+    R_C(["[L11 CREATIVE GROWTH] Trajectory C: Progressive Creation<br/>New beneficial creations accumulate; enriches heritage for Generation N+2."])
+  end
+  class CS1 sacred
+  class CS2 sacred
+  class CG1 proc
+  class CG2 wit
+  class CSED proc
+  class INH gate
+  class T_A warn
+  class T_B warn
+  class T_C heal
+  class R_A warn
+  class R_B warn
+  class R_C wit
+  subgraph SG_OUTER["GLOBAL OUTER FEEDBACK LOOPS (L9, L10A, L10B, L11)"]
+  end
+  C_L10B -.->|"Tawba escape to L10A"| C_L10A
+  CS1 -->|"revealed standard"| CG1
+  CS2 -->|"no new wahy boundary"| CG1
+  CG1 -->|"inner reform"| CG2
+  CG2 -->|"leaves trace in world"| CSED
+  CSED -->|"inherited stock"| INH
+  INH -->|"path A"| T_A
+  INH -->|"path B"| T_B
+  INH -->|"path C"| T_C
+  T_A --> R_A
+  T_B --> R_B
+  T_C --> R_C
+  R_A -.->|"L11A: repeats shell without new 'ilm"| CSED
+  R_C -.->|"L11: enriches heritage for N+2"| CSED
+  R_B -.->|"crisis to return to Wahy & Tawba (L0)"| CS1
+  R_A -.->|"stagnation crisis to new inquiry"| CG1
+  classDef sacred fill:#F6ECD4,stroke:#8C6219,stroke-width:2px,color:#1F2421;
+  classDef input fill:#FDFBF7,stroke:#4A554E,stroke-width:2px,color:#1F2421;
+  classDef proc fill:#FDFBF7,stroke:#2E4963,stroke-width:1.8px,color:#1F2421;
+  classDef cre fill:#FBF4E2,stroke:#9C6E1E,stroke-width:1.8px,color:#1F2421;
+  classDef gate fill:#EEF3F8,stroke:#2E4963,stroke-width:2px,color:#1F2421;
+  classDef heal fill:#EAF2EC,stroke:#355F4B,stroke-width:1.8px,color:#1F2421;
+  classDef warn fill:#FAEAE5,stroke:#B5412B,stroke-width:2px,color:#1F2421;
+  classDef wit fill:#F5ECE4,stroke:#8A4B32,stroke-width:2px,color:#1F2421;
+  classDef state fill:#F2EFE8,stroke:#5A554A,stroke-width:1.5px,color:#1F2421;
+  classDef bus fill:#FDFBF7,stroke:#2A6274,stroke-width:2px,stroke-dasharray:5 3,color:#1F2421;

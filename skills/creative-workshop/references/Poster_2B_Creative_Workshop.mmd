@@ -1,0 +1,67 @@
+flowchart LR
+  %% Panel B - Creative Workshop, Dream Decoding & Bayan Engine
+  subgraph SG_W_IMG["IMAGERY & ESTIMATION INPUT"]
+    K_IN["[WORKSHOP INPUT] Stored Images (Khayal) & Meanings<br/>Particular, spatial, composite images; wahm deliverables; memory traces."]
+    WAH["[ESTIMATIVE GUARD] Wahm Filter (Do Not Trust Raw)<br/>Raw wahm can over-rate gain or fear; hand its output to intellect for audit."]
+  end
+  subgraph SG_W_LAB["CREATIVE MICRO-WORKSHOP"]
+    T_AL["[SYNTHESIS] Ta'lif (Compose / Synthesize)<br/>Joins remote images into a novel whole (blueprint, hypothesis, metaphor, design)."]
+    T_FS["[ANALYSIS] Tafsil (Divide / Analyze)<br/>Separates joined parts to inspect each; checks structure, ratio and function."]
+    M_4["[ANALOGY TOOLKIT] Four Qur'anic Mathal Patterns<br/>Tree: rootstobranchestofruit (14:24); Foam vs benefit (13:17); Light nested (24:35);"]
+    N_M["[SEMANTIC LINK] Ism and Musamma (Naming)<br/>Name is relational: no ism without a musamma. Links image to class/identity."]
+  end
+  subgraph SG_W_DRM["DREAM / ILHAM PARALLEL LANE"]
+    D_SLP["[DREAM STATE] Sleep Quiets External Senses<br/>Outer sensory input dims; inner khayal and wahm act with freer play."]
+    D_3["[SOURCE MIXING] Three Sources Mix in Images<br/>1) Higher imaginal/intellective truth; 2) Day-residue & humoral imbalance;"]
+    D_TB["[DECODER] Ta'bir (Interpret Before Believing)<br/>Decodes symbols; checks bodily/moral state of dreamer; tests against reality."]
+  end
+  subgraph SG_W_EXP["EXPRESSION & ABSTRACTION"]
+    B_EX["[EXPRESSION] Bayan (i'rab 'amma fi al-damir)<br/>Brings inner maqasid into signs: speech (nutq), writing, gesture & glance."]
+    B_MID["[REASONING ENGINE] Middle-Term Hunt (Hadd Awsat)<br/>Finds link connecting subject to predicate. Acumen (dhaka'/hads) = hits it faster."]
+    B_MS(["[NON-DISCURSIVE INTELLECT] Mushahada-e Ma'qulat<br/>After long syllogistic practice: direct intimacy with truth WITHOUT losing structure."])
+    B_FM(["[BOUNDARY EXPERIMENT] Flying Man Proof (Imagination Used Right)<br/>Imagine body, limbs, sight & sensation stripped away: 'I am' awareness remains."])
+  end
+  class K_IN cre
+  class WAH proc
+  class T_AL cre
+  class T_FS cre
+  class M_4 cre
+  class N_M cre
+  class D_SLP proc
+  class D_3 proc
+  class D_TB cre
+  class B_EX cre
+  class B_MID proc
+  class B_MS wit
+  class B_FM wit
+  subgraph SG_OUTER["GLOBAL OUTER FEEDBACK LOOPS (L9, L10A, L10B, L11)"]
+  end
+  C_L10B -.->|"Tawba escape to L10A"| C_L10A
+  K_IN -->|"raw impulse"| WAH
+  K_IN -->|"forms"| T_AL
+  WAH -->|"audited meaning"| T_AL
+  T_AL -->|"L2a: compose to inspect"| T_FS
+  T_FS -.->|"L2b: revise to re-compose"| T_AL
+  T_FS -->|"propose model"| M_4
+  M_4 -->|"fix concept"| N_M
+  N_M -->|"name to utterance"| B_EX
+  B_EX -.->|"L3: expression exposes gap"| T_FS
+  B_EX -->|"concept ready for proof"| B_MID
+  B_MID -->|"practice + practice"| B_MS
+  B_MS -->|"self  images"| B_FM
+  B_MID -.->|"no middle term? inspect parts (L5)"| T_FS
+  WAH -->|"sensory quieting"| D_SLP
+  D_SLP -->|"images arise"| D_3
+  D_3 -->|"undecoded symbols"| D_TB
+  D_TB -.->|"L8: test interpretation"| D_3
+  D_TB -->|"symbolic insight (tagged)"| T_AL
+  classDef sacred fill:#F6ECD4,stroke:#8C6219,stroke-width:2px,color:#1F2421;
+  classDef input fill:#FDFBF7,stroke:#4A554E,stroke-width:2px,color:#1F2421;
+  classDef proc fill:#FDFBF7,stroke:#2E4963,stroke-width:1.8px,color:#1F2421;
+  classDef cre fill:#FBF4E2,stroke:#9C6E1E,stroke-width:1.8px,color:#1F2421;
+  classDef gate fill:#EEF3F8,stroke:#2E4963,stroke-width:2px,color:#1F2421;
+  classDef heal fill:#EAF2EC,stroke:#355F4B,stroke-width:1.8px,color:#1F2421;
+  classDef warn fill:#FAEAE5,stroke:#B5412B,stroke-width:2px,color:#1F2421;
+  classDef wit fill:#F5ECE4,stroke:#8A4B32,stroke-width:2px,color:#1F2421;
+  classDef state fill:#F2EFE8,stroke:#5A554A,stroke-width:1.5px,color:#1F2421;
+  classDef bus fill:#FDFBF7,stroke:#2A6274,stroke-width:2px,stroke-dasharray:5 3,color:#1F2421;

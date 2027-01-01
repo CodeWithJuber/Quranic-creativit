@@ -1,0 +1,62 @@
+flowchart LR
+  %% Panel A - Moral-Soul Trajectory Loops: Ammara to Lawwama to Mutma'inna vs Ran Spiral
+  subgraph SG_NA_S["STARTING CONDITION"]
+    NA0["[BASELINE NAFS] Nafs Ammara (Commanding Soul)<br/>Pulls toward appetite & self-will; senses raw impulse; not yet governed."]
+  end
+  subgraph SG_NA_C["MORAL CROSSROADS"]
+    NC0{{"[CROSSROADS GATE] Gate: Tazkiya or Hawa?<br/>Every inner image & desire asks: purify and examine it, or obey it?"}}
+  end
+  subgraph SG_NA_UP["UPWARD PATH (Virtuous Spiral L10A)"]
+    UP1["[ASCENT STEP 1] Mujahada, Dhikr & 'Ilm<br/>Disciplines inner attention; remembers Allah; seeks knowledge (rabbi zidni ilma)."]
+    UP2["[ASCENT STEP 2] Nafs Lawwama (Self-Reproach)<br/>Conscience blames self for lapse to raises doubt about one's own motives."]
+    UP3["[ASCENT STEP 3] Muhasaba & Corrective Deed<br/>Ghazali's self-audit: converts guilt into concrete reform of habit and act."]
+    UP4(["[ASCENT SUMMIT] Nafs Mutma'inna (Tranquil Soul)<br/>Heart settled in God (itminan); sadr expands; wisdom (hikma) opens."])
+  end
+  subgraph SG_NA_DN["DOWNWARD PATH (Vicious Spiral L10B)"]
+    DN1["[DESCENT STEP 1] Obey Hawa & Tazyin<br/>Lets Satan/ego adorn evil; self- image becomes more important than truth."]
+    DN2["[DESCENT STEP 2] Sin or Deliberate Distortion<br/>Acts on polished falsehood or distorts text after understanding it."]
+    DN3["[DESCENT STEP 3] Ran & Locks Accumulate<br/>Sins leave residue (ran) over qalb; hardness turns into locks (aqfal)."]
+    DN4["[DESCENT TRAP] Closed Against Naseeha<br/>Sees evil as good; refuses both advice (nasih) and messenger (risala)."]
+  end
+  subgraph SG_NA_ES["ESCAPE HATCH (Tawba / Dhikr)"]
+    ES1["[ESCAPE HATCH] Tawba, Dhikr & Mercy Remembrance<br/>Divine mercy invitation interrupts despair and denial; breaks identification with sin"]
+  end
+  class NA0 state
+  class NC0 gate
+  class UP1 heal
+  class UP2 heal
+  class UP3 heal
+  class UP4 wit
+  class DN1 warn
+  class DN2 warn
+  class DN3 warn
+  class DN4 warn
+  class ES1 heal
+  subgraph SG_OUTER["GLOBAL OUTER FEEDBACK LOOPS (L9, L10A, L10B, L11)"]
+  end
+  C_L10B -.->|"Tawba escape to L10A"| C_L10A
+  NA0 -->|"impulse presented"| NC0
+  NC0 -->|"choose tazkiya"| UP1
+  UP1 -->|"purified gaze"| UP2
+  UP2 -->|"L7: conscience triggers audit"| UP3
+  UP3 -->|"reformed habit"| UP4
+  UP4 -.->|"L10A: deeper mirror to clearer dhikr"| UP1
+  UP4 -.->|"L10A: transforms baseline self"| NA0
+  NC0 -->|"choose hawa"| DN1
+  DN1 -->|"impulse to deed"| DN2
+  DN2 -->|"deed to residue"| DN3
+  DN3 -->|"rust to blindness"| DN4
+  DN4 -.->|"L10B: self-sealing delusion"| DN1
+  DN4 -.->|"L10B: degrades next choice (G0)"| NC0
+  DN3 -.->|"sincere remorse / wake-up call"| ES1
+  ES1 -->|"re-enters L10A virtuous loop"| UP1
+  classDef sacred fill:#F6ECD4,stroke:#8C6219,stroke-width:2px,color:#1F2421;
+  classDef input fill:#FDFBF7,stroke:#4A554E,stroke-width:2px,color:#1F2421;
+  classDef proc fill:#FDFBF7,stroke:#2E4963,stroke-width:1.8px,color:#1F2421;
+  classDef cre fill:#FBF4E2,stroke:#9C6E1E,stroke-width:1.8px,color:#1F2421;
+  classDef gate fill:#EEF3F8,stroke:#2E4963,stroke-width:2px,color:#1F2421;
+  classDef heal fill:#EAF2EC,stroke:#355F4B,stroke-width:1.8px,color:#1F2421;
+  classDef warn fill:#FAEAE5,stroke:#B5412B,stroke-width:2px,color:#1F2421;
+  classDef wit fill:#F5ECE4,stroke:#8A4B32,stroke-width:2px,color:#1F2421;
+  classDef state fill:#F2EFE8,stroke:#5A554A,stroke-width:1.5px,color:#1F2421;
+  classDef bus fill:#FDFBF7,stroke:#2A6274,stroke-width:2px,stroke-dasharray:5 3,color:#1F2421;

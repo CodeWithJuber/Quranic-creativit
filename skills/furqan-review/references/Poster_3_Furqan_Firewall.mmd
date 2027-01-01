@@ -1,0 +1,110 @@
+flowchart LR
+  %% FURQAN FIREWALL: FAILURE MODES, PATHOLOGIES & LOOP-HALTING RULES
+  subgraph SG_Q_IN["ANY CANDIDATE INPUT / OUTPUT"]
+    CAND(["[ENTRY NODE] Candidate Claim, Model or Image<br/>Sources: argument, dream, ilham, khabar (news), parable, poem, or self-narrative."])
+  end
+  subgraph SG_Q_F1["GATE 1: SOURCE & WAHY BOUNDARY"]
+    Q_SRC{{"[CLASSIFIER] Classify Source Type First<br/>A) Khabar / report from others? B) Discursive argument / proof?"}}
+    Q_KH{{"[REPORT CHECK] A) Khabar Gate (49:6 Tabyin)<br/>Verified clearly (fa-tabyyanu)? If not: hold in Tawaqquf; do not spread."}}
+    Q_TB["[DECODE BEFORE JUDGE] C) Symbol Gate (Ta'bir First)<br/>Never act on raw dream/symbol literally; decode ta'wil + arbitration (37:107 fidya)."]
+    Q_WAH{{"[GATE - NO BYPASS] Wahy Boundary (Hard Non-Negotiable)<br/>Does it contradict Qur'an's explicit rule or claim new legislative wahy after Prophet"}}
+  end
+  subgraph SG_Q_F2["GATE 2: PREMISES, FORm & WAHM"]
+    Q_FORM{{"[LOGIC SCALE] Mantiq Form & Equivocation Check<br/>Do terms keep same ma'na in all steps? Does conclusion really follow premises?"}}
+    Q_PREM{{"[PREMISE AUDIT] Premise Grade Check ('Ilm vs Zann)<br/>Are premises proven (ilm) or only conjectured (zann)? What role did wahm play?"}}
+    Q_WB["[TRANSLATION HAZARD] Wahm Terminology Trap<br/>In Ibn Sina: wahm = natural sense faculty. In Fakhr al-Razi / Kalam: wahm = illusion."]
+  end
+  subgraph SG_Q_F3["GATE 3: MOTIVE & TAZYIN DETECTOR"]
+    P_FK["[PATHOLOGY 1] P1 - Fakkara (Scheming Mind)<br/>Form II 'fakkara wa-qaddara' (74:18): deliberate manipulation, not tafakkur."]
+    P_TZ["[PATHOLOGY 2] P2 - Tazyin (Beautified Evil)<br/>Satan's vow (15:39): adorn evil till it looks good (35:8); then advice is rejected."]
+    P_TR["[PATHOLOGY 3] P3 - Tahrif After Knowing / Taqlid<br/>Distort truth AFTER understanding (2:75) OR copy forefathers blindly (2:170)."]
+    P_WS["[PATHOLOGY 4] P4 - Waswas & Lower Images<br/>Intrusive whisper in breasts (114:4-5); soul-generated fantasy (lower imaginal)."]
+    G_MOT{{"[GATE - FRUIT CHECK] Master Motive & Tazkiya Gate<br/>Clean from P1-P4 and aligned with tazkiya (91:8-9) and benefit (13:17)?"}}
+    LIM(["[ONTOLOGICAL CEILING] Limits of Imagination (Tanzih)<br/>God is NOT a spatial form in khayal; some realities exceed all imagination (32:17);"])
+  end
+  subgraph SG_Q_F4["GATE 4: TAFakkur vs WASWAS LOOP TEST"]
+    REC1["[RECOVERY LANE A] Recovery R1: Break Isolation<br/>Tazyin blocks advice to deliberately seek shura, ahl al-'ilm and honest critics."]
+    REC2["[RECOVERY LANE B (L0/L7)] Recovery R2: Tazkiya & Mirror Polish<br/>Dhikr, tawba, muhasaba (self-audit); clean mirror before re-entering Stage 0."]
+    RUM{{"[LOOP HALTING RULE] Anti-Rumination Detector<br/>Is this Tafakkur loop (converging: new data / structure each turn) OR Waswas loop"}}
+    HALT["[HALT SIGNAL - EXIT LOOP] Forced Loop Exit (Halting Rule)<br/>If loop repeats 3+ turns with NO new evidence: STOP thinking to Tawaqquf,"]
+    REJ_OUT["[FIREWALL SINK] Route to O5 (Rejected/Quarantined)<br/>Send false or harmful output to O5; barred from entering Action (Stage 8)."]
+  end
+  subgraph SG_Q_OUT["EPISTEMIC DISPOSITIONS (Where a Claim Lands)"]
+    D_Q(["[CERTAINTY TAG] Disposition 1: Qat'i / Yaqin<br/>Valid burhan from certain premises OR witnessed yaqin (2:260). Label proof type."])
+    D_Z["[HYPOTHESIS TAG] Disposition 2: Zann (Probable)<br/>Preponderant working model, not proof. Must go to small-scale Tajriba test (L9)."]
+    D_T["[SYMBOLIC TAG] Disposition 3: Takhyil / 'Ibra<br/>Valid as parable, symbol or moral lesson (12:111, 29:43) -- NOT literal physics."]
+    D_M["[REJECT / SUSPEND TAG] Disposition 4: Mardud / Tawaqquf<br/>Mardud = rejected (O5). Tawaqquf = hold judgment pending evidence (loop L4 open)."]
+  end
+  class CAND input
+  class Q_SRC gate
+  class Q_KH gate
+  class Q_TB cre
+  class Q_WAH gate
+  class Q_FORM gate
+  class Q_PREM gate
+  class Q_WB state
+  class P_FK warn
+  class P_TZ warn
+  class P_TR warn
+  class P_WS warn
+  class G_MOT gate
+  class LIM sacred
+  class REC1 heal
+  class REC2 heal
+  class RUM gate
+  class HALT heal
+  class REJ_OUT warn
+  class D_Q wit
+  class D_Z proc
+  class D_T cre
+  class D_M state
+  subgraph SG_OUTER["GLOBAL OUTER FEEDBACK LOOPS (L9, L10A, L10B, L11)"]
+  end
+  C_L10B -.->|"Tawba escape to L10A"| C_L10A
+  CAND --> Q_SRC
+  Q_SRC -->|"A: report"| Q_KH
+  Q_SRC -->|"B: argument"| Q_WAH
+  Q_SRC -->|"C: dream/ilham"| Q_TB
+  Q_KH -->|"verified"| Q_WAH
+  Q_KH -->|"unverified to hold + seek proof"| REC2
+  Q_TB -->|"decoded as symbol"| Q_WAH
+  Q_TB -.->|"L8: refine ta'bir"| Q_TB
+  Q_WAH -->|"PASS: consistent with Wahy"| Q_FORM
+  Q_WAH -->|"NO: wahy contradiction"| REJ_OUT
+  Q_FORM -->|"PASS form"| Q_PREM
+  Q_FORM -->|"NO: invalid form (L5 loop)"| REC1
+  Q_PREM -->|"PASS premises (tag zann if zann)"| G_MOT
+  Q_PREM -->|"audit wahm / zann"| Q_WB
+  Q_WB -->|"premises only zann to L4 Tajriba"| REC1
+  G_MOT -->|"check P1"| P_FK
+  G_MOT -->|"check P2"| P_TZ
+  G_MOT -->|"check P3"| P_TR
+  G_MOT -->|"check P4"| P_WS
+  P_FK -->|"P1 triggered to reject/rework"| LIM
+  P_TZ -->|"P2 triggered to rework motive"| LIM
+  P_TR -->|"P3 triggered to de-bias"| LIM
+  P_WS -->|"P4 triggered to quarantine"| LIM
+  G_MOT -->|"PASS: clean & tazkiya-aligned"| LIM
+  P_FK -.->|"L7 recovery"| REC2
+  P_TZ -.->|"L7: break echo-chamber"| REC1
+  P_TR -.->|"L7: muhasaba"| REC2
+  P_WS -->|"waswas to O5 quarantine"| REJ_OUT
+  LIM --> RUM
+  REC1 --> RUM
+  REC2 --> RUM
+  RUM -->|"WASWAS LOOP (no new data)"| HALT
+  HALT -->|"land in Tawaqquf / Mardud"| D_M
+  RUM -->|"Qat'i proven"| D_Q
+  RUM -->|"Zann working model"| D_Z
+  RUM -->|"Symbolic / parable"| D_T
+  RUM -->|"Mardud / suspend"| D_M
+  classDef sacred fill:#F6ECD4,stroke:#8C6219,stroke-width:2px,color:#1F2421;
+  classDef input fill:#FDFBF7,stroke:#4A554E,stroke-width:2px,color:#1F2421;
+  classDef proc fill:#FDFBF7,stroke:#2E4963,stroke-width:1.8px,color:#1F2421;
+  classDef cre fill:#FBF4E2,stroke:#9C6E1E,stroke-width:1.8px,color:#1F2421;
+  classDef gate fill:#EEF3F8,stroke:#2E4963,stroke-width:2px,color:#1F2421;
+  classDef heal fill:#EAF2EC,stroke:#355F4B,stroke-width:1.8px,color:#1F2421;
+  classDef warn fill:#FAEAE5,stroke:#B5412B,stroke-width:2px,color:#1F2421;
+  classDef wit fill:#F5ECE4,stroke:#8A4B32,stroke-width:2px,color:#1F2421;
+  classDef state fill:#F2EFE8,stroke:#5A554A,stroke-width:1.5px,color:#1F2421;
+  classDef bus fill:#FDFBF7,stroke:#2A6274,stroke-width:2px,stroke-dasharray:5 3,color:#1F2421;

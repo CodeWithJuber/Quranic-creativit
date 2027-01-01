@@ -1,0 +1,76 @@
+flowchart LR
+  %% Panel A - Five Internal Senses (and Their Critics) + Stages of Intellect
+  subgraph SG_G_EXT["BAHARI INPUT (5 Senses)"]
+    E_S(["[INPUT - SENSES] 5 External Senses<br/>Hearing (sam'), sight (basar), touch, taste, smell; raw perceptual stream."])
+  end
+  subgraph SG_G_INT5["FIVE INTERNAL SENSES"]
+    I_C["[ANTERIOR BRAIN] 1. Hiss Mushtarak (Common Sense)<br/>Unites color, sound & shape into one perceived thing (shared sense)."]
+    I_K["[IMAGE STORAGE] 2. Khayal / Musawwira (Imaging)<br/>Stores forms of absent objects; retentive imagination ('psychic possession')."]
+    I_W["[WAHM WARNING: != Kalam 'illusion'] 3. Wahm (Estimative Faculty)<br/>Picks non-sensory meanings: wolf's enmity, benefit/harm. Can misjudge!"]
+    I_M["[COGITATIVE SEAT] 4. Mufakkira / Mutakhayyila<br/>Animals: instinctive image-combining. Humans: deliberate compose & divide."]
+    I_H["[POSTERIOR BRAIN] 5. Hafiza & Tadhakkur (Memory)<br/>Hifz stores meanings; tadhakkur recalls forgotten images (Ghazali separates both)."]
+  end
+  subgraph SG_G_COMP["THREE MODELS COMPARED"]
+    M_K["[CONSENSUS POINT 1] KHAYAL (All Three Agree)<br/>Ibn Sina: musawwira (stores forms). Ghazali: khayal/takhayyul. Ibn Rushd: khayal."]
+    M_F["[TERMINOLOGY MAP] Cogitative Faculty (Labels Differ)<br/>Ibn Sina: mufakkira (separate from wahm). Ibn Rushd: mufakkira covers much of wahm to"]
+    M_S(["[COUNTER-MODEL] Suhrawardi's Critique (Ishraqi)<br/>Rejects localizing inner powers in brain ventricles & mechanical form-impressions."])
+  end
+  subgraph SG_G_RAT["RATIONAL SOUL (Immateriel)"]
+    S1["[STAGE I] 1. 'Aql Hayulani (Potential)<br/>Pure material-like potentiality of child; no actual universal concepts yet."]
+    S2["[STAGE II] 2. 'Aql bi-l-Malaka (Habitus)<br/>First principles & sciences acquired as habit; retrievable when willed."]
+    S3["[STAGE III] 3. 'Aql bi-l-Fi'l (Active Now)<br/>Actually contemplating intelligibles in the present moment."]
+    S4(["[STAGE IV] 4. 'Aql Mustafad (Acquired)<br/>Joins Active Intellect in actual contact (ittisal); grasps universal now."])
+    S_NOTE["[CRITICAL NUANCE] Intellect Does NOT Store Boxes<br/>SEP: immaterial intellect has no memory- box for universals; re-acquires by contact."]
+  end
+  subgraph SG_G_ACT["ACTIVE INTELLECT"]
+    A_I(["[NON-HUMAN AGENT] Al-'Aql al-Fa'al (Active Intellect)<br/>Locus of intelligibles in act; analogous to light illuminating potential sight."])
+    A_T["[DEMAND-DRIVEN] Tajrid (Abstraction / Stripping)<br/>Strips matter & spatial limits from image to yield universal ma'qul in intellect."]
+    A_D["[DEMAND LOOP] Effluence Follows Demand<br/>Not blind magic: soul must actively seek; when soul turns away, effluence pauses."]
+  end
+  class E_S input
+  class I_C proc
+  class I_K cre
+  class I_W cre
+  class I_M cre
+  class I_H proc
+  class M_K proc
+  class M_F proc
+  class M_S wit
+  class S1 state
+  class S2 state
+  class S3 proc
+  class S4 wit
+  class S_NOTE state
+  class A_I sacred
+  class A_T proc
+  class A_D proc
+  subgraph SG_OUTER["GLOBAL OUTER FEEDBACK LOOPS (L9, L10A, L10B, L11)"]
+  end
+  C_L10B -.->|"Tawba escape to L10A"| C_L10A
+  E_S -->|"all 5 channels"| I_C
+  I_C -->|"integrated percept"| I_K
+  I_K -->|"forms stored"| I_H
+  I_W -->|"ma'ani judged"| I_M
+  I_M -->|"composites"| I_H
+  I_K --> M_K
+  I_M --> M_F
+  I_M --> M_S
+  I_K -->|"particular image substrate"| A_T
+  A_I -->|"light / form-giving"| A_T
+  A_T --> A_D
+  A_D -.->|"soul's demand"| A_I
+  A_T -->|"potential meets form"| S1
+  S1 -->|"axioms learned"| S2
+  S2 -->|"attention"| S3
+  S3 -->|"contact"| S4
+  S4 -.->|"re-call via malaka (habit)"| S2
+  classDef sacred fill:#F6ECD4,stroke:#8C6219,stroke-width:2px,color:#1F2421;
+  classDef input fill:#FDFBF7,stroke:#4A554E,stroke-width:2px,color:#1F2421;
+  classDef proc fill:#FDFBF7,stroke:#2E4963,stroke-width:1.8px,color:#1F2421;
+  classDef cre fill:#FBF4E2,stroke:#9C6E1E,stroke-width:1.8px,color:#1F2421;
+  classDef gate fill:#EEF3F8,stroke:#2E4963,stroke-width:2px,color:#1F2421;
+  classDef heal fill:#EAF2EC,stroke:#355F4B,stroke-width:1.8px,color:#1F2421;
+  classDef warn fill:#FAEAE5,stroke:#B5412B,stroke-width:2px,color:#1F2421;
+  classDef wit fill:#F5ECE4,stroke:#8A4B32,stroke-width:2px,color:#1F2421;
+  classDef state fill:#F2EFE8,stroke:#5A554A,stroke-width:1.5px,color:#1F2421;
+  classDef bus fill:#FDFBF7,stroke:#2A6274,stroke-width:2px,stroke-dasharray:5 3,color:#1F2421;

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Furqan review"
+  short_description: "Check a claim, its sources and its consequences"
+  default_prompt: "Use the Furqan review to check the claim that the three-turn stopping rule comes directly from the Quran."

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "private-return-box",
+    "kind": "artifact",
+    "support": "draft",
+    "basis": "A borrower can return a book without a public conversation. A staffed option remains.",
+    "review": "clear",
+    "gates": {"F1": "pass", "F2": "pass", "F3": "pass", "F4": "pass"},
+    "passes": []
+  },
+  {
+    "id": "doubles-returns",
+    "kind": "claim",
+    "support": "unverified",
+    "basis": "No comparison or counts support this statement.",
+    "review": "unknown",
+    "gates": {"F1": "pass", "F2": "open", "F3": "open", "F4": "open"},
+    "passes": []
+  },
+  {
+    "id": "privacy-may-help",
+    "kind": "claim",
+    "support": "hypothesis",
+    "basis": "Removing the desk conversation could make returns easier for some readers. A trial could measure that.",
+    "review": "clear",
+    "gates": {"F1": "pass", "F2": "pass", "F3": "pass", "F4": "pass"},
+    "passes": ["repeat", "structure"]
+  }
+]
