@@ -2,6 +2,10 @@
 
 Versions are numbered by what changes for someone using the plugin. The last number goes up for a fix that leaves the method as it is, such as a typo, a link or an install step. The middle number goes up for new abilities, or when a correction changes what a skill says or does. The first number goes up when a skill is renamed or removed, or when records written for the checker stop working in a way that cannot be fixed by adding a field. Corrections to a verse, hadith or attribution are always listed here, whatever the number.
 
+## 1.1.1 (2027-01-02)
+
+- The repository is now called `quranic-creativity`. Every link and install command uses the new name. GitHub redirects the old one.
+
 ## 1.1.0 (2027-01-01)
 
 ### Corrected sources

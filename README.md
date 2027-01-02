@@ -43,21 +43,21 @@ A test run of a draft of the 1.1.0 skills with Claude on 1 January 2027. The rep
 
 | Agent | How |
 |---|---|
-| **Claude Code** | `/plugin marketplace add CodeWithJuber/Quranic-creativit` then `/plugin install quranic-creativity@quranic-creativity` |
-| **Claude app** (claude.ai, desktop, Cowork) | Plugins → Add → Add marketplace, enter `CodeWithJuber/Quranic-creativit` and add the plugin. Or Add → Upload plugin with the [plugin ZIP](https://github.com/CodeWithJuber/Quranic-creativit/releases/latest/download/quranic-creativity.zip) |
-| **ChatGPT** | Plugins → Add, then upload the [plugin ZIP](https://github.com/CodeWithJuber/Quranic-creativit/releases/latest/download/quranic-creativity.zip) |
-| **Codex CLI** | `codex plugin marketplace add CodeWithJuber/Quranic-creativit` then `codex plugin add quranic-creativity@quranic-creativity` |
-| **Google Antigravity** (app and `agy` CLI) | `agy plugin install https://github.com/CodeWithJuber/Quranic-creativit` |
-| **Gemini CLI** | `gemini extensions install https://github.com/CodeWithJuber/Quranic-creativit` |
-| **Gemini app** | Customize → Skills, then upload the skill ZIPs from the [latest release](https://github.com/CodeWithJuber/Quranic-creativit/releases/latest), one at a time. Upload works on the web and in the Mac app |
-| **Kimi Code** | Inside Kimi run `/plugins install https://github.com/CodeWithJuber/Quranic-creativit` |
+| **Claude Code** | `/plugin marketplace add CodeWithJuber/quranic-creativity` then `/plugin install quranic-creativity@quranic-creativity` |
+| **Claude app** (claude.ai, desktop, Cowork) | Plugins → Add → Add marketplace, enter `CodeWithJuber/quranic-creativity` and add the plugin. Or Add → Upload plugin with the [plugin ZIP](https://github.com/CodeWithJuber/quranic-creativity/releases/latest/download/quranic-creativity.zip) |
+| **ChatGPT** | Plugins → Add, then upload the [plugin ZIP](https://github.com/CodeWithJuber/quranic-creativity/releases/latest/download/quranic-creativity.zip) |
+| **Codex CLI** | `codex plugin marketplace add CodeWithJuber/quranic-creativity` then `codex plugin add quranic-creativity@quranic-creativity` |
+| **Google Antigravity** (app and `agy` CLI) | `agy plugin install https://github.com/CodeWithJuber/quranic-creativity` |
+| **Gemini CLI** | `gemini extensions install https://github.com/CodeWithJuber/quranic-creativity` |
+| **Gemini app** | Customize → Skills, then upload the skill ZIPs from the [latest release](https://github.com/CodeWithJuber/quranic-creativity/releases/latest), one at a time. Upload works on the web and in the Mac app |
+| **Kimi Code** | Inside Kimi run `/plugins install https://github.com/CodeWithJuber/quranic-creativity` |
 | **Kimi Work** (desktop app) | Give the built-in Plugin Builder this repository's link, then install from Plugins → Personal |
-| **GitHub Copilot CLI** | `copilot plugin marketplace add CodeWithJuber/Quranic-creativit` then `copilot plugin install quranic-creativity@quranic-creativity` |
+| **GitHub Copilot CLI** | `copilot plugin marketplace add CodeWithJuber/quranic-creativity` then `copilot plugin install quranic-creativity@quranic-creativity` |
 | **Grok Build / Cursor** | Import this repository as a team marketplace (Dashboard → Plugins & MCPs → New marketplace → Import from a repository), or copy it to `~/.cursor/plugins/local/quranic-creativity` |
-| **Any other agent** (OpenCode, Amp, Goose, Windsurf and more) | `npx skills add CodeWithJuber/Quranic-creativit` |
+| **Any other agent** (OpenCode, Amp, Goose, Windsurf and more) | `npx skills add CodeWithJuber/quranic-creativity` |
 | **Chat apps with no plugin or skill support** (custom GPT, Claude Project and similar) | Paste [`universal/instructions.md`](universal/instructions.md) as the instructions and attach [`universal/knowledge.md`](universal/knowledge.md) as a file |
 
-The same [release page](https://github.com/CodeWithJuber/Quranic-creativit/releases/latest) has one ZIP per skill and a list of checksums. To build them yourself, run `python3 scripts/build.py` and look in `dist/`.
+The same [release page](https://github.com/CodeWithJuber/quranic-creativity/releases/latest) has one ZIP per skill and a list of checksums. To build them yourself, run `python3 scripts/build.py` and look in `dist/`.
 
 Use one method per agent. Installing the plugin and also adding the skills separately shows every skill twice.
 
